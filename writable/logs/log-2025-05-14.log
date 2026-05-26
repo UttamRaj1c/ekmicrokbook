@@ -1,0 +1,980 @@
+CRITICAL - 2025-05-14 06:25:05 --> ErrorException: Undefined variable $model
+[Method: POST, Route: saveDocuments]
+in APPPATH\Controllers\DocumentsLLPController.php on line 60.
+ 1 APPPATH\Controllers\DocumentsLLPController.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $model', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DocumentsLLPController.php', 60)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocumentsLLPController->saveDocument()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentsLLPController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 06:25:23 --> ErrorException: Undefined variable $model
+[Method: POST, Route: saveDocuments]
+in APPPATH\Controllers\DocumentsLLPController.php on line 60.
+ 1 APPPATH\Controllers\DocumentsLLPController.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $model', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DocumentsLLPController.php', 60)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocumentsLLPController->saveDocument()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentsLLPController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 07:14:43 --> ErrorException: Undefined variable $session
+[Method: POST, Route: saveAuditors]
+in APPPATH\Controllers\AuditorsLLPController.php on line 56.
+ 1 APPPATH\Controllers\AuditorsLLPController.php(56): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $session', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\AuditorsLLPController.php', 56)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorsLLPController->saveAuditors()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorsLLPController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-05-14 07:30:45 --> mysqli_sql_exception: Unknown table 'c0ekmicrobook_db.ekm_llp_partners' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_llp...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_llp...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_llp...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_llp...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\Partner.php(52): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\PartnersController.php(32): App\Models\Partner->getPartnersWithDirectors()
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\PartnersController->partners()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-05-14 07:30:45 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown table 'c0ekmicrobook_db.ekm_llp_partners'
+[Method: GET, Route: partners]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_llp_partners`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_father_name`
+FROM `ekm_partners_btn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_id` = `ekm_llp_partners`.`dm_id`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\Partner.php(52): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\PartnersController.php(32): App\Models\Partner->getPartnersWithDirectors()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersController->partners()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 07:30:45 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown table 'c0ekmicrobook_db.ekm_llp_partners'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_llp_partners`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_father_name`
+FROM `ekm_partners_btn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_id` = `ekm_llp_partners`.`dm_id`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_llp_partners`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_father_name`
+FROM `ekm_partners_btn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_id` = `ekm_llp_partners`.`dm_id`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_llp_partners`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_father_name`
+FROM `ekm_partners_btn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_id` = `ekm_llp_partners`.`dm_id`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\Partner.php(52): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\PartnersController.php(32): App\Models\Partner->getPartnersWithDirectors()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersController->partners()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 07:30:45 --> [Caused by] mysqli_sql_exception: Unknown table 'c0ekmicrobook_db.ekm_llp_partners'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_llp_partners`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_father_name`
+FROM `ekm_partners_btn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_id` = `ekm_llp_partners`.`dm_id`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_llp_partners`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_father_name`
+FROM `ekm_partners_btn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_id` = `ekm_llp_partners`.`dm_id`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_llp_partners`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_father_name`
+FROM `ekm_partners_btn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_id` = `ekm_llp_partners`.`dm_id`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_llp_partners`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_father_name`
+FROM `ekm_partners_btn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_id` = `ekm_llp_partners`.`dm_id`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\Partner.php(52): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\PartnersController.php(32): App\Models\Partner->getPartnersWithDirectors()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersController->partners()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 07:50:12 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: documentsPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocumentsPartnership.php(33): view('DocumentsPartnership/documentsPartnership', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocumentsPartnership->documentsPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentsPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 07:51:01 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: documentsPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocumentsPartnership.php(33): view('DocumentsPartnership/documentsPartnership', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocumentsPartnership->documentsPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentsPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 07:53:29 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: documentsPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocumentsPartnership.php(20): view('DocumentsPartnership/documentsPartnership')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocumentsPartnership->documentsPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentsPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 07:53:31 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: documentsPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocumentsPartnership.php(20): view('DocumentsPartnership/documentsPartnership')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocumentsPartnership->documentsPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentsPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 07:54:41 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: documentsPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocumentsPartnership.php(20): view('DocumentsPartnership/documentsPartnership')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocumentsPartnership->documentsPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentsPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 07:54:44 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: documentsPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocumentsPartnership.php(20): view('DocumentsPartnership/documentsPartnership')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocumentsPartnership->documentsPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentsPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 07:56:28 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: documentsPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocumentsPartnership.php(20): view('DocumentsPartnership/documentsPartnership')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocumentsPartnership->documentsPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentsPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 07:56:31 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: documentsPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocumentsPartnership.php(20): view('DocumentsPartnership/documentsPartnership')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocumentsPartnership->documentsPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentsPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 07:57:15 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: documentsPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocumentsPartnership.php(33): view('DocumentsPartnership/documentsPartnership', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocumentsPartnership->documentsPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentsPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 07:57:56 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: documentsPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocumentsPartnership.php(33): view('DocumentsPartnership/documentsPartnership', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocumentsPartnership->documentsPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentsPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 07:58:54 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: documentsPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocumentsPartnership.php(33): view('DocumentsPartnership/documentsPartnership', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocumentsPartnership->documentsPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentsPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 07:58:57 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: documentsPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocumentsPartnership.php(33): view('DocumentsPartnership/documentsPartnership', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocumentsPartnership->documentsPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentsPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 07:59:59 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: documentsPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocumentsPartnership.php(33): view('DocumentsPartnership/documentsPartnership', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocumentsPartnership->documentsPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentsPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 08:01:41 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: documentsPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocumentsPartnership.php(33): view('DocumentsPartnership/documentsPartnership', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocumentsPartnership->documentsPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentsPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 08:04:21 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: documentsPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocumentsPartnership.php(35): view('DocumentsPartnership/documentsPartnership', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocumentsPartnership->documentsPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentsPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 08:08:45 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: docPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocPartnership.php(17): view('DocumentsPartnership/documentsPartnership')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocPartnership->docPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 08:09:42 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: docPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocPartnership.php(17): view('DocumentsPartnership/documentsPartnership')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocPartnership->docPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 08:10:07 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: docPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocPartnership.php(17): view('DocumentsPartnership/documentsPartnership')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocPartnership->docPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 08:10:49 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: docPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocPartnership.php(17): view('DocumentsPartnership/documentsPartnership')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocPartnership->docPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 08:12:56 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: docPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocPartnership.php(17): view('DocumentsPartnership/documentsPartnership')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocPartnership->docPartnership()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 08:19:08 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: docPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocPartnership.php(17): view('DocumentsPartnership/documentsPartnership')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocPartnership->docPartnerships()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 08:19:11 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: docPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocPartnership.php(17): view('DocumentsPartnership/documentsPartnership')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocPartnership->docPartnerships()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 08:19:27 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: docPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocPartnership.php(17): view('DocumentsPartnership/documentsPartnership')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocPartnership->docPartnerships()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 08:19:46 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "DocumentsPartnership/documentsPartnership.php"
+[Method: GET, Route: docPartnership]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('DocumentsPartnership/documentsPartnership.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('DocumentsPartnership/documentsPartnership', [], true)
+ 3 APPPATH\Controllers\DocPartnership.php(17): view('DocumentsPartnership/documentsPartnership')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocPartnership->docPartnerships()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocPartnership))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 09:04:35 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 34.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 09:05:08 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 34.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-05-14 09:17:25 --> mysqli_sql_exception: Column 'cm_id' in where clause is ambiguous in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_par...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_par...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_par...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_par...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\Partner.php(52): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\PartnersController.php(32): App\Models\Partner->getPartnersWithDirectors('73')
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\PartnersController->partners()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-05-14 09:17:25 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'cm_id' in where clause is ambiguous
+[Method: GET, Route: partners]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_partners_btn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_father_name`
+FROM `ekm_partners_btn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_id` = `ekm_partners_btn`.`dm_id`
+WHERE `cm_id` = :cm_id:', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\Partner.php(52): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\PartnersController.php(32): App\Models\Partner->getPartnersWithDirectors('73')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersController->partners()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 09:17:25 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'cm_id' in where clause is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_partners_btn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_father_name`
+FROM `ekm_partners_btn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_id` = `ekm_partners_btn`.`dm_id`
+WHERE `cm_id` = \'73\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_partners_btn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_father_name`
+FROM `ekm_partners_btn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_id` = `ekm_partners_btn`.`dm_id`
+WHERE `cm_id` = \'73\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_partners_btn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_father_name`
+FROM `ekm_partners_btn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_id` = `ekm_partners_btn`.`dm_id`
+WHERE `cm_id` = :cm_id:', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\Partner.php(52): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\PartnersController.php(32): App\Models\Partner->getPartnersWithDirectors('73')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersController->partners()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 09:17:25 --> [Caused by] mysqli_sql_exception: Column 'cm_id' in where clause is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_partners_btn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_father_name`
+FROM `ekm_partners_btn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_id` = `ekm_partners_btn`.`dm_id`
+WHERE `cm_id` = \'73\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_partners_btn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_father_name`
+FROM `ekm_partners_btn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_id` = `ekm_partners_btn`.`dm_id`
+WHERE `cm_id` = \'73\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_partners_btn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_father_name`
+FROM `ekm_partners_btn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_id` = `ekm_partners_btn`.`dm_id`
+WHERE `cm_id` = \'73\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_partners_btn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_father_name`
+FROM `ekm_partners_btn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_id` = `ekm_partners_btn`.`dm_id`
+WHERE `cm_id` = :cm_id:', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\Partner.php(52): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\PartnersController.php(32): App\Models\Partner->getPartnersWithDirectors('73')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersController->partners()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 09:58:32 --> ErrorException: Undefined variable $clientData
+[Method: GET, Route: partner]
+in APPPATH\Views\partials\director_nav.php on line 89.
+ 1 APPPATH\Views\partials\director_nav.php(89): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientData', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\director_nav.php', 89)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\director_nav.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/director_nav', null, true)
+ 5 APPPATH\Views\PartnershipPartners\partnershipPartners.php(19): CodeIgniter\View\View->include('partials/director_nav')
+ 6 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\PartnershipPartners\\partnershipPartners.php')
+ 7 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('PartnershipPartners/partnershipPartners', [], true)
+ 9 APPPATH\Controllers\PartnersPartnership.php(18): view('PartnershipPartners/partnershipPartners')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 09:58:56 --> ErrorException: Undefined variable $clientData
+[Method: GET, Route: partner]
+in APPPATH\Views\partials\director_nav.php on line 89.
+ 1 APPPATH\Views\partials\director_nav.php(89): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientData', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\director_nav.php', 89)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\director_nav.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/director_nav', null, true)
+ 5 APPPATH\Views\PartnershipPartners\partnershipPartners.php(19): CodeIgniter\View\View->include('partials/director_nav')
+ 6 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\PartnershipPartners\\partnershipPartners.php')
+ 7 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('PartnershipPartners/partnershipPartners', [], true)
+ 9 APPPATH\Controllers\PartnersPartnership.php(18): view('PartnershipPartners/partnershipPartners')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:01:33 --> Error: Class "App\Controllers\ClientMaster" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:01:35 --> Error: Class "App\Controllers\ClientMaster" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:02:45 --> Error: Class "App\Controllers\ClientMaster" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:03:13 --> Error: Class "App\Controllers\ClientMaster" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:03:41 --> Error: Class "App\Controllers\ClientMaster" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:04:49 --> Error: Class "App\Controllers\ClientMaster" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:18:15 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:18:53 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:19:13 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:19:35 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:19:51 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:20:01 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:20:04 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:20:26 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:20:44 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:20:49 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:21:07 --> ErrorException: Undefined variable $partnerData
+[Method: GET, Route: partner]
+in APPPATH\Views\PartnershipPartners\partnershipPartners.php on line 137.
+ 1 APPPATH\Views\PartnershipPartners\partnershipPartners.php(137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $partnerData', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\PartnershipPartners\\partnershipPartners.php', 137)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\PartnershipPartners\\partnershipPartners.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('PartnershipPartners/partnershipPartners', [], true)
+ 5 APPPATH\Controllers\PartnersPartnership.php(29): view('PartnershipPartners/partnershipPartners', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:21:34 --> ErrorException: Undefined variable $partnerData
+[Method: GET, Route: partner]
+in APPPATH\Views\PartnershipPartners\partnershipPartners.php on line 137.
+ 1 APPPATH\Views\PartnershipPartners\partnershipPartners.php(137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $partnerData', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\PartnershipPartners\\partnershipPartners.php', 137)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\PartnershipPartners\\partnershipPartners.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('PartnershipPartners/partnershipPartners', [], true)
+ 5 APPPATH\Controllers\PartnersPartnership.php(26): view('PartnershipPartners/partnershipPartners', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:22:04 --> ErrorException: Undefined variable $partnerData
+[Method: GET, Route: partner]
+in APPPATH\Views\PartnershipPartners\partnershipPartners.php on line 137.
+ 1 APPPATH\Views\PartnershipPartners\partnershipPartners.php(137): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $partnerData', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\PartnershipPartners\\partnershipPartners.php', 137)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\PartnershipPartners\\partnershipPartners.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('PartnershipPartners/partnershipPartners', [], true)
+ 5 APPPATH\Controllers\PartnersPartnership.php(26): view('PartnershipPartners/partnershipPartners', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:45:51 --> Error: Class "App\Controllers\Partner" not found
+[Method: POST, Route: savePartner]
+in APPPATH\Controllers\PartnersPartnership.php on line 64.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->savePartner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:46:12 --> Error: Class "App\Controllers\Partner" not found
+[Method: POST, Route: savePartner]
+in APPPATH\Controllers\PartnersPartnership.php on line 64.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->savePartner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:48:27 --> Error: Class "App\Controllers\Partner" not found
+[Method: POST, Route: savePartner]
+in APPPATH\Controllers\PartnersPartnership.php on line 64.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->savePartner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:49:52 --> Error: Class "App\Controllers\Partner" not found
+[Method: POST, Route: savePartner]
+in APPPATH\Controllers\PartnersPartnership.php on line 64.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->savePartner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 10:51:55 --> Error: Class "App\Controllers\Partner" not found
+[Method: POST, Route: savePartner]
+in APPPATH\Controllers\PartnersPartnership.php on line 64.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->savePartner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 11:00:26 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 11:01:18 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 11:01:20 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 11:02:42 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 11:03:21 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 11:04:34 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 11:05:23 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 11:05:49 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 11:07:01 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 26.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 11:07:20 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 26.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 11:07:29 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 26.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 11:08:39 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 26.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 11:09:11 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 26.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 11:10:41 --> Error: Class "App\Controllers\Partner" not found
+[Method: GET, Route: partner]
+in APPPATH\Controllers\PartnersPartnership.php on line 26.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\PartnersPartnership->partner()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\PartnersPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-14 11:51:25 --> Error: Class "App\Controllers\ClientMaster" not found
+[Method: GET, Route: documents]
+in APPPATH\Controllers\DocumentsPartnership.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DocumentsPartnership->documents()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DocumentsPartnership))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')

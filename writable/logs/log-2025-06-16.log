@@ -1,0 +1,483 @@
+CRITICAL - 2025-06-16 04:59:49 --> ErrorException: Undefined array key "dm_plc_birth"
+[Method: GET, Route: editDirector/74]
+in APPPATH\Views\directorMaster\directorEdit.php on line 351.
+ 1 APPPATH\Views\directorMaster\directorEdit.php(351): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "dm_plc_birth"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\directorMaster\\directorEdit.php', 351)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\directorMaster\\directorEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('directorMaster/directorEdit', [], true)
+ 5 APPPATH\Controllers\DirectorController.php(711): view('directorMaster/directorEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->edit('74')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 07:47:49 --> ErrorException: Undefined variable $apiCapitalData
+[Method: GET, Route: capitalList]
+in APPPATH\Views\capitalMaster\capitalList.php on line 825.
+ 1 APPPATH\Views\capitalMaster\capitalList.php(825): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $apiCapitalData', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php', 825)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('capitalMaster/capitalList', [], true)
+ 5 APPPATH\Controllers\CapitalController.php(91): view('capitalMaster/capitalList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 07:50:41 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: capitalList]
+in APPPATH\Views\capitalMaster\capitalList.php on line 825.
+ 1 APPPATH\Views\capitalMaster\capitalList.php(825): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php', 825)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('capitalMaster/capitalList', [], true)
+ 5 APPPATH\Controllers\CapitalController.php(92): view('capitalMaster/capitalList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 07:51:03 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: capitalList]
+in APPPATH\Views\capitalMaster\capitalList.php on line 825.
+ 1 APPPATH\Views\capitalMaster\capitalList.php(825): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php', 825)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('capitalMaster/capitalList', [], true)
+ 5 APPPATH\Controllers\CapitalController.php(92): view('capitalMaster/capitalList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 08:37:20 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: capitalList]
+in APPPATH\Views\capitalMaster\capitalList.php on line 825.
+ 1 APPPATH\Views\capitalMaster\capitalList.php(825): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php', 825)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('capitalMaster/capitalList', [], true)
+ 5 APPPATH\Controllers\CapitalController.php(92): view('capitalMaster/capitalList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 08:52:32 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: capitalList]
+in APPPATH\Views\capitalMaster\capitalList.php on line 825.
+ 1 APPPATH\Views\capitalMaster\capitalList.php(825): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php', 825)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('capitalMaster/capitalList', [], true)
+ 5 APPPATH\Controllers\CapitalController.php(92): view('capitalMaster/capitalList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 08:54:14 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: capitalList]
+in APPPATH\Views\capitalMaster\capitalList.php on line 825.
+ 1 APPPATH\Views\capitalMaster\capitalList.php(825): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php', 825)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('capitalMaster/capitalList', [], true)
+ 5 APPPATH\Controllers\CapitalController.php(108): view('capitalMaster/capitalList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 08:54:16 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: capitalList]
+in APPPATH\Views\capitalMaster\capitalList.php on line 825.
+ 1 APPPATH\Views\capitalMaster\capitalList.php(825): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php', 825)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('capitalMaster/capitalList', [], true)
+ 5 APPPATH\Controllers\CapitalController.php(108): view('capitalMaster/capitalList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 09:15:03 --> ParseError: syntax error, unexpected identifier "findAll"
+[Method: GET, Route: directorAdd]
+in APPPATH\Controllers\DirectorController.php on line 355.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DirectorController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\DirectorController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\DirectorController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\DirectorController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 09:17:08 --> ParseError: syntax error, unexpected identifier "findAll"
+[Method: GET, Route: directorAdd]
+in APPPATH\Controllers\DirectorController.php on line 355.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DirectorController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\DirectorController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\DirectorController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\DirectorController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 09:17:10 --> ParseError: syntax error, unexpected identifier "findAll"
+[Method: GET, Route: directorAdd]
+in APPPATH\Controllers\DirectorController.php on line 355.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DirectorController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\DirectorController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\DirectorController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\DirectorController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 09:18:37 --> ParseError: syntax error, unexpected identifier "findAll"
+[Method: GET, Route: directorAdd]
+in APPPATH\Controllers\DirectorController.php on line 355.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DirectorController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\DirectorController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\DirectorController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\DirectorController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:05:38 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:05:46 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:05:53 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:05:54 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:05:56 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:05:57 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:06:02 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:06:04 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:06:24 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:06:26 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:06:27 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:10:27 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:10:28 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:11:35 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:11:40 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:11:48 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:12:00 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:13:17 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:13:21 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:13:52 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:15:10 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: client/clear-selected]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 10:15:42 --> ParseError: syntax error, unexpected identifier "get"
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 1195.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 11:37:00 --> TypeError: CodeIgniter\Database\BaseBuilder::like(): Argument #2 ($match) must be of type string, null given, called in D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php on line 928
+[Method: POST, Route: compCategoryApi]
+in SYSTEMPATH\Database\BaseBuilder.php on line 1008.
+ 1 SYSTEMPATH\Model.php(928): CodeIgniter\Database\BaseBuilder->like('coc_name', null)
+ 2 APPPATH\Controllers\ClientMasters.php(3365): CodeIgniter\Model->__call('like', [...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->compCategoryApi()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-16 11:43:40 --> ParseError: syntax error, unexpected token "(", expecting identifier or variable or "{" or "$"
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 3359.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')

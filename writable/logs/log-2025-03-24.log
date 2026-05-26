@@ -1,0 +1,1631 @@
+ERROR - 2025-03-24 04:57:38 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_csm_id_foreign` FOREIGN KEY (`csm_id`) REFERENCES `ekm_client_segment_master` (`csm_id`) ON DELETE CASCADE ON UPDATE CASCA) in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(839): CodeIgniter\Model->doInsert(Array)
+#6 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\ClientMasters.php(133): CodeIgniter\Model->insert(Array)
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#10 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-03-24 04:57:38 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_csm_id_foreign` FOREIGN KEY (`csm_id`) REFERENCES `ekm_client_segment_master` (`csm_id`) ON DELETE CASCADE ON UPDATE CASCA)
+[Method: POST, Route: clientMasterSave]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (:mr_id:, :cm_name:, :cm_nick_name:, :cm_gstin:, :cm_pan:, :cm_tan:, :cm_credit_period:, :cm_contact_name:, :cm_contact_no:, :cm_email_ids:, :cm_balance:, :csm_id:, :ty_ct_tp_id:, :gm_pt_gr_id:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\ClientMasters.php(133): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 04:57:38 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_csm_id_foreign` FOREIGN KEY (`csm_id`) REFERENCES `ekm_client_segment_master` (`csm_id`) ON DELETE CASCADE ON UPDATE CASCA)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (\'1\', \'abhishek \', \'abhi\', \'56778\', \'56677\', \'5678\', \'9876\', \'abhishek \', \'56786789678\', \'abhi@gmail.com\', \'567890\', \'\', NULL, NULL, \'2025-03-24 04:57:38\', \'2025-03-24 04:57:38\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (\'1\', \'abhishek \', \'abhi\', \'56778\', \'56677\', \'5678\', \'9876\', \'abhishek \', \'56786789678\', \'abhi@gmail.com\', \'567890\', \'\', NULL, NULL, \'2025-03-24 04:57:38\', \'2025-03-24 04:57:38\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (:mr_id:, :cm_name:, :cm_nick_name:, :cm_gstin:, :cm_pan:, :cm_tan:, :cm_credit_period:, :cm_contact_name:, :cm_contact_no:, :cm_email_ids:, :cm_balance:, :csm_id:, :ty_ct_tp_id:, :gm_pt_gr_id:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\ClientMasters.php(133): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 04:57:38 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_csm_id_foreign` FOREIGN KEY (`csm_id`) REFERENCES `ekm_client_segment_master` (`csm_id`) ON DELETE CASCADE ON UPDATE CASCA)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (\'1\', \'abhishek \', \'abhi\', \'56778\', \'56677\', \'5678\', \'9876\', \'abhishek \', \'56786789678\', \'abhi@gmail.com\', \'567890\', \'\', NULL, NULL, \'2025-03-24 04:57:38\', \'2025-03-24 04:57:38\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (\'1\', \'abhishek \', \'abhi\', \'56778\', \'56677\', \'5678\', \'9876\', \'abhishek \', \'56786789678\', \'abhi@gmail.com\', \'567890\', \'\', NULL, NULL, \'2025-03-24 04:57:38\', \'2025-03-24 04:57:38\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (\'1\', \'abhishek \', \'abhi\', \'56778\', \'56677\', \'5678\', \'9876\', \'abhishek \', \'56786789678\', \'abhi@gmail.com\', \'567890\', \'\', NULL, NULL, \'2025-03-24 04:57:38\', \'2025-03-24 04:57:38\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (:mr_id:, :cm_name:, :cm_nick_name:, :cm_gstin:, :cm_pan:, :cm_tan:, :cm_credit_period:, :cm_contact_name:, :cm_contact_no:, :cm_email_ids:, :cm_balance:, :csm_id:, :ty_ct_tp_id:, :gm_pt_gr_id:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\ClientMasters.php(133): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-24 05:02:18 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_ty_ct_tp_id_foreign` FOREIGN KEY (`ty_ct_tp_id`) REFERENCES `ekm_client_type_master` (`ty_ct_tp_id`) ON DELETE CASCADE ON ) in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(839): CodeIgniter\Model->doInsert(Array)
+#6 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\ClientMasters.php(165): CodeIgniter\Model->insert(Array)
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#10 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-03-24 05:02:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_ty_ct_tp_id_foreign` FOREIGN KEY (`ty_ct_tp_id`) REFERENCES `ekm_client_type_master` (`ty_ct_tp_id`) ON DELETE CASCADE ON )
+[Method: POST, Route: clientMasterSave]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (:mr_id:, :cm_name:, :cm_nick_name:, :cm_gstin:, :cm_pan:, :cm_tan:, :cm_credit_period:, :cm_contact_name:, :cm_contact_no:, :cm_email_ids:, :cm_balance:, :csm_id:, :ty_ct_tp_id:, :gm_pt_gr_id:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\ClientMasters.php(165): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 05:02:18 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_ty_ct_tp_id_foreign` FOREIGN KEY (`ty_ct_tp_id`) REFERENCES `ekm_client_type_master` (`ty_ct_tp_id`) ON DELETE CASCADE ON )
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (\'1\', \'abhishek\', \'abhi\', \'56778\', \'56677\', \'5678\', \'9876\', \'abhishek\', \'56786789678\', \'abhi@gmail.com\', \'567890\', NULL, \'\', \'\', \'2025-03-24 05:02:18\', \'2025-03-24 05:02:18\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (\'1\', \'abhishek\', \'abhi\', \'56778\', \'56677\', \'5678\', \'9876\', \'abhishek\', \'56786789678\', \'abhi@gmail.com\', \'567890\', NULL, \'\', \'\', \'2025-03-24 05:02:18\', \'2025-03-24 05:02:18\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (:mr_id:, :cm_name:, :cm_nick_name:, :cm_gstin:, :cm_pan:, :cm_tan:, :cm_credit_period:, :cm_contact_name:, :cm_contact_no:, :cm_email_ids:, :cm_balance:, :csm_id:, :ty_ct_tp_id:, :gm_pt_gr_id:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\ClientMasters.php(165): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 05:02:18 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_ty_ct_tp_id_foreign` FOREIGN KEY (`ty_ct_tp_id`) REFERENCES `ekm_client_type_master` (`ty_ct_tp_id`) ON DELETE CASCADE ON )
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (\'1\', \'abhishek\', \'abhi\', \'56778\', \'56677\', \'5678\', \'9876\', \'abhishek\', \'56786789678\', \'abhi@gmail.com\', \'567890\', NULL, \'\', \'\', \'2025-03-24 05:02:18\', \'2025-03-24 05:02:18\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (\'1\', \'abhishek\', \'abhi\', \'56778\', \'56677\', \'5678\', \'9876\', \'abhishek\', \'56786789678\', \'abhi@gmail.com\', \'567890\', NULL, \'\', \'\', \'2025-03-24 05:02:18\', \'2025-03-24 05:02:18\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (\'1\', \'abhishek\', \'abhi\', \'56778\', \'56677\', \'5678\', \'9876\', \'abhishek\', \'56786789678\', \'abhi@gmail.com\', \'567890\', NULL, \'\', \'\', \'2025-03-24 05:02:18\', \'2025-03-24 05:02:18\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (:mr_id:, :cm_name:, :cm_nick_name:, :cm_gstin:, :cm_pan:, :cm_tan:, :cm_credit_period:, :cm_contact_name:, :cm_contact_no:, :cm_email_ids:, :cm_balance:, :csm_id:, :ty_ct_tp_id:, :gm_pt_gr_id:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\ClientMasters.php(165): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-24 05:04:29 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_ty_ct_tp_id_foreign` FOREIGN KEY (`ty_ct_tp_id`) REFERENCES `ekm_client_type_master` (`ty_ct_tp_id`) ON DELETE CASCADE ON ) in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(839): CodeIgniter\Model->doInsert(Array)
+#6 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\ClientMasters.php(165): CodeIgniter\Model->insert(Array)
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#10 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-03-24 05:04:29 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_ty_ct_tp_id_foreign` FOREIGN KEY (`ty_ct_tp_id`) REFERENCES `ekm_client_type_master` (`ty_ct_tp_id`) ON DELETE CASCADE ON )
+[Method: POST, Route: clientMasterSave]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (:mr_id:, :cm_name:, :cm_nick_name:, :cm_gstin:, :cm_pan:, :cm_tan:, :cm_credit_period:, :cm_contact_name:, :cm_contact_no:, :cm_email_ids:, :cm_balance:, :csm_id:, :ty_ct_tp_id:, :gm_pt_gr_id:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\ClientMasters.php(165): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 05:04:29 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_ty_ct_tp_id_foreign` FOREIGN KEY (`ty_ct_tp_id`) REFERENCES `ekm_client_type_master` (`ty_ct_tp_id`) ON DELETE CASCADE ON )
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (\'1\', \'abhishek\', \'abhi\', \'56778\', \'56677\', \'3456\', \'9876\', \'abhishek\', \'9838602244\', \'abhi@gmail.com\', \'567890\', NULL, \'\', \'\', \'2025-03-24 05:04:29\', \'2025-03-24 05:04:29\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (\'1\', \'abhishek\', \'abhi\', \'56778\', \'56677\', \'3456\', \'9876\', \'abhishek\', \'9838602244\', \'abhi@gmail.com\', \'567890\', NULL, \'\', \'\', \'2025-03-24 05:04:29\', \'2025-03-24 05:04:29\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (:mr_id:, :cm_name:, :cm_nick_name:, :cm_gstin:, :cm_pan:, :cm_tan:, :cm_credit_period:, :cm_contact_name:, :cm_contact_no:, :cm_email_ids:, :cm_balance:, :csm_id:, :ty_ct_tp_id:, :gm_pt_gr_id:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\ClientMasters.php(165): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 05:04:29 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_ty_ct_tp_id_foreign` FOREIGN KEY (`ty_ct_tp_id`) REFERENCES `ekm_client_type_master` (`ty_ct_tp_id`) ON DELETE CASCADE ON )
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (\'1\', \'abhishek\', \'abhi\', \'56778\', \'56677\', \'3456\', \'9876\', \'abhishek\', \'9838602244\', \'abhi@gmail.com\', \'567890\', NULL, \'\', \'\', \'2025-03-24 05:04:29\', \'2025-03-24 05:04:29\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (\'1\', \'abhishek\', \'abhi\', \'56778\', \'56677\', \'3456\', \'9876\', \'abhishek\', \'9838602244\', \'abhi@gmail.com\', \'567890\', NULL, \'\', \'\', \'2025-03-24 05:04:29\', \'2025-03-24 05:04:29\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (\'1\', \'abhishek\', \'abhi\', \'56778\', \'56677\', \'3456\', \'9876\', \'abhishek\', \'9838602244\', \'abhi@gmail.com\', \'567890\', NULL, \'\', \'\', \'2025-03-24 05:04:29\', \'2025-03-24 05:04:29\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_nick_name`, `cm_gstin`, `cm_pan`, `cm_tan`, `cm_credit_period`, `cm_contact_name`, `cm_contact_no`, `cm_email_ids`, `cm_balance`, `csm_id`, `ty_ct_tp_id`, `gm_pt_gr_id`, `created_at`, `updated_at`) VALUES (:mr_id:, :cm_name:, :cm_nick_name:, :cm_gstin:, :cm_pan:, :cm_tan:, :cm_credit_period:, :cm_contact_name:, :cm_contact_no:, :cm_email_ids:, :cm_balance:, :csm_id:, :ty_ct_tp_id:, :gm_pt_gr_id:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\ClientMasters.php(165): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:15:22 --> ErrorException: Undefined variable $partyGroupData
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Controllers\ClientMasters.php on line 200.
+ 1 APPPATH\Controllers\ClientMasters.php(200): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $partyGroupData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php', 200)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:15:35 --> ErrorException: Undefined variable $partyGroupData
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Controllers\ClientMasters.php on line 200.
+ 1 APPPATH\Controllers\ClientMasters.php(200): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $partyGroupData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php', 200)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:16:27 --> ErrorException: Undefined variable $partyGroupData
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Controllers\ClientMasters.php on line 200.
+ 1 APPPATH\Controllers\ClientMasters.php(200): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $partyGroupData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php', 200)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:16:36 --> ErrorException: Undefined variable $partyGroupData
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Controllers\ClientMasters.php on line 200.
+ 1 APPPATH\Controllers\ClientMasters.php(200): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $partyGroupData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php', 200)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:17:20 --> ErrorException: Undefined variable $partyGroupData
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Controllers\ClientMasters.php on line 200.
+ 1 APPPATH\Controllers\ClientMasters.php(200): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $partyGroupData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php', 200)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:18:11 --> ErrorException: Undefined variable $partyGroupData
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Controllers\ClientMasters.php on line 200.
+ 1 APPPATH\Controllers\ClientMasters.php(200): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $partyGroupData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php', 200)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:20:05 --> ErrorException: Undefined variable $partyGroupData
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Controllers\ClientMasters.php on line 200.
+ 1 APPPATH\Controllers\ClientMasters.php(200): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $partyGroupData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php', 200)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:20:08 --> ErrorException: Undefined variable $partyGroupData
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Controllers\ClientMasters.php on line 200.
+ 1 APPPATH\Controllers\ClientMasters.php(200): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $partyGroupData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php', 200)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:30:36 --> ErrorException: Undefined array key "gm_pt_gr_id "
+[Method: GET, Route: clientMasterEdit/7]
+in APPPATH\Controllers\ClientMasters.php on line 204.
+ 1 APPPATH\Controllers\ClientMasters.php(204): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "gm_pt_gr_id "', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php', 204)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('7')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:32:39 --> ErrorException: Undefined array key "gm_pt_gr_id "
+[Method: GET, Route: clientMasterEdit/7]
+in APPPATH\Controllers\ClientMasters.php on line 204.
+ 1 APPPATH\Controllers\ClientMasters.php(204): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "gm_pt_gr_id "', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php', 204)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('7')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-24 06:36:08 --> mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\ClientMasters.php(196): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('7')
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-03-24 06:36:08 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+[Method: GET, Route: clientMasterEdit/7]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\ClientMasters.php(196): CodeIgniter\BaseModel->first()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('7')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:36:08 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'1\'
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'1\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\ClientMasters.php(196): CodeIgniter\BaseModel->first()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('7')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:36:08 --> [Caused by] mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'1\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'1\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'1\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\ClientMasters.php(196): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('7')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-24 06:36:18 --> mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\ClientMasters.php(196): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-03-24 06:36:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+[Method: GET, Route: clientMasterEdit/1]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1', [], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\ClientMasters.php(196): CodeIgniter\BaseModel->first()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:36:18 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1', [], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\ClientMasters.php(196): CodeIgniter\BaseModel->first()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:36:18 --> [Caused by] mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1', [], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\ClientMasters.php(196): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-24 06:38:10 --> mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\ClientMasters.php(195): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-03-24 06:38:10 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+[Method: GET, Route: clientMasterEdit/1]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1', [], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\ClientMasters.php(195): CodeIgniter\BaseModel->first()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:38:10 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1', [], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\ClientMasters.php(195): CodeIgniter\BaseModel->first()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:38:10 --> [Caused by] mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1', [], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\ClientMasters.php(195): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:43:13 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Controllers\ClientMasters.php on line 196.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-24 06:49:54 --> mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-03-24 06:49:54 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+[Method: GET, Route: clientMasterEdit/9]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->first()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:49:54 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->first()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:49:54 --> [Caused by] mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-24 06:50:28 --> mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-03-24 06:50:28 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+[Method: GET, Route: clientMasterEdit/9]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:50:28 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:50:28 --> [Caused by] mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-24 06:53:22 --> mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-03-24 06:53:22 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+[Method: GET, Route: clientMasterEdit/9]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->first()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:53:22 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->first()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:53:22 --> [Caused by] mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:54:40 --> ParseError: syntax error, unexpected token "exit", expecting "," or ";"
+[Method: GET, Route: clientMasterEdit/9]
+in APPPATH\Controllers\ClientMasters.php on line 223.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-24 06:55:50 --> mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-03-24 06:55:50 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+[Method: GET, Route: clientMasterEdit/9]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->first()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:55:50 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->first()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:55:50 --> [Caused by] mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-24 06:56:03 --> mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-03-24 06:56:03 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+[Method: GET, Route: clientMasterEdit/9]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->first()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:56:03 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->first()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 06:56:03 --> [Caused by] mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\ClientMasters.php(207): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-24 07:00:27 --> mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-03-24 07:00:27 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+[Method: GET, Route: clientMasterEdit/9]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 07:00:27 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 07:00:27 --> [Caused by] mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-24 07:00:41 --> mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-03-24 07:00:41 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+[Method: GET, Route: clientMasterEdit/9]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 07:00:41 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 07:00:41 --> [Caused by] mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-24 07:02:58 --> mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-03-24 07:02:58 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+[Method: GET, Route: clientMasterEdit/9]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 07:02:58 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 07:02:58 --> [Caused by] mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = \'3\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` = :gm_pt_gr_id:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-24 07:03:08 --> mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-03-24 07:03:08 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+[Method: GET, Route: clientMasterEdit/1]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1', [], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 07:03:08 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1', [], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 07:03:08 --> [Caused by] mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1', [], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-24 07:05:09 --> mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-03-24 07:05:09 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+[Method: GET, Route: clientMasterEdit/1]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1', [], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 07:05:09 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1', [], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 07:05:09 --> [Caused by] mysqli_sql_exception: Unknown column 'gm_pt_gr_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_type_master`
+WHERE `gm_pt_gr_id` IS NULL
+ LIMIT 1', [], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\ClientMasters.php(206): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 07:08:44 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: clientMasterEdit/9]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 193.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 4 APPPATH\Controllers\ClientMasters.php(191): view('ClientMaster/clientMasterEdit', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 07:09:12 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: clientMasterEdit/7]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 193.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 4 APPPATH\Controllers\ClientMasters.php(191): view('ClientMaster/clientMasterEdit', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('7')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 07:13:30 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: clientMasterEdit/7]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 193.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 4 APPPATH\Controllers\ClientMasters.php(203): view('ClientMaster/clientMasterEdit', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('7')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 08:23:07 --> ErrorException: Undefined array key "cl_add_id "
+[Method: GET, Route: clientMasterEdit/9]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 246.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(246): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cl_add_id "', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 246)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(208): view('ClientMaster/clientMasterEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 08:23:32 --> ErrorException: Undefined array key "cl_add_id "
+[Method: GET, Route: clientMasterEdit/9]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 246.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(246): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cl_add_id "', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 246)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(208): view('ClientMaster/clientMasterEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('9')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-24 08:50:39 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_csm_id_foreign` FOREIGN KEY (`csm_id`) REFERENCES `ekm_client_segment_master` (`csm_id`) ON DELETE CASCADE ON UPDATE CASCA) in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `ekm_cli...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `ekm_cli...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `ekm_cli...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `ekm_cli...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(1027): CodeIgniter\Model->doUpdate(Array, Array)
+#6 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(863): CodeIgniter\BaseModel->update(Array, Array)
+#7 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\ClientMasters.php(287): CodeIgniter\Model->update('9', Array)
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterUpdate('9')
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#10 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-03-24 08:50:39 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_csm_id_foreign` FOREIGN KEY (`csm_id`) REFERENCES `ekm_client_segment_master` (`csm_id`) ON DELETE CASCADE ON UPDATE CASCA)
+[Method: POST, Route: clientMasterUpdate9]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `ekm_client_master` SET `mr_id` = :mr_id:, `cm_name` = :cm_name:, `cm_nick_name` = :cm_nick_name:, `cm_gstin` = :cm_gstin:, `cm_pan` = :cm_pan:, `cm_tan` = :cm_tan:, `cm_credit_period` = :cm_credit_period:, `cm_contact_name` = :cm_contact_name:, `cm_contact_no` = :cm_contact_no:, `cm_email_ids` = :cm_email_ids:, `cm_balance` = :cm_balance:, `csm_id` = :csm_id:, `ty_ct_tp_id` = :ty_ct_tp_id:, `gm_pt_gr_id` = :gm_pt_gr_id:, `updated_at` = :updated_at:
+WHERE `ekm_client_master`.`cm_id` IN :ekm_client_master.cm_id:', [...], false)
+ 2 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1027): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(863): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\ClientMasters.php(287): CodeIgniter\Model->update('9', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterUpdate('9')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 08:50:39 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_csm_id_foreign` FOREIGN KEY (`csm_id`) REFERENCES `ekm_client_segment_master` (`csm_id`) ON DELETE CASCADE ON UPDATE CASCA)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `ekm_client_master` SET `mr_id` = \'1\', `cm_name` = \'Rahul\', `cm_nick_name` = \'rl\', `cm_gstin` = \'56778\', `cm_pan` = \'56677\', `cm_tan` = \'456789\', `cm_credit_period` = \'9876\', `cm_contact_name` = \'Rahul\', `cm_contact_no` = \'9838602244\', `cm_email_ids` = \'rahul@gmail.com\', `cm_balance` = \'567890\', `csm_id` = \'selected\', `ty_ct_tp_id` = \'3\', `gm_pt_gr_id` = \'selected\', `updated_at` = \'2025-03-24 08:50:39\'
+WHERE `ekm_client_master`.`cm_id` IN (\'9\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `ekm_client_master` SET `mr_id` = \'1\', `cm_name` = \'Rahul\', `cm_nick_name` = \'rl\', `cm_gstin` = \'56778\', `cm_pan` = \'56677\', `cm_tan` = \'456789\', `cm_credit_period` = \'9876\', `cm_contact_name` = \'Rahul\', `cm_contact_no` = \'9838602244\', `cm_email_ids` = \'rahul@gmail.com\', `cm_balance` = \'567890\', `csm_id` = \'selected\', `ty_ct_tp_id` = \'3\', `gm_pt_gr_id` = \'selected\', `updated_at` = \'2025-03-24 08:50:39\'
+WHERE `ekm_client_master`.`cm_id` IN (\'9\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `ekm_client_master` SET `mr_id` = :mr_id:, `cm_name` = :cm_name:, `cm_nick_name` = :cm_nick_name:, `cm_gstin` = :cm_gstin:, `cm_pan` = :cm_pan:, `cm_tan` = :cm_tan:, `cm_credit_period` = :cm_credit_period:, `cm_contact_name` = :cm_contact_name:, `cm_contact_no` = :cm_contact_no:, `cm_email_ids` = :cm_email_ids:, `cm_balance` = :cm_balance:, `csm_id` = :csm_id:, `ty_ct_tp_id` = :ty_ct_tp_id:, `gm_pt_gr_id` = :gm_pt_gr_id:, `updated_at` = :updated_at:
+WHERE `ekm_client_master`.`cm_id` IN :ekm_client_master.cm_id:', [...], false)
+ 4 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1027): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(863): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\ClientMasters.php(287): CodeIgniter\Model->update('9', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterUpdate('9')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 08:50:39 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_csm_id_foreign` FOREIGN KEY (`csm_id`) REFERENCES `ekm_client_segment_master` (`csm_id`) ON DELETE CASCADE ON UPDATE CASCA)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `ekm_client_master` SET `mr_id` = \'1\', `cm_name` = \'Rahul\', `cm_nick_name` = \'rl\', `cm_gstin` = \'56778\', `cm_pan` = \'56677\', `cm_tan` = \'456789\', `cm_credit_period` = \'9876\', `cm_contact_name` = \'Rahul\', `cm_contact_no` = \'9838602244\', `cm_email_ids` = \'rahul@gmail.com\', `cm_balance` = \'567890\', `csm_id` = \'selected\', `ty_ct_tp_id` = \'3\', `gm_pt_gr_id` = \'selected\', `updated_at` = \'2025-03-24 08:50:39\'
+WHERE `ekm_client_master`.`cm_id` IN (\'9\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `ekm_client_master` SET `mr_id` = \'1\', `cm_name` = \'Rahul\', `cm_nick_name` = \'rl\', `cm_gstin` = \'56778\', `cm_pan` = \'56677\', `cm_tan` = \'456789\', `cm_credit_period` = \'9876\', `cm_contact_name` = \'Rahul\', `cm_contact_no` = \'9838602244\', `cm_email_ids` = \'rahul@gmail.com\', `cm_balance` = \'567890\', `csm_id` = \'selected\', `ty_ct_tp_id` = \'3\', `gm_pt_gr_id` = \'selected\', `updated_at` = \'2025-03-24 08:50:39\'
+WHERE `ekm_client_master`.`cm_id` IN (\'9\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `ekm_client_master` SET `mr_id` = \'1\', `cm_name` = \'Rahul\', `cm_nick_name` = \'rl\', `cm_gstin` = \'56778\', `cm_pan` = \'56677\', `cm_tan` = \'456789\', `cm_credit_period` = \'9876\', `cm_contact_name` = \'Rahul\', `cm_contact_no` = \'9838602244\', `cm_email_ids` = \'rahul@gmail.com\', `cm_balance` = \'567890\', `csm_id` = \'selected\', `ty_ct_tp_id` = \'3\', `gm_pt_gr_id` = \'selected\', `updated_at` = \'2025-03-24 08:50:39\'
+WHERE `ekm_client_master`.`cm_id` IN (\'9\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `ekm_client_master` SET `mr_id` = :mr_id:, `cm_name` = :cm_name:, `cm_nick_name` = :cm_nick_name:, `cm_gstin` = :cm_gstin:, `cm_pan` = :cm_pan:, `cm_tan` = :cm_tan:, `cm_credit_period` = :cm_credit_period:, `cm_contact_name` = :cm_contact_name:, `cm_contact_no` = :cm_contact_no:, `cm_email_ids` = :cm_email_ids:, `cm_balance` = :cm_balance:, `csm_id` = :csm_id:, `ty_ct_tp_id` = :ty_ct_tp_id:, `gm_pt_gr_id` = :gm_pt_gr_id:, `updated_at` = :updated_at:
+WHERE `ekm_client_master`.`cm_id` IN :ekm_client_master.cm_id:', [...], false)
+ 5 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1027): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(863): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\ClientMasters.php(287): CodeIgniter\Model->update('9', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterUpdate('9')
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 09:04:19 --> CodeIgniter\Database\Exceptions\DataException: There is no data to update.
+[Method: POST, Route: clientMasterUpdate9]
+in SYSTEMPATH\BaseModel.php on line 1830.
+ 1 SYSTEMPATH\BaseModel.php(1830): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+ 2 SYSTEMPATH\BaseModel.php(996): CodeIgniter\BaseModel->transformDataToArray(null, 'update')
+ 3 SYSTEMPATH\Model.php(863): CodeIgniter\BaseModel->update([...], null)
+ 4 APPPATH\Controllers\ClientMasters.php(323): CodeIgniter\Model->update([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterUpdate('9')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-24 09:18:34 --> CodeIgniter\Database\Exceptions\DataException: There is no data to update.
+[Method: POST, Route: clientMasterUpdate9]
+in SYSTEMPATH\BaseModel.php on line 1830.
+ 1 SYSTEMPATH\BaseModel.php(1830): CodeIgniter\Database\Exceptions\DataException::forEmptyDataset('update')
+ 2 SYSTEMPATH\BaseModel.php(996): CodeIgniter\BaseModel->transformDataToArray(null, 'update')
+ 3 SYSTEMPATH\Model.php(863): CodeIgniter\BaseModel->update([...], null)
+ 4 APPPATH\Controllers\ClientMasters.php(309): CodeIgniter\Model->update([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterUpdate('9')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-24 10:44:34 --> mysqli_sql_exception: Can't create table `c0ekmicrobook_db`.`ekm_director_master` (errno: 150 "Foreign key constraint is incorrectly formed") in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `e...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `e...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `e...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `e...')
+#4 D:\XAAMP\htdocs\ekmicrobook\app\Database\Migrations\2025-03-24-102115_CreateEkmDirectorMaster.php(195): CodeIgniter\Database\Forge->createTable('ekm_director_ma...')
+#5 D:\XAAMP\htdocs\ekmicrobook\system\Database\MigrationRunner.php(866): App\Database\Migrations\CreateEkmDirectorMaster->up()
+#6 D:\XAAMP\htdocs\ekmicrobook\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 D:\XAAMP\htdocs\ekmicrobook\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(360): CodeIgniter\CLI\Console->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 D:\XAAMP\htdocs\ekmicrobook\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}

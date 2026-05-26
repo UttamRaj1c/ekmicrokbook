@@ -1,0 +1,198 @@
+CRITICAL - 2025-06-02 06:12:14 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\ClientAuthCapitalModel::getClientAuthCapitalByCmId
+[Method: GET, Route: capitalList]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\CapitalController.php(71): CodeIgniter\Model->__call('getClientAuthCapitalByCmId', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-02 06:14:28 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\ClientAuthCapitalModel::getClientAuthCapitalByCmId
+[Method: GET, Route: capitalList]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\CapitalController.php(71): CodeIgniter\Model->__call('getClientAuthCapitalByCmId', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-02 07:47:16 --> Error: Call to undefined method App\Controllers\Api\UserApi::respond()
+[Method: GET, Route: api/users]
+in APPPATH\Controllers\Api\UserApi.php on line 16.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api\UserApi->index()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\UserApi))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-02 07:48:45 --> Error: Call to undefined method App\Controllers\Api\UserApi::respond()
+[Method: GET, Route: api/users/1]
+in APPPATH\Controllers\Api\UserApi.php on line 25.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api\UserApi->show('1')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\UserApi))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-02 07:49:40 --> Error: Call to undefined method App\Controllers\Api\UserApi::respond()
+[Method: GET, Route: api/users]
+in APPPATH\Controllers\Api\UserApi.php on line 19.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api\UserApi->index()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\UserApi))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-02 07:54:39 --> Error: Call to undefined method App\Controllers\Api\UserApi::respond()
+[Method: GET, Route: api/users]
+in APPPATH\Controllers\Api\UserApi.php on line 19.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Api\UserApi->index()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Api\UserApi))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-02 10:10:39 --> ErrorException: Undefined variable $companyType
+[Method: POST, Route: clientMastersSave]
+in APPPATH\Controllers\ClientMasters.php on line 1020.
+ 1 APPPATH\Controllers\ClientMasters.php(1020): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $companyType', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 1020)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-02 10:11:13 --> ErrorException: Undefined variable $companyType
+[Method: POST, Route: clientMastersSave]
+in APPPATH\Controllers\ClientMasters.php on line 1020.
+ 1 APPPATH\Controllers\ClientMasters.php(1020): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $companyType', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 1020)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-02 10:11:27 --> ErrorException: Undefined variable $companyType
+[Method: POST, Route: clientMastersSave]
+in APPPATH\Controllers\ClientMasters.php on line 1020.
+ 1 APPPATH\Controllers\ClientMasters.php(1020): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $companyType', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 1020)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-02 10:12:52 --> ErrorException: Undefined variable $companyType
+[Method: POST, Route: clientMastersSave]
+in APPPATH\Controllers\ClientMasters.php on line 1030.
+ 1 APPPATH\Controllers\ClientMasters.php(1030): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $companyType', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 1030)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-02 10:14:26 --> ErrorException: Undefined variable $companyType
+[Method: POST, Route: clientMastersSave]
+in APPPATH\Controllers\ClientMasters.php on line 1030.
+ 1 APPPATH\Controllers\ClientMasters.php(1030): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $companyType', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 1030)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-02 10:26:15 --> mysqli_sql_exception: Duplicate entry '3456' for key 'cm_cin' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(839): CodeIgniter\Model->doInsert(Array)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ClientMasters.php(1112): CodeIgniter\Model->insert(Array)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-02 10:26:15 --> CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry '3456' for key 'cm_cin'
+[Method: POST, Route: clientMastersSave]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_pan`, `cm_tan`, `cm_cin`, `cm_mobile_no`, `cm_email`, `cm_credit_period`, `cm_contact_name`, `cm_designation`, `cm_contact_no`, `cm_email_ids`, `csm_id`, `coc_id`, `cc_id`, `scc_id`, `toi_id`, `cm_cate_1`, `cm_cate_2`, `cm_cate_3`, `cm_comp_type_id`, `cm_roc`, `cm_disposal_remark`, `cm_having_share`, `cm_date_of_incorporation`, `created_at`, `updated_at`) VALUES (:mr_id:, :cm_name:, :cm_pan:, :cm_tan:, :cm_cin:, :cm_mobile_no:, :cm_email:, :cm_credit_period:, :cm_contact_name:, :cm_designation:, :cm_contact_no:, :cm_email_ids:, :csm_id:, :coc_id:, :cc_id:, :scc_id:, :toi_id:, :cm_cate_1:, :cm_cate_2:, :cm_cate_3:, :cm_comp_type_id:, :cm_roc:, :cm_disposal_remark:, :cm_having_share:, :cm_date_of_incorporation:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\ClientMasters.php(1112): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-02 10:26:15 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry '3456' for key 'cm_cin'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_pan`, `cm_tan`, `cm_cin`, `cm_mobile_no`, `cm_email`, `cm_credit_period`, `cm_contact_name`, `cm_designation`, `cm_contact_no`, `cm_email_ids`, `csm_id`, `coc_id`, `cc_id`, `scc_id`, `toi_id`, `cm_cate_1`, `cm_cate_2`, `cm_cate_3`, `cm_comp_type_id`, `cm_roc`, `cm_disposal_remark`, `cm_having_share`, `cm_date_of_incorporation`, `created_at`, `updated_at`) VALUES (\'8\', \'BlueSkyCRM gggg\', \'\', \'\', \'3456\', \'\', \'\', \'\', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, \'\', \'\', NULL, \'\', \'2025-06-02 10:26:15\', \'2025-06-02 10:26:15\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_pan`, `cm_tan`, `cm_cin`, `cm_mobile_no`, `cm_email`, `cm_credit_period`, `cm_contact_name`, `cm_designation`, `cm_contact_no`, `cm_email_ids`, `csm_id`, `coc_id`, `cc_id`, `scc_id`, `toi_id`, `cm_cate_1`, `cm_cate_2`, `cm_cate_3`, `cm_comp_type_id`, `cm_roc`, `cm_disposal_remark`, `cm_having_share`, `cm_date_of_incorporation`, `created_at`, `updated_at`) VALUES (\'8\', \'BlueSkyCRM gggg\', \'\', \'\', \'3456\', \'\', \'\', \'\', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, \'\', \'\', NULL, \'\', \'2025-06-02 10:26:15\', \'2025-06-02 10:26:15\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_pan`, `cm_tan`, `cm_cin`, `cm_mobile_no`, `cm_email`, `cm_credit_period`, `cm_contact_name`, `cm_designation`, `cm_contact_no`, `cm_email_ids`, `csm_id`, `coc_id`, `cc_id`, `scc_id`, `toi_id`, `cm_cate_1`, `cm_cate_2`, `cm_cate_3`, `cm_comp_type_id`, `cm_roc`, `cm_disposal_remark`, `cm_having_share`, `cm_date_of_incorporation`, `created_at`, `updated_at`) VALUES (:mr_id:, :cm_name:, :cm_pan:, :cm_tan:, :cm_cin:, :cm_mobile_no:, :cm_email:, :cm_credit_period:, :cm_contact_name:, :cm_designation:, :cm_contact_no:, :cm_email_ids:, :csm_id:, :coc_id:, :cc_id:, :scc_id:, :toi_id:, :cm_cate_1:, :cm_cate_2:, :cm_cate_3:, :cm_comp_type_id:, :cm_roc:, :cm_disposal_remark:, :cm_having_share:, :cm_date_of_incorporation:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\ClientMasters.php(1112): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-02 10:26:15 --> [Caused by] mysqli_sql_exception: Duplicate entry '3456' for key 'cm_cin'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_pan`, `cm_tan`, `cm_cin`, `cm_mobile_no`, `cm_email`, `cm_credit_period`, `cm_contact_name`, `cm_designation`, `cm_contact_no`, `cm_email_ids`, `csm_id`, `coc_id`, `cc_id`, `scc_id`, `toi_id`, `cm_cate_1`, `cm_cate_2`, `cm_cate_3`, `cm_comp_type_id`, `cm_roc`, `cm_disposal_remark`, `cm_having_share`, `cm_date_of_incorporation`, `created_at`, `updated_at`) VALUES (\'8\', \'BlueSkyCRM gggg\', \'\', \'\', \'3456\', \'\', \'\', \'\', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, \'\', \'\', NULL, \'\', \'2025-06-02 10:26:15\', \'2025-06-02 10:26:15\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_pan`, `cm_tan`, `cm_cin`, `cm_mobile_no`, `cm_email`, `cm_credit_period`, `cm_contact_name`, `cm_designation`, `cm_contact_no`, `cm_email_ids`, `csm_id`, `coc_id`, `cc_id`, `scc_id`, `toi_id`, `cm_cate_1`, `cm_cate_2`, `cm_cate_3`, `cm_comp_type_id`, `cm_roc`, `cm_disposal_remark`, `cm_having_share`, `cm_date_of_incorporation`, `created_at`, `updated_at`) VALUES (\'8\', \'BlueSkyCRM gggg\', \'\', \'\', \'3456\', \'\', \'\', \'\', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, \'\', \'\', NULL, \'\', \'2025-06-02 10:26:15\', \'2025-06-02 10:26:15\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_pan`, `cm_tan`, `cm_cin`, `cm_mobile_no`, `cm_email`, `cm_credit_period`, `cm_contact_name`, `cm_designation`, `cm_contact_no`, `cm_email_ids`, `csm_id`, `coc_id`, `cc_id`, `scc_id`, `toi_id`, `cm_cate_1`, `cm_cate_2`, `cm_cate_3`, `cm_comp_type_id`, `cm_roc`, `cm_disposal_remark`, `cm_having_share`, `cm_date_of_incorporation`, `created_at`, `updated_at`) VALUES (\'8\', \'BlueSkyCRM gggg\', \'\', \'\', \'3456\', \'\', \'\', \'\', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, \'\', \'\', NULL, \'\', \'2025-06-02 10:26:15\', \'2025-06-02 10:26:15\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_pan`, `cm_tan`, `cm_cin`, `cm_mobile_no`, `cm_email`, `cm_credit_period`, `cm_contact_name`, `cm_designation`, `cm_contact_no`, `cm_email_ids`, `csm_id`, `coc_id`, `cc_id`, `scc_id`, `toi_id`, `cm_cate_1`, `cm_cate_2`, `cm_cate_3`, `cm_comp_type_id`, `cm_roc`, `cm_disposal_remark`, `cm_having_share`, `cm_date_of_incorporation`, `created_at`, `updated_at`) VALUES (:mr_id:, :cm_name:, :cm_pan:, :cm_tan:, :cm_cin:, :cm_mobile_no:, :cm_email:, :cm_credit_period:, :cm_contact_name:, :cm_designation:, :cm_contact_no:, :cm_email_ids:, :csm_id:, :coc_id:, :cc_id:, :scc_id:, :toi_id:, :cm_cate_1:, :cm_cate_2:, :cm_cate_3:, :cm_comp_type_id:, :cm_roc:, :cm_disposal_remark:, :cm_having_share:, :cm_date_of_incorporation:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\ClientMasters.php(1112): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-02 12:45:00 --> ErrorException: Undefined variable $isEditMode
+[Method: GET, Route: clientMaster]
+in APPPATH\Views\ClientMaster\clientMaster.php on line 481.
+ 1 APPPATH\Views\ClientMaster\clientMaster.php(481): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $isEditMode', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php', 481)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMaster', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(421): view('ClientMaster/clientMaster', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')

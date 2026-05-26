@@ -1,0 +1,134 @@
+ERROR - 2025-07-18 05:13:13 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_client_auth_capital' doesn't exist in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(*)...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1733): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\CapitalController.php(1195): CodeIgniter\Database\BaseBuilder->countAllResults()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\CapitalController->deleteAuthCapital()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+ERROR - 2025-07-18 06:57:01 --> mysqli_sql_exception: Unknown column 'client_id' in 'WHERE' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ClientMasters.php(3642): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ClientMasters->checkRegisteredAddress()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-18 06:57:01 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'client_id' in 'WHERE'
+[Method: POST, Route: checkRegisteredAddress]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `client_id` = :client_id:
+AND `cl_address_registered` = :cl_address_registered:', [...], false)
+ 2 APPPATH\Controllers\ClientMasters.php(3642): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->checkRegisteredAddress()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-18 06:57:01 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'client_id' in 'WHERE'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_cl_add`
+WHERE `client_id` = \'155\'
+AND `cl_address_registered` = 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_cl_add`
+WHERE `client_id` = \'155\'
+AND `cl_address_registered` = 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `client_id` = :client_id:
+AND `cl_address_registered` = :cl_address_registered:', [...], false)
+ 4 APPPATH\Controllers\ClientMasters.php(3642): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->checkRegisteredAddress()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-18 06:57:01 --> [Caused by] mysqli_sql_exception: Unknown column 'client_id' in 'WHERE'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `client_id` = \'155\'
+AND `cl_address_registered` = 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_cl_add`
+WHERE `client_id` = \'155\'
+AND `cl_address_registered` = 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_cl_add`
+WHERE `client_id` = \'155\'
+AND `cl_address_registered` = 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `client_id` = :client_id:
+AND `cl_address_registered` = :cl_address_registered:', [...], false)
+ 5 APPPATH\Controllers\ClientMasters.php(3642): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->checkRegisteredAddress()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-18 06:58:41 --> ErrorException: Undefined property: stdClass::$cl_address
+[Method: POST, Route: checkRegisteredAddress]
+in APPPATH\Controllers\ClientMasters.php on line 3648.
+ 1 APPPATH\Controllers\ClientMasters.php(3648): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: stdClass::$cl_address', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 3648)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->checkRegisteredAddress()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-18 08:15:58 --> ErrorException: Undefined variable $row
+[Method: GET, Route: clientMaster]
+in APPPATH\Views\ClientMaster\clientMaster.php on line 587.
+ 1 APPPATH\Views\ClientMaster\clientMaster.php(587): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $row', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php', 587)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMaster', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(440): view('ClientMaster/clientMaster', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-18 08:18:18 --> ErrorException: Undefined variable $row
+[Method: GET, Route: clientMaster]
+in APPPATH\Views\ClientMaster\clientMaster.php on line 589.
+ 1 APPPATH\Views\ClientMaster\clientMaster.php(589): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $row', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php', 589)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMaster', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(440): view('ClientMaster/clientMaster', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')

@@ -1,0 +1,143 @@
+CRITICAL - 2025-07-12 05:26:50 --> ParseError: syntax error, unexpected variable "$directorTransactionData"
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 327.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DirectorController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\DirectorController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\DirectorController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\DirectorController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-12 05:27:40 --> ParseError: syntax error, unexpected variable "$directorTransactionData"
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 327.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DirectorController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\DirectorController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\DirectorController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\DirectorController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-12 05:28:50 --> ParseError: syntax error, unexpected variable "$directorTransactionData"
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 327.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DirectorController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\DirectorController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\DirectorController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\DirectorController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-12 05:31:13 --> ParseError: syntax error, unexpected variable "$directorTransactionData"
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 327.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DirectorController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\DirectorController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\DirectorController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\DirectorController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-12 05:32:08 --> ErrorException: Undefined array key "dm_din"
+[Method: GET, Route: directorList]
+in APPPATH\Views\directorMaster\directorList.php on line 324.
+ 1 APPPATH\Views\directorMaster\directorList.php(324): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "dm_din"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\directorMaster\\directorList.php', 324)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\directorMaster\\directorList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('directorMaster/directorList', [], true)
+ 5 APPPATH\Controllers\DirectorController.php(336): view('directorMaster/directorList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorsList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-12 08:20:25 --> ArgumentCountError: Too few arguments to function App\Models\DirectorMaster::getDirectorByUserId(), 1 passed in D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php on line 324 and exactly 2 expected
+[Method: GET, Route: directorList]
+in APPPATH\Models\DirectorMaster.php on line 81.
+ 1 APPPATH\Controllers\DirectorController.php(324): App\Models\DirectorMaster->getDirectorByUserId('2')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorsList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-07-12 09:10:18 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_director_Address' doesn't exist in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(795): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->saveDirectorAddress()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-12 09:10:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_director_Address' doesn't exist
+[Method: POST, Route: saveDirectorAddress]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_director_Address` (`dm_id`, `da_add_type`, `da_add_1`, `da_add_2`, `da_add_3`, `da_state`, `da_pin_code`, `da_active_date`, `da_set_add_type`, `created_at`, `updated_at`) VALUES (:dm_id:, :da_add_type:, :da_add_1:, :da_add_2:, :da_add_3:, :da_state:, :da_pin_code:, :da_active_date:, :da_set_add_type:, :created_at:, :updated_at:)', [...], false)
+ 2 APPPATH\Controllers\DirectorController.php(795): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->saveDirectorAddress()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-12 09:10:18 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_director_Address' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_director_Address` (`dm_id`, `da_add_type`, `da_add_1`, `da_add_2`, `da_add_3`, `da_state`, `da_pin_code`, `da_active_date`, `da_set_add_type`, `created_at`, `updated_at`) VALUES (\'74\', \'2\', \'test 12/07/2025\', \'demo\', \'demo 1\', NULL, NULL, \'2025-07-12\', \'office\', \'2025-07-12 09:10:16\', \'2025-07-12 09:10:16\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_director_Address` (`dm_id`, `da_add_type`, `da_add_1`, `da_add_2`, `da_add_3`, `da_state`, `da_pin_code`, `da_active_date`, `da_set_add_type`, `created_at`, `updated_at`) VALUES (\'74\', \'2\', \'test 12/07/2025\', \'demo\', \'demo 1\', NULL, NULL, \'2025-07-12\', \'office\', \'2025-07-12 09:10:16\', \'2025-07-12 09:10:16\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_director_Address` (`dm_id`, `da_add_type`, `da_add_1`, `da_add_2`, `da_add_3`, `da_state`, `da_pin_code`, `da_active_date`, `da_set_add_type`, `created_at`, `updated_at`) VALUES (:dm_id:, :da_add_type:, :da_add_1:, :da_add_2:, :da_add_3:, :da_state:, :da_pin_code:, :da_active_date:, :da_set_add_type:, :created_at:, :updated_at:)', [...], false)
+ 4 APPPATH\Controllers\DirectorController.php(795): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->saveDirectorAddress()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-12 09:10:18 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_director_Address' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ekm_director_Address` (`dm_id`, `da_add_type`, `da_add_1`, `da_add_2`, `da_add_3`, `da_state`, `da_pin_code`, `da_active_date`, `da_set_add_type`, `created_at`, `updated_at`) VALUES (\'74\', \'2\', \'test 12/07/2025\', \'demo\', \'demo 1\', NULL, NULL, \'2025-07-12\', \'office\', \'2025-07-12 09:10:16\', \'2025-07-12 09:10:16\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_director_Address` (`dm_id`, `da_add_type`, `da_add_1`, `da_add_2`, `da_add_3`, `da_state`, `da_pin_code`, `da_active_date`, `da_set_add_type`, `created_at`, `updated_at`) VALUES (\'74\', \'2\', \'test 12/07/2025\', \'demo\', \'demo 1\', NULL, NULL, \'2025-07-12\', \'office\', \'2025-07-12 09:10:16\', \'2025-07-12 09:10:16\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_director_Address` (`dm_id`, `da_add_type`, `da_add_1`, `da_add_2`, `da_add_3`, `da_state`, `da_pin_code`, `da_active_date`, `da_set_add_type`, `created_at`, `updated_at`) VALUES (\'74\', \'2\', \'test 12/07/2025\', \'demo\', \'demo 1\', NULL, NULL, \'2025-07-12\', \'office\', \'2025-07-12 09:10:16\', \'2025-07-12 09:10:16\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_director_Address` (`dm_id`, `da_add_type`, `da_add_1`, `da_add_2`, `da_add_3`, `da_state`, `da_pin_code`, `da_active_date`, `da_set_add_type`, `created_at`, `updated_at`) VALUES (:dm_id:, :da_add_type:, :da_add_1:, :da_add_2:, :da_add_3:, :da_state:, :da_pin_code:, :da_active_date:, :da_set_add_type:, :created_at:, :updated_at:)', [...], false)
+ 5 APPPATH\Controllers\DirectorController.php(795): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->saveDirectorAddress()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-12 09:35:16 --> ErrorException: Undefined variable $addressData
+[Method: GET, Route: directorAdd]
+in APPPATH\Controllers\DirectorController.php on line 365.
+ 1 APPPATH\Controllers\DirectorController.php(365): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $addressData', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DirectorController.php', 365)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorsAdd()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')

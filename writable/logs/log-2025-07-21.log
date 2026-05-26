@@ -1,0 +1,148 @@
+CRITICAL - 2025-07-21 06:43:15 --> Error: Call to undefined function formatIndianCurrency()
+[Method: GET, Route: capitalList]
+in APPPATH\Views\capitalMaster\capitalList.php on line 1650.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('capitalMaster/capitalList', [], true)
+ 4 APPPATH\Controllers\CapitalController.php(104): view('capitalMaster/capitalList', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-21 07:06:47 --> TypeError: number_format(): Argument #1 ($num) must be of type float, string given
+[Method: GET, Route: capitalList]
+in APPPATH\Views\capitalMaster\capitalList.php on line 1044.
+ 1 APPPATH\Views\capitalMaster\capitalList.php(1044): number_format('10,000', 2)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('capitalMaster/capitalList', [], true)
+ 5 APPPATH\Controllers\CapitalController.php(104): view('capitalMaster/capitalList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-21 07:10:19 --> TypeError: number_format(): Argument #1 ($num) must be of type float, string given
+[Method: GET, Route: capitalList]
+in APPPATH\Views\capitalMaster\capitalList.php on line 1044.
+ 1 APPPATH\Views\capitalMaster\capitalList.php(1044): number_format('10,000')
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('capitalMaster/capitalList', [], true)
+ 5 APPPATH\Controllers\CapitalController.php(104): view('capitalMaster/capitalList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-21 07:51:16 --> ErrorException: Undefined variable $totalShares
+[Method: GET, Route: editShareholderTxn/47]
+in APPPATH\Views\shareholderMaster\shareholderEditTxn.php on line 228.
+ 1 APPPATH\Views\shareholderMaster\shareholderEditTxn.php(228): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $totalShares', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\shareholderMaster\\shareholderEditTxn.php', 228)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\shareholderMaster\\shareholderEditTxn.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('shareholderMaster/shareholderEditTxn', [], true)
+ 5 APPPATH\Controllers\ShareholderController.php(2330): view('shareholderMaster/shareholderEditTxn', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->editShareholderTxn('47')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-07-21 11:27:14 --> mysqli_sql_exception: Operand should contain 1 column(s) in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `ekm_cli...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `ekm_cli...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `ekm_cli...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `ekm_cli...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(1027): CodeIgniter\Model->doUpdate(Array, Array)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(863): CodeIgniter\BaseModel->update(Array, Array)
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ClientMasters.php(1148): CodeIgniter\Model->update('170', Array)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-07-21 11:27:14 --> CodeIgniter\Database\Exceptions\DatabaseException: Operand should contain 1 column(s)
+[Method: POST, Route: clientMastersSave]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `ekm_client_master` SET `mr_id` = :mr_id:, `cm_name` = :cm_name:, `cm_pan` = :cm_pan:, `cm_tan` = :cm_tan:, `cm_cin` = :cm_cin:, `cm_mobile_no` = :cm_mobile_no:, `cm_email` = :cm_email:, `cm_credit_period` = :cm_credit_period:, `cm_contact_name` = :cm_contact_name:, `cm_designation` = :cm_designation:, `cm_contact_no` = :cm_contact_no:, `cm_email_ids` = :cm_email_ids:, `cm_country_code` = :cm_country_code:, `cm_std_code` = :cm_std_code:, `csm_id` = :csm_id:, `coc_id` = :coc_id:, `cc_id` = :cc_id:, `scc_id` = :scc_id:, `toi_id` = :toi_id:, `cm_cate_1` = :cm_cate_1:, `cm_cate_2` = :cm_cate_2:, `cm_cate_3` = :cm_cate_3:, `cm_comp_type_id` = :cm_comp_type_id:, `cm_roc` = :cm_roc:, `cm_disposal_remark` = :cm_disposal_remark:, `cm_having_share` = :cm_having_share:, `cm_type_of_company` = :cm_type_of_company:, `cm_date_of_incorporation` = :cm_date_of_incorporation:, `updated_at` = :updated_at:
+WHERE `ekm_client_master`.`cm_id` IN :ekm_client_master.cm_id:', [...], false)
+ 2 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1027): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(863): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\ClientMasters.php(1148): CodeIgniter\Model->update('170', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-21 11:27:14 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Operand should contain 1 column(s)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `ekm_client_master` SET `mr_id` = \'2\', `cm_name` = \'IT Comapny For Limited\', `cm_pan` = \'AAAAA9999A\', `cm_tan` = \'AAAA99999A\', `cm_cin` = \'U12345MH2022PTC123456\', `cm_mobile_no` = \'\', `cm_email` = \'demo@gmail.com\', `cm_credit_period` = \'0\', `cm_contact_name` = \'\', `cm_designation` = \'\', `cm_contact_no` = \'\', `cm_email_ids` = \'\', `cm_country_code` = \'91\', `cm_std_code` = \'0\', `csm_id` = (\'1\',\'2\'), `coc_id` = NULL, `cc_id` = NULL, `scc_id` = NULL, `toi_id` = \'1\', `cm_cate_1` = NULL, `cm_cate_2` = NULL, `cm_cate_3` = NULL, `cm_comp_type_id` = \'1\', `cm_roc` = \'RoC-Delhi\', `cm_disposal_remark` = \'\', `cm_having_share` = \'0\', `cm_type_of_company` = NULL, `cm_date_of_incorporation` = \'2025-07-21\', `updated_at` = \'2025-07-21 11:27:13\'
+WHERE `ekm_client_master`.`cm_id` IN (\'170\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `ekm_client_master` SET `mr_id` = \'2\', `cm_name` = \'IT Comapny For Limited\', `cm_pan` = \'AAAAA9999A\', `cm_tan` = \'AAAA99999A\', `cm_cin` = \'U12345MH2022PTC123456\', `cm_mobile_no` = \'\', `cm_email` = \'demo@gmail.com\', `cm_credit_period` = \'0\', `cm_contact_name` = \'\', `cm_designation` = \'\', `cm_contact_no` = \'\', `cm_email_ids` = \'\', `cm_country_code` = \'91\', `cm_std_code` = \'0\', `csm_id` = (\'1\',\'2\'), `coc_id` = NULL, `cc_id` = NULL, `scc_id` = NULL, `toi_id` = \'1\', `cm_cate_1` = NULL, `cm_cate_2` = NULL, `cm_cate_3` = NULL, `cm_comp_type_id` = \'1\', `cm_roc` = \'RoC-Delhi\', `cm_disposal_remark` = \'\', `cm_having_share` = \'0\', `cm_type_of_company` = NULL, `cm_date_of_incorporation` = \'2025-07-21\', `updated_at` = \'2025-07-21 11:27:13\'
+WHERE `ekm_client_master`.`cm_id` IN (\'170\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `ekm_client_master` SET `mr_id` = :mr_id:, `cm_name` = :cm_name:, `cm_pan` = :cm_pan:, `cm_tan` = :cm_tan:, `cm_cin` = :cm_cin:, `cm_mobile_no` = :cm_mobile_no:, `cm_email` = :cm_email:, `cm_credit_period` = :cm_credit_period:, `cm_contact_name` = :cm_contact_name:, `cm_designation` = :cm_designation:, `cm_contact_no` = :cm_contact_no:, `cm_email_ids` = :cm_email_ids:, `cm_country_code` = :cm_country_code:, `cm_std_code` = :cm_std_code:, `csm_id` = :csm_id:, `coc_id` = :coc_id:, `cc_id` = :cc_id:, `scc_id` = :scc_id:, `toi_id` = :toi_id:, `cm_cate_1` = :cm_cate_1:, `cm_cate_2` = :cm_cate_2:, `cm_cate_3` = :cm_cate_3:, `cm_comp_type_id` = :cm_comp_type_id:, `cm_roc` = :cm_roc:, `cm_disposal_remark` = :cm_disposal_remark:, `cm_having_share` = :cm_having_share:, `cm_type_of_company` = :cm_type_of_company:, `cm_date_of_incorporation` = :cm_date_of_incorporation:, `updated_at` = :updated_at:
+WHERE `ekm_client_master`.`cm_id` IN :ekm_client_master.cm_id:', [...], false)
+ 4 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1027): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(863): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\ClientMasters.php(1148): CodeIgniter\Model->update('170', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-21 11:27:14 --> [Caused by] mysqli_sql_exception: Operand should contain 1 column(s)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('UPDATE `ekm_client_master` SET `mr_id` = \'2\', `cm_name` = \'IT Comapny For Limited\', `cm_pan` = \'AAAAA9999A\', `cm_tan` = \'AAAA99999A\', `cm_cin` = \'U12345MH2022PTC123456\', `cm_mobile_no` = \'\', `cm_email` = \'demo@gmail.com\', `cm_credit_period` = \'0\', `cm_contact_name` = \'\', `cm_designation` = \'\', `cm_contact_no` = \'\', `cm_email_ids` = \'\', `cm_country_code` = \'91\', `cm_std_code` = \'0\', `csm_id` = (\'1\',\'2\'), `coc_id` = NULL, `cc_id` = NULL, `scc_id` = NULL, `toi_id` = \'1\', `cm_cate_1` = NULL, `cm_cate_2` = NULL, `cm_cate_3` = NULL, `cm_comp_type_id` = \'1\', `cm_roc` = \'RoC-Delhi\', `cm_disposal_remark` = \'\', `cm_having_share` = \'0\', `cm_type_of_company` = NULL, `cm_date_of_incorporation` = \'2025-07-21\', `updated_at` = \'2025-07-21 11:27:13\'
+WHERE `ekm_client_master`.`cm_id` IN (\'170\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `ekm_client_master` SET `mr_id` = \'2\', `cm_name` = \'IT Comapny For Limited\', `cm_pan` = \'AAAAA9999A\', `cm_tan` = \'AAAA99999A\', `cm_cin` = \'U12345MH2022PTC123456\', `cm_mobile_no` = \'\', `cm_email` = \'demo@gmail.com\', `cm_credit_period` = \'0\', `cm_contact_name` = \'\', `cm_designation` = \'\', `cm_contact_no` = \'\', `cm_email_ids` = \'\', `cm_country_code` = \'91\', `cm_std_code` = \'0\', `csm_id` = (\'1\',\'2\'), `coc_id` = NULL, `cc_id` = NULL, `scc_id` = NULL, `toi_id` = \'1\', `cm_cate_1` = NULL, `cm_cate_2` = NULL, `cm_cate_3` = NULL, `cm_comp_type_id` = \'1\', `cm_roc` = \'RoC-Delhi\', `cm_disposal_remark` = \'\', `cm_having_share` = \'0\', `cm_type_of_company` = NULL, `cm_date_of_incorporation` = \'2025-07-21\', `updated_at` = \'2025-07-21 11:27:13\'
+WHERE `ekm_client_master`.`cm_id` IN (\'170\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `ekm_client_master` SET `mr_id` = \'2\', `cm_name` = \'IT Comapny For Limited\', `cm_pan` = \'AAAAA9999A\', `cm_tan` = \'AAAA99999A\', `cm_cin` = \'U12345MH2022PTC123456\', `cm_mobile_no` = \'\', `cm_email` = \'demo@gmail.com\', `cm_credit_period` = \'0\', `cm_contact_name` = \'\', `cm_designation` = \'\', `cm_contact_no` = \'\', `cm_email_ids` = \'\', `cm_country_code` = \'91\', `cm_std_code` = \'0\', `csm_id` = (\'1\',\'2\'), `coc_id` = NULL, `cc_id` = NULL, `scc_id` = NULL, `toi_id` = \'1\', `cm_cate_1` = NULL, `cm_cate_2` = NULL, `cm_cate_3` = NULL, `cm_comp_type_id` = \'1\', `cm_roc` = \'RoC-Delhi\', `cm_disposal_remark` = \'\', `cm_having_share` = \'0\', `cm_type_of_company` = NULL, `cm_date_of_incorporation` = \'2025-07-21\', `updated_at` = \'2025-07-21 11:27:13\'
+WHERE `ekm_client_master`.`cm_id` IN (\'170\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `ekm_client_master` SET `mr_id` = :mr_id:, `cm_name` = :cm_name:, `cm_pan` = :cm_pan:, `cm_tan` = :cm_tan:, `cm_cin` = :cm_cin:, `cm_mobile_no` = :cm_mobile_no:, `cm_email` = :cm_email:, `cm_credit_period` = :cm_credit_period:, `cm_contact_name` = :cm_contact_name:, `cm_designation` = :cm_designation:, `cm_contact_no` = :cm_contact_no:, `cm_email_ids` = :cm_email_ids:, `cm_country_code` = :cm_country_code:, `cm_std_code` = :cm_std_code:, `csm_id` = :csm_id:, `coc_id` = :coc_id:, `cc_id` = :cc_id:, `scc_id` = :scc_id:, `toi_id` = :toi_id:, `cm_cate_1` = :cm_cate_1:, `cm_cate_2` = :cm_cate_2:, `cm_cate_3` = :cm_cate_3:, `cm_comp_type_id` = :cm_comp_type_id:, `cm_roc` = :cm_roc:, `cm_disposal_remark` = :cm_disposal_remark:, `cm_having_share` = :cm_having_share:, `cm_type_of_company` = :cm_type_of_company:, `cm_date_of_incorporation` = :cm_date_of_incorporation:, `updated_at` = :updated_at:
+WHERE `ekm_client_master`.`cm_id` IN :ekm_client_master.cm_id:', [...], false)
+ 5 SYSTEMPATH\Model.php(461): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1027): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(863): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\ClientMasters.php(1148): CodeIgniter\Model->update('170', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-21 11:43:42 --> ErrorException: Undefined variable $selectedSegmentIds
+[Method: GET, Route: clientMaster]
+in APPPATH\Views\ClientMaster\clientMaster.php on line 522.
+ 1 APPPATH\Views\ClientMaster\clientMaster.php(522): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $selectedSegmentIds', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php', 522)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMaster', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(440): view('ClientMaster/clientMaster', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')

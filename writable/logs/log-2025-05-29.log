@@ -1,0 +1,692 @@
+CRITICAL - 2025-05-29 04:40:27 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\ClientCapitalDetailsModel::getWithCapitalInfoByMrId
+[Method: GET, Route: capitalList]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\CapitalController.php(37): CodeIgniter\Model->__call('getWithCapitalInfoByMrId', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 04:48:07 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\ClientAuthCapitalModel::getClientAuthCapitalByCmId
+[Method: GET, Route: capitalList]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\CapitalController.php(71): CodeIgniter\Model->__call('getClientAuthCapitalByCmId', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 04:48:09 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\ClientAuthCapitalModel::getClientAuthCapitalByCmId
+[Method: GET, Route: capitalList]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\CapitalController.php(71): CodeIgniter\Model->__call('getClientAuthCapitalByCmId', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 04:51:39 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\ClientAuthCapitalModel::getClientAuthCapitalByCmId
+[Method: GET, Route: capitalList]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\CapitalController.php(71): CodeIgniter\Model->__call('getClientAuthCapitalByCmId', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 04:51:41 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\ClientAuthCapitalModel::getClientAuthCapitalByCmId
+[Method: GET, Route: capitalList]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\CapitalController.php(71): CodeIgniter\Model->__call('getClientAuthCapitalByCmId', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 04:51:45 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\ClientAuthCapitalModel::getClientAuthCapitalByCmId
+[Method: GET, Route: capitalList]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\CapitalController.php(71): CodeIgniter\Model->__call('getClientAuthCapitalByCmId', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:04:36 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 34.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:07:00 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:07:52 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:07:54 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:08:55 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:10:19 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:10:49 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:13:38 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:13:41 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:14:49 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:14:51 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:16:33 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:16:36 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:17:07 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:21:20 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:23:12 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:35:07 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:40:57 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\AuditorPartnerModel::getAuditorAppinmentsByMrId
+[Method: GET, Route: auditorList]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\AuditorController.php(33): CodeIgniter\Model->__call('getAuditorAppinmentsByMrId', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:42:55 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\AuditorPartnerModel::getAuditorAppinmentsByMrId
+[Method: GET, Route: auditorList]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\AuditorController.php(33): CodeIgniter\Model->__call('getAuditorAppinmentsByMrId', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:42:57 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\AuditorPartnerModel::getAuditorAppinmentsByMrId
+[Method: GET, Route: auditorList]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\AuditorController.php(33): CodeIgniter\Model->__call('getAuditorAppinmentsByMrId', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:44:35 --> ErrorException: Undefined array key "am_px_id"
+[Method: GET, Route: auditorList]
+in APPPATH\Views\auditorMaster\auditorList.php on line 57.
+ 1 APPPATH\Views\auditorMaster\auditorList.php(57): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "am_px_id"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorList.php', 57)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('auditorMaster/auditorList', [], true)
+ 5 APPPATH\Controllers\AuditorController.php(35): view('auditorMaster/auditorList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:44:37 --> ErrorException: Undefined array key "am_px_id"
+[Method: GET, Route: auditorList]
+in APPPATH\Views\auditorMaster\auditorList.php on line 57.
+ 1 APPPATH\Views\auditorMaster\auditorList.php(57): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "am_px_id"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorList.php', 57)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('auditorMaster/auditorList', [], true)
+ 5 APPPATH\Controllers\AuditorController.php(35): view('auditorMaster/auditorList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:45:42 --> ErrorException: Undefined array key "aud_name"
+[Method: GET, Route: auditorList]
+in APPPATH\Views\auditorMaster\auditorList.php on line 60.
+ 1 APPPATH\Views\auditorMaster\auditorList.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "aud_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorList.php', 60)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('auditorMaster/auditorList', [], true)
+ 5 APPPATH\Controllers\AuditorController.php(35): view('auditorMaster/auditorList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:45:43 --> ErrorException: Undefined array key "aud_name"
+[Method: GET, Route: auditorList]
+in APPPATH\Views\auditorMaster\auditorList.php on line 60.
+ 1 APPPATH\Views\auditorMaster\auditorList.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "aud_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorList.php', 60)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('auditorMaster/auditorList', [], true)
+ 5 APPPATH\Controllers\AuditorController.php(35): view('auditorMaster/auditorList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:48:41 --> ErrorException: Undefined array key "aud_name"
+[Method: GET, Route: auditorList]
+in APPPATH\Views\auditorMaster\auditorList.php on line 60.
+ 1 APPPATH\Views\auditorMaster\auditorList.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "aud_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorList.php', 60)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('auditorMaster/auditorList', [], true)
+ 5 APPPATH\Controllers\AuditorController.php(36): view('auditorMaster/auditorList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 05:50:02 --> ErrorException: Undefined array key "aud_name"
+[Method: GET, Route: auditorList]
+in APPPATH\Views\auditorMaster\auditorList.php on line 60.
+ 1 APPPATH\Views\auditorMaster\auditorList.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "aud_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorList.php', 60)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('auditorMaster/auditorList', [], true)
+ 5 APPPATH\Controllers\AuditorController.php(36): view('auditorMaster/auditorList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 06:44:22 --> ParseError: syntax error, unexpected single-quoted string "mr_id", expecting "]"
+[Method: GET, Route: auditorList]
+in APPPATH\Models\AuditorAppointmentModel.php on line 13.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Models\\AuditorAppointmentModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\AuditorAppointmentModel')
+ 3 APPPATH\Controllers\AuditorController.php(22): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\AuditorAppointmentModel')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\AuditorController->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 06:46:42 --> ParseError: syntax error, unexpected single-quoted string "mr_id", expecting "]"
+[Method: GET, Route: auditorList]
+in APPPATH\Models\AuditorAppointmentModel.php on line 13.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Models\\AuditorAppointmentModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\AuditorAppointmentModel')
+ 3 APPPATH\Controllers\AuditorController.php(22): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\AuditorAppointmentModel')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\AuditorController->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 06:47:17 --> ParseError: syntax error, unexpected single-quoted string "mr_id", expecting "]"
+[Method: GET, Route: auditorList]
+in APPPATH\Models\AuditorAppointmentModel.php on line 13.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Models\\AuditorAppointmentModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\AuditorAppointmentModel')
+ 3 APPPATH\Controllers\AuditorController.php(22): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\AuditorAppointmentModel')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\AuditorController->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 07:34:30 --> ErrorException: Undefined array key "eau_auditor_name"
+[Method: POST, Route: auditorAppointmentSave]
+in APPPATH\Controllers\AuditorController.php on line 210.
+ 1 APPPATH\Controllers\AuditorController.php(210): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "eau_auditor_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\AuditorController.php', 210)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 07:39:20 --> ErrorException: Undefined array key "eau_auditor_name"
+[Method: POST, Route: auditorAppointmentSave]
+in APPPATH\Controllers\AuditorController.php on line 210.
+ 1 APPPATH\Controllers\AuditorController.php(210): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "eau_auditor_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\AuditorController.php', 210)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 07:42:10 --> ErrorException: Undefined array key "eau_auditor_name"
+[Method: POST, Route: auditorAppointmentSave]
+in APPPATH\Controllers\AuditorController.php on line 210.
+ 1 APPPATH\Controllers\AuditorController.php(210): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "eau_auditor_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\AuditorController.php', 210)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 07:49:42 --> ErrorException: Undefined array key "eau_auditor_name"
+[Method: POST, Route: auditorAppointmentSave]
+in APPPATH\Controllers\AuditorController.php on line 210.
+ 1 APPPATH\Controllers\AuditorController.php(210): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "eau_auditor_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\AuditorController.php', 210)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 09:25:46 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 09:37:35 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 09:39:47 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 09:39:48 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 09:43:11 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 09:43:13 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 09:45:55 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 09:55:46 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 09:55:47 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 09:57:47 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 10:03:34 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 10:15:06 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 10:16:23 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorAdd]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 10:16:27 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 10:16:30 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 10:23:07 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 10:23:08 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 10:23:23 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 10:23:56 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 10:23:58 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 10:24:31 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 10:27:24 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 10:28:03 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 10:28:19 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-29 10:28:45 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')

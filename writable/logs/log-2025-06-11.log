@@ -1,0 +1,183 @@
+CRITICAL - 2025-06-11 06:31:27 --> ErrorException: Undefined array key "din_number"
+[Method: POST, Route: save-company-by-cin]
+in APPPATH\Controllers\ClientMasters.php on line 2923.
+ 1 APPPATH\Controllers\ClientMasters.php(2923): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "din_number"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 2923)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->saveCompanyByCIN()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-11 06:49:28 --> ErrorException: session_start(): Failed to decode session object. Session has been destroyed
+[Method: GET, Route: clientMaster]
+in SYSTEMPATH\Session\Session.php on line 896.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'session_start(): Failed to decode session object. Session has been destroyed', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\system\\Session\\Session.php', 896)
+ 2 SYSTEMPATH\Session\Session.php(896): session_start()
+ 3 SYSTEMPATH\Session\Session.php(242): CodeIgniter\Session\Session->startSession()
+ 4 SYSTEMPATH\Config\Services.php(710): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(312): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 6 SYSTEMPATH\Config\BaseService.php(251): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 7 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 8 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::session()
+ 9 SYSTEMPATH\Config\BaseService.php(202): CodeIgniter\Config\BaseService::__callStatic('session', [])
+10 SYSTEMPATH\Common.php(1000): CodeIgniter\Config\BaseService::get('session')
+11 SYSTEMPATH\Common.php(973): service('session')
+12 APPPATH\Controllers\ClientMasters.php(307): session()
+13 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+14 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+15 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+16 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+17 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+18 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+19 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-11 06:59:23 --> ErrorException: file_get_contents(https://kyc-api.surepass.io/api/v1/corporate/din): Failed to open stream: HTTP request failed! HTTP/1.1 400 BAD REQUEST
+
+[Method: POST, Route: save-company-by-cin]
+in APPPATH\Controllers\ClientMasters.php on line 3019.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'file_get_contents(https://kyc-api.surepass.io/api/v1/corporate/din): Failed to open stream: HTTP request failed! HTTP/1.1 400 BAD REQUEST
+', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 3019)
+ 2 APPPATH\Controllers\ClientMasters.php(3019): file_get_contents('https://kyc-api.surepass.io/api/v1/corporate/din', false, resource (stream-context))
+ 3 APPPATH\Controllers\ClientMasters.php(2972): App\Controllers\ClientMasters->fetchDirectorByDIN('00039309')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->saveCompanyByCIN()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-11 07:44:35 --> ErrorException: file_get_contents(https://kyc-api.surepass.io/api/v1/corporate/din): Failed to open stream: HTTP request failed! HTTP/1.1 400 BAD REQUEST
+
+[Method: POST, Route: save-company-by-cin]
+in APPPATH\Controllers\ClientMasters.php on line 3014.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'file_get_contents(https://kyc-api.surepass.io/api/v1/corporate/din): Failed to open stream: HTTP request failed! HTTP/1.1 400 BAD REQUEST
+', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 3014)
+ 2 APPPATH\Controllers\ClientMasters.php(3014): file_get_contents('https://kyc-api.surepass.io/api/v1/corporate/din', false, resource (stream-context))
+ 3 APPPATH\Controllers\ClientMasters.php(2968): App\Controllers\ClientMasters->fetchDirectorByDIN('00039309')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->saveCompanyByCIN()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-11 08:10:24 --> ErrorException: file_get_contents(https://kyc-api.surepass.io/api/v1/corporate/din): Failed to open stream: HTTP request failed! HTTP/1.1 400 BAD REQUEST
+
+[Method: POST, Route: save-company-by-cin]
+in APPPATH\Controllers\ClientMasters.php on line 3035.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'file_get_contents(https://kyc-api.surepass.io/api/v1/corporate/din): Failed to open stream: HTTP request failed! HTTP/1.1 400 BAD REQUEST
+', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 3035)
+ 2 APPPATH\Controllers\ClientMasters.php(3035): file_get_contents('https://kyc-api.surepass.io/api/v1/corporate/din', false, resource (stream-context))
+ 3 APPPATH\Controllers\ClientMasters.php(2982): App\Controllers\ClientMasters->fetchDirectorByDIN('00039309')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->saveCompanyByCIN()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-11 08:14:22 --> ErrorException: file_get_contents(https://kyc-api.surepass.io/api/v1/corporate/din): Failed to open stream: HTTP request failed! HTTP/1.1 400 BAD REQUEST
+
+[Method: POST, Route: save-company-by-cin]
+in APPPATH\Controllers\ClientMasters.php on line 3036.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'file_get_contents(https://kyc-api.surepass.io/api/v1/corporate/din): Failed to open stream: HTTP request failed! HTTP/1.1 400 BAD REQUEST
+', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 3036)
+ 2 APPPATH\Controllers\ClientMasters.php(3036): file_get_contents('https://kyc-api.surepass.io/api/v1/corporate/din', false, resource (stream-context))
+ 3 APPPATH\Controllers\ClientMasters.php(2982): App\Controllers\ClientMasters->fetchDirectorByDIN('00039309')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->saveCompanyByCIN()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-11 10:58:04 --> ParseError: Invalid numeric literal
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 3052.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-11 11:02:56 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in APPPATH\Controllers\ClientMasters.php on line 3056.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-11 11:10:40 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in APPPATH\Controllers\ClientMasters.php on line 3050.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-11 11:22:44 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in SYSTEMPATH\Debug\Exceptions.php on line 208.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2025-06-11 11:31:02 --> API call failed
+CRITICAL - 2025-06-11 11:31:48 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in SYSTEMPATH\Debug\Exceptions.php on line 208.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-11 11:44:32 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in APPPATH\Controllers\ClientMasters.php on line 3049.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2025-06-11 11:46:47 --> mysqli_sql_exception: Duplicate entry '00039309' for key 'PRIMARY' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ClientMasters.php(3091): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ClientMasters.php(2989): App\Controllers\ClientMasters->fetchDirectorByDIN('00039309')
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ClientMasters->saveCompanyByCIN()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#13 {main}
+ERROR - 2025-06-11 11:47:28 --> mysqli_sql_exception: Duplicate entry '00093322' for key 'PRIMARY' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ClientMasters.php(3091): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ClientMasters.php(2989): App\Controllers\ClientMasters->fetchDirectorByDIN('00093322')
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ClientMasters->saveCompanyByCIN()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#13 {main}
+CRITICAL - 2025-06-11 11:48:02 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in SYSTEMPATH\Debug\Exceptions.php on line 208.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-11 12:06:52 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in APPPATH\Controllers\ClientMasters.php on line 3052.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-11 12:12:58 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in APPPATH\Controllers\ClientMasters.php on line 3053.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-11 12:24:39 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in APPPATH\Controllers\ClientMasters.php on line 3053.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-11 12:28:33 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in APPPATH\Controllers\ClientMasters.php on line 3053.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-11 12:35:15 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in APPPATH\Controllers\ClientMasters.php on line 3053.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()

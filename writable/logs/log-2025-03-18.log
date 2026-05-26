@@ -1,0 +1,210 @@
+ERROR - 2025-03-18 04:42:02 --> mysqli_sql_exception: Can't create table `c0ekmicrobook_db`.`ekm_client_master` (errno: 150 "Foreign key constraint is incorrectly formed") in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `e...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `e...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `e...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `e...')
+#4 D:\XAAMP\htdocs\ekmicrobook\app\Database\Migrations\2025-03-17-101743_CreateEkmClientMaster.php(110): CodeIgniter\Database\Forge->createTable('ekm_client_mast...', true)
+#5 D:\XAAMP\htdocs\ekmicrobook\system\Database\MigrationRunner.php(866): App\Database\Migrations\CreateEkmClientMaster->up()
+#6 D:\XAAMP\htdocs\ekmicrobook\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 D:\XAAMP\htdocs\ekmicrobook\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(360): CodeIgniter\CLI\Console->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 D:\XAAMP\htdocs\ekmicrobook\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-03-18 04:58:01 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'NULL,
+	`cm_email_ids` VARCHAR NULL,
+	`cm_balance` VARCHAR(500) NULL,
+	`csm_id...' at line 11 in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `e...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `e...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `e...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `e...')
+#4 D:\XAAMP\htdocs\ekmicrobook\app\Database\Migrations\2025-03-18-044416_CreateEkmClientMaster.php(105): CodeIgniter\Database\Forge->createTable('ekm_client_mast...')
+#5 D:\XAAMP\htdocs\ekmicrobook\system\Database\MigrationRunner.php(866): App\Database\Migrations\CreateEkmClientMaster->up()
+#6 D:\XAAMP\htdocs\ekmicrobook\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 D:\XAAMP\htdocs\ekmicrobook\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(360): CodeIgniter\CLI\Console->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 D:\XAAMP\htdocs\ekmicrobook\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-03-18 04:58:56 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'NULL,
+	`cm_email_ids` VARCHAR NULL,
+	`cm_balance` VARCHAR(500) NULL,
+	`csm_id...' at line 11 in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `e...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `e...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `e...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `e...')
+#4 D:\XAAMP\htdocs\ekmicrobook\app\Database\Migrations\2025-03-18-044416_CreateEkmClientMaster.php(105): CodeIgniter\Database\Forge->createTable('ekm_client_mast...')
+#5 D:\XAAMP\htdocs\ekmicrobook\system\Database\MigrationRunner.php(866): App\Database\Migrations\CreateEkmClientMaster->up()
+#6 D:\XAAMP\htdocs\ekmicrobook\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 D:\XAAMP\htdocs\ekmicrobook\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(360): CodeIgniter\CLI\Console->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 D:\XAAMP\htdocs\ekmicrobook\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-03-18 05:01:10 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'NULL,
+	`cm_email_ids` VARCHAR NULL,
+	`cm_balance` VARCHAR(500) NULL,
+	`csm_id...' at line 11 in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `e...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `e...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `e...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `e...')
+#4 D:\XAAMP\htdocs\ekmicrobook\app\Database\Migrations\2025-03-18-044416_CreateEkmClientMaster.php(105): CodeIgniter\Database\Forge->createTable('ekm_client_mast...')
+#5 D:\XAAMP\htdocs\ekmicrobook\system\Database\MigrationRunner.php(866): App\Database\Migrations\CreateEkmClientMaster->up()
+#6 D:\XAAMP\htdocs\ekmicrobook\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 D:\XAAMP\htdocs\ekmicrobook\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(360): CodeIgniter\CLI\Console->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 D:\XAAMP\htdocs\ekmicrobook\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-03-18 05:01:43 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'NULL,
+	`cm_email_ids` VARCHAR NULL,
+	`cm_balance` VARCHAR(500) NULL,
+	`csm_id...' at line 11 in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `e...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `e...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `e...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `e...')
+#4 D:\XAAMP\htdocs\ekmicrobook\app\Database\Migrations\2025-03-18-044416_CreateEkmClientMaster.php(105): CodeIgniter\Database\Forge->createTable('ekm_client_mast...')
+#5 D:\XAAMP\htdocs\ekmicrobook\system\Database\MigrationRunner.php(866): App\Database\Migrations\CreateEkmClientMaster->up()
+#6 D:\XAAMP\htdocs\ekmicrobook\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 D:\XAAMP\htdocs\ekmicrobook\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(360): CodeIgniter\CLI\Console->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 D:\XAAMP\htdocs\ekmicrobook\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-03-18 05:04:34 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'NULL,
+	`cm_email_ids` VARCHAR NULL,
+	`cm_balance` VARCHAR(500) NULL,
+	`csm_id...' at line 11 in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `e...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `e...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `e...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `e...')
+#4 D:\XAAMP\htdocs\ekmicrobook\app\Database\Migrations\2025-03-18-044416_CreateEkmClientMaster.php(105): CodeIgniter\Database\Forge->createTable('ekm_client_mast...')
+#5 D:\XAAMP\htdocs\ekmicrobook\system\Database\MigrationRunner.php(866): App\Database\Migrations\CreateEkmClientMaster->up()
+#6 D:\XAAMP\htdocs\ekmicrobook\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 D:\XAAMP\htdocs\ekmicrobook\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(360): CodeIgniter\CLI\Console->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 D:\XAAMP\htdocs\ekmicrobook\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2025-03-18 08:59:29 --> ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif"
+[Method: GET, Route: /]
+in APPPATH\Views\authentication\sign-in.php on line 197.
+ 1 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('authentication/sign-in', [], true)
+ 3 APPPATH\Controllers\Authentication.php(20): view('authentication/sign-in')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Authentication->signin()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Authentication))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-18 10:34:20 --> mysqli_sql_exception: Duplicate entry '' for key 'mr_Usr_id' in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(839): CodeIgniter\Model->doInsert(Array)
+#6 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, false)
+#7 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(750): CodeIgniter\Model->insert(Array, false)
+#8 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\Authentication.php(71): CodeIgniter\BaseModel->save(Array)
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\Authentication->saveData()
+#10 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Authentication))
+#11 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+CRITICAL - 2025-03-18 10:34:20 --> CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry '' for key 'mr_Usr_id'
+[Method: POST, Route: saveData]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_master_reg` (`mr_Usr_id`, `mr_passkey`, `mr_company_name`, `mr_dof`, `mr_gstin`, `mr_pan`, `mr_tan`, `mr_esic`, `mr_epf`, `mr_add1`, `mr_add2`, `mr_add3`, `mr_state`, `mr_pin_code`, `mr_contact_name`, `mr_contact_no`, `mr_contact_email`, `mr_Is_Email_Verified`, `mr_date_reg`, `created_at`, `updated_at`) VALUES (:mr_Usr_id:, :mr_passkey:, :mr_company_name:, :mr_dof:, :mr_gstin:, :mr_pan:, :mr_tan:, :mr_esic:, :mr_epf:, :mr_add1:, :mr_add2:, :mr_add3:, :mr_state:, :mr_pin_code:, :mr_contact_name:, :mr_contact_no:, :mr_contact_email:, :mr_Is_Email_Verified:, :mr_date_reg:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], false)
+ 5 SYSTEMPATH\BaseModel.php(750): CodeIgniter\Model->insert([...], false)
+ 6 APPPATH\Controllers\Authentication.php(71): CodeIgniter\BaseModel->save([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Authentication->saveData()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Authentication))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-18 10:34:20 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Duplicate entry '' for key 'mr_Usr_id'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_master_reg` (`mr_Usr_id`, `mr_passkey`, `mr_company_name`, `mr_dof`, `mr_gstin`, `mr_pan`, `mr_tan`, `mr_esic`, `mr_epf`, `mr_add1`, `mr_add2`, `mr_add3`, `mr_state`, `mr_pin_code`, `mr_contact_name`, `mr_contact_no`, `mr_contact_email`, `mr_Is_Email_Verified`, `mr_date_reg`, `created_at`, `updated_at`) VALUES (\'\', \'$2y$10$S/QDONZrF5EC1H.6IKfSSeXGdV8lsfPqdx3CEe6jhCjKIO4yVwirG\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'N\', \'2025-03-18 10:34:19\', \'2025-03-18 10:34:19\', \'2025-03-18 10:34:19\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_master_reg` (`mr_Usr_id`, `mr_passkey`, `mr_company_name`, `mr_dof`, `mr_gstin`, `mr_pan`, `mr_tan`, `mr_esic`, `mr_epf`, `mr_add1`, `mr_add2`, `mr_add3`, `mr_state`, `mr_pin_code`, `mr_contact_name`, `mr_contact_no`, `mr_contact_email`, `mr_Is_Email_Verified`, `mr_date_reg`, `created_at`, `updated_at`) VALUES (\'\', \'$2y$10$S/QDONZrF5EC1H.6IKfSSeXGdV8lsfPqdx3CEe6jhCjKIO4yVwirG\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'N\', \'2025-03-18 10:34:19\', \'2025-03-18 10:34:19\', \'2025-03-18 10:34:19\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_master_reg` (`mr_Usr_id`, `mr_passkey`, `mr_company_name`, `mr_dof`, `mr_gstin`, `mr_pan`, `mr_tan`, `mr_esic`, `mr_epf`, `mr_add1`, `mr_add2`, `mr_add3`, `mr_state`, `mr_pin_code`, `mr_contact_name`, `mr_contact_no`, `mr_contact_email`, `mr_Is_Email_Verified`, `mr_date_reg`, `created_at`, `updated_at`) VALUES (:mr_Usr_id:, :mr_passkey:, :mr_company_name:, :mr_dof:, :mr_gstin:, :mr_pan:, :mr_tan:, :mr_esic:, :mr_epf:, :mr_add1:, :mr_add2:, :mr_add3:, :mr_state:, :mr_pin_code:, :mr_contact_name:, :mr_contact_no:, :mr_contact_email:, :mr_Is_Email_Verified:, :mr_date_reg:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], false)
+ 7 SYSTEMPATH\BaseModel.php(750): CodeIgniter\Model->insert([...], false)
+ 8 APPPATH\Controllers\Authentication.php(71): CodeIgniter\BaseModel->save([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Authentication->saveData()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Authentication))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-18 10:34:20 --> [Caused by] mysqli_sql_exception: Duplicate entry '' for key 'mr_Usr_id'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ekm_master_reg` (`mr_Usr_id`, `mr_passkey`, `mr_company_name`, `mr_dof`, `mr_gstin`, `mr_pan`, `mr_tan`, `mr_esic`, `mr_epf`, `mr_add1`, `mr_add2`, `mr_add3`, `mr_state`, `mr_pin_code`, `mr_contact_name`, `mr_contact_no`, `mr_contact_email`, `mr_Is_Email_Verified`, `mr_date_reg`, `created_at`, `updated_at`) VALUES (\'\', \'$2y$10$S/QDONZrF5EC1H.6IKfSSeXGdV8lsfPqdx3CEe6jhCjKIO4yVwirG\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'N\', \'2025-03-18 10:34:19\', \'2025-03-18 10:34:19\', \'2025-03-18 10:34:19\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_master_reg` (`mr_Usr_id`, `mr_passkey`, `mr_company_name`, `mr_dof`, `mr_gstin`, `mr_pan`, `mr_tan`, `mr_esic`, `mr_epf`, `mr_add1`, `mr_add2`, `mr_add3`, `mr_state`, `mr_pin_code`, `mr_contact_name`, `mr_contact_no`, `mr_contact_email`, `mr_Is_Email_Verified`, `mr_date_reg`, `created_at`, `updated_at`) VALUES (\'\', \'$2y$10$S/QDONZrF5EC1H.6IKfSSeXGdV8lsfPqdx3CEe6jhCjKIO4yVwirG\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'N\', \'2025-03-18 10:34:19\', \'2025-03-18 10:34:19\', \'2025-03-18 10:34:19\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_master_reg` (`mr_Usr_id`, `mr_passkey`, `mr_company_name`, `mr_dof`, `mr_gstin`, `mr_pan`, `mr_tan`, `mr_esic`, `mr_epf`, `mr_add1`, `mr_add2`, `mr_add3`, `mr_state`, `mr_pin_code`, `mr_contact_name`, `mr_contact_no`, `mr_contact_email`, `mr_Is_Email_Verified`, `mr_date_reg`, `created_at`, `updated_at`) VALUES (\'\', \'$2y$10$S/QDONZrF5EC1H.6IKfSSeXGdV8lsfPqdx3CEe6jhCjKIO4yVwirG\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'\', \'N\', \'2025-03-18 10:34:19\', \'2025-03-18 10:34:19\', \'2025-03-18 10:34:19\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_master_reg` (`mr_Usr_id`, `mr_passkey`, `mr_company_name`, `mr_dof`, `mr_gstin`, `mr_pan`, `mr_tan`, `mr_esic`, `mr_epf`, `mr_add1`, `mr_add2`, `mr_add3`, `mr_state`, `mr_pin_code`, `mr_contact_name`, `mr_contact_no`, `mr_contact_email`, `mr_Is_Email_Verified`, `mr_date_reg`, `created_at`, `updated_at`) VALUES (:mr_Usr_id:, :mr_passkey:, :mr_company_name:, :mr_dof:, :mr_gstin:, :mr_pan:, :mr_tan:, :mr_esic:, :mr_epf:, :mr_add1:, :mr_add2:, :mr_add3:, :mr_state:, :mr_pin_code:, :mr_contact_name:, :mr_contact_no:, :mr_contact_email:, :mr_Is_Email_Verified:, :mr_date_reg:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], false)
+ 8 SYSTEMPATH\BaseModel.php(750): CodeIgniter\Model->insert([...], false)
+ 9 APPPATH\Controllers\Authentication.php(71): CodeIgniter\BaseModel->save([...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Authentication->saveData()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Authentication))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-18 11:35:50 --> mysqli_sql_exception: Incorrect table definition; there can be only one auto column and it must be defined as a key in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `w...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `w...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `w...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `w...')
+#4 D:\XAAMP\htdocs\ekmicrobook\app\Database\Migrations\2025-03-18-113239_CreateWmdPrintZones.php(41): CodeIgniter\Database\Forge->createTable('wmd_print_zones')
+#5 D:\XAAMP\htdocs\ekmicrobook\system\Database\MigrationRunner.php(866): App\Database\Migrations\CreateWmdPrintZones->up()
+#6 D:\XAAMP\htdocs\ekmicrobook\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 D:\XAAMP\htdocs\ekmicrobook\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(360): CodeIgniter\CLI\Console->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 D:\XAAMP\htdocs\ekmicrobook\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}

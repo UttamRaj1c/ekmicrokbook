@@ -1,0 +1,233 @@
+CRITICAL - 2025-04-10 06:17:42 --> ErrorException: Undefined property: App\Controllers\ClientMasters::$clientModel
+[Method: POST, Route: getClientDetails]
+in APPPATH\Controllers\ClientMasters.php on line 882.
+ 1 APPPATH\Controllers\ClientMasters.php(882): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\ClientMasters::$clientModel', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 882)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->getClientDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 06:21:12 --> ErrorException: Undefined property: App\Controllers\ClientMasters::$clientModel
+[Method: POST, Route: getClientDetails]
+in APPPATH\Controllers\ClientMasters.php on line 882.
+ 1 APPPATH\Controllers\ClientMasters.php(882): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\ClientMasters::$clientModel', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 882)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->getClientDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 06:22:36 --> ErrorException: Undefined property: App\Controllers\ClientMasters::$clientModel
+[Method: POST, Route: getClientDetails]
+in APPPATH\Controllers\ClientMasters.php on line 882.
+ 1 APPPATH\Controllers\ClientMasters.php(882): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\ClientMasters::$clientModel', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 882)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->getClientDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 06:22:59 --> ErrorException: Undefined property: App\Controllers\ClientMasters::$clientModel
+[Method: POST, Route: getClientDetails]
+in APPPATH\Controllers\ClientMasters.php on line 882.
+ 1 APPPATH\Controllers\ClientMasters.php(882): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\ClientMasters::$clientModel', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 882)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->getClientDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 06:23:13 --> ErrorException: Undefined property: App\Controllers\ClientMasters::$clientModel
+[Method: POST, Route: getClientDetails]
+in APPPATH\Controllers\ClientMasters.php on line 882.
+ 1 APPPATH\Controllers\ClientMasters.php(882): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\ClientMasters::$clientModel', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 882)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->getClientDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 06:23:44 --> ErrorException: Undefined property: App\Controllers\ClientMasters::$clientModel
+[Method: POST, Route: getClientDetails]
+in APPPATH\Controllers\ClientMasters.php on line 882.
+ 1 APPPATH\Controllers\ClientMasters.php(882): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\ClientMasters::$clientModel', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 882)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->getClientDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 06:23:57 --> ErrorException: Undefined property: App\Controllers\ClientMasters::$clientModel
+[Method: POST, Route: getClientDetails]
+in APPPATH\Controllers\ClientMasters.php on line 882.
+ 1 APPPATH\Controllers\ClientMasters.php(882): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\ClientMasters::$clientModel', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 882)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->getClientDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 06:26:53 --> ErrorException: Undefined property: App\Controllers\ClientMasters::$clientModel
+[Method: POST, Route: getClientDetails]
+in APPPATH\Controllers\ClientMasters.php on line 882.
+ 1 APPPATH\Controllers\ClientMasters.php(882): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\ClientMasters::$clientModel', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 882)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->getClientDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 06:27:40 --> ErrorException: Undefined property: App\Controllers\ClientMasters::$clientModel
+[Method: POST, Route: getClientDetails]
+in APPPATH\Controllers\ClientMasters.php on line 882.
+ 1 APPPATH\Controllers\ClientMasters.php(882): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\ClientMasters::$clientModel', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 882)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->getClientDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 06:38:19 --> ErrorException: Undefined property: App\Controllers\ClientMasters::$clientModel
+[Method: POST, Route: getClientDetails]
+in APPPATH\Controllers\ClientMasters.php on line 888.
+ 1 APPPATH\Controllers\ClientMasters.php(888): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\ClientMasters::$clientModel', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 888)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->getClientDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 07:08:20 --> ErrorException: Undefined property: App\Controllers\ClientMasters::$clientModel
+[Method: POST, Route: getClientDetails]
+in APPPATH\Controllers\ClientMasters.php on line 897.
+ 1 APPPATH\Controllers\ClientMasters.php(897): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\ClientMasters::$clientModel', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 897)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->getClientDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 10:40:13 --> CodeIgniter\Database\Exceptions\DatabaseException: Deletes are not allowed unless they contain a "where" or "like" clause.
+[Method: GET, Route: userDelete/7]
+in SYSTEMPATH\Database\BaseBuilder.php on line 2819.
+ 1 SYSTEMPATH\Model.php(521): CodeIgniter\Database\BaseBuilder->delete()
+ 2 SYSTEMPATH\BaseModel.php(1157): CodeIgniter\Model->doDelete(null, false)
+ 3 APPPATH\Controllers\UsersController.php(97): CodeIgniter\BaseModel->delete()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UsersController->usersDelete('7')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UsersController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 10:46:24 --> ErrorException: Undefined array key "mr_Usr_id "
+[Method: GET, Route: userEdit/6]
+in APPPATH\Views\Users\users-edit.php on line 110.
+ 1 APPPATH\Views\Users\users-edit.php(110): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "mr_Usr_id "', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\Users\\users-edit.php', 110)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\Users\\users-edit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Users/users-edit', [], true)
+ 5 APPPATH\Controllers\UsersController.php(88): view('Users/users-edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UsersController->usersEdit('6')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UsersController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 11:22:22 --> Error: Class "App\Controllers\Time" not found
+[Method: POST, Route: userUpdate]
+in APPPATH\Controllers\UsersController.php on line 138.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UsersController->usersUpdate()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UsersController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 11:23:29 --> Error: Class "App\Controllers\Time" not found
+[Method: POST, Route: userUpdate]
+in APPPATH\Controllers\UsersController.php on line 138.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UsersController->usersUpdate()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UsersController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 11:30:36 --> Error: Class "App\Controllers\Time" not found
+[Method: POST, Route: userUpdate]
+in APPPATH\Controllers\UsersController.php on line 148.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UsersController->usersUpdate()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UsersController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 11:35:17 --> Error: Class "App\Controllers\Time" not found
+[Method: POST, Route: userUpdate]
+in APPPATH\Controllers\UsersController.php on line 152.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UsersController->usersUpdate()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UsersController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 11:40:00 --> ErrorException: Undefined array key "usr_id"
+[Method: POST, Route: userUpdate]
+in APPPATH\Controllers\UsersController.php on line 170.
+ 1 APPPATH\Controllers\UsersController.php(170): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "usr_id"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\UsersController.php', 170)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UsersController->usersUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UsersController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 11:43:21 --> ErrorException: Undefined array key "usr_id"
+[Method: POST, Route: userUpdate]
+in APPPATH\Controllers\UsersController.php on line 170.
+ 1 APPPATH\Controllers\UsersController.php(170): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "usr_id"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\UsersController.php', 170)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UsersController->usersUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UsersController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 11:44:34 --> ErrorException: Undefined array key "usr_id"
+[Method: POST, Route: userUpdate]
+in APPPATH\Controllers\UsersController.php on line 170.
+ 1 APPPATH\Controllers\UsersController.php(170): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "usr_id"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\UsersController.php', 170)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UsersController->usersUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UsersController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-10 11:48:09 --> ErrorException: Undefined array key "usr_id"
+[Method: POST, Route: userUpdate]
+in APPPATH\Controllers\UsersController.php on line 170.
+ 1 APPPATH\Controllers\UsersController.php(170): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "usr_id"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\UsersController.php', 170)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\UsersController->usersUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\UsersController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')

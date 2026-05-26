@@ -1,0 +1,605 @@
+CRITICAL - 2025-03-22 06:32:59 --> Error: Class "App\Controllers\ClientTypeMaster" not found
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 21.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 06:33:57 --> Error: Class "App\Controllers\ClientTypeMaster" not found
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 21.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 06:35:39 --> Error: Class "App\Controllers\ClientTypeMaster" not found
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 21.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 06:35:40 --> Error: Class "App\Controllers\ClientTypeMaster" not found
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 21.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 06:36:02 --> Error: Class "App\Controllers\ClientTypeMaster" not found
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 21.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 06:36:48 --> Error: Class "App\Controllers\ClientSegmentMaster" not found
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 06:36:52 --> Error: Class "App\Controllers\ClientSegmentMaster" not found
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 24.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 06:40:41 --> Error: Class "App\Controllers\ClientSegmentMaster" not found
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 06:42:30 --> Error: Class "App\Controllers\ClientSeqmentMaster" not found
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 06:46:27 --> ErrorException: Undefined variable $clientMasterModel
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 22.
+ 1 APPPATH\Controllers\ClientMasters.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientMasterModel', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php', 22)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 06:48:46 --> ErrorException: Undefined variable $clientMasterModel
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 22.
+ 1 APPPATH\Controllers\ClientMasters.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientMasterModel', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php', 22)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 09:30:03 --> ErrorException: Undefined variable $data
+[Method: GET, Route: clientMasterView/1]
+in APPPATH\Views\ClientMaster\clientMasterView.php on line 77.
+ 1 APPPATH\Views\ClientMaster\clientMasterView.php(77): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterView.php', 77)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterView.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterView', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(113): view('ClientMaster/clientMasterView', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterView('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 09:41:39 --> ErrorException: Undefined variable $clientMasterModel
+[Method: GET, Route: clientMasterDelete/3]
+in APPPATH\Controllers\ClientMasters.php on line 122.
+ 1 APPPATH\Controllers\ClientMasters.php(122): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientMasterModel', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php', 122)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterDelete('3')
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 09:48:15 --> ErrorException: Undefined variable $clientTypeData
+[Method: GET, Route: clientMasterEdit/2]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 193.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientTypeData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 193)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(121): view('ClientMaster/clientMasterEdit')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 09:49:07 --> ErrorException: Undefined variable $clientTypeData
+[Method: GET, Route: clientMasterEdit/2]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 193.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientTypeData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 193)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(121): view('ClientMaster/clientMasterEdit')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 09:50:54 --> ErrorException: Undefined variable $clientTypeData
+[Method: GET, Route: clientMasterEdit/2]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 193.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientTypeData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 193)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(121): view('ClientMaster/clientMasterEdit')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 09:52:20 --> ErrorException: Undefined variable $clientTypeData
+[Method: GET, Route: clientMasterEdit/2]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 193.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientTypeData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 193)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(125): view('ClientMaster/clientMasterEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 09:52:32 --> ErrorException: Undefined variable $clientTypeData
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 193.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientTypeData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 193)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(125): view('ClientMaster/clientMasterEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 09:54:53 --> ErrorException: Undefined variable $clientTypeData
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 193.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientTypeData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 193)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(125): view('ClientMaster/clientMasterEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 09:55:18 --> ErrorException: Undefined variable $clientTypeData
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 193.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientTypeData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 193)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(125): view('ClientMaster/clientMasterEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 09:56:56 --> ErrorException: Undefined variable $clientTypeData
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 193.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientTypeData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 193)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(128): view('ClientMaster/clientMasterEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 09:57:36 --> ErrorException: Undefined variable $clientTypeData
+[Method: GET, Route: clientMasterEdit/2]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 193.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientTypeData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 193)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(128): view('ClientMaster/clientMasterEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 09:58:49 --> ErrorException: Undefined variable $clientTypeData
+[Method: GET, Route: clientMasterEdit/2]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 193.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientTypeData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 193)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(131): view('ClientMaster/clientMasterEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 10:00:41 --> ErrorException: Undefined variable $clientTypeData
+[Method: GET, Route: clientMasterEdit/2]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 193.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientTypeData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 193)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(129): view('ClientMaster/clientMasterEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 10:00:50 --> ErrorException: Undefined variable $clientTypeData
+[Method: GET, Route: clientMasterEdit/2]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 193.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientTypeData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 193)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(129): view('ClientMaster/clientMasterEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('2')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 10:01:39 --> ErrorException: Undefined variable $clientTypeData
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 193.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientTypeData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 193)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(129): view('ClientMaster/clientMasterEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 10:03:20 --> ErrorException: Undefined variable $clientTypeData
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 193.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientTypeData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 193)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(129): view('ClientMaster/clientMasterEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 10:05:23 --> ErrorException: Undefined variable $clientTypeData
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 193.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(193): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientTypeData', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 193)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(125): view('ClientMaster/clientMasterEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 10:14:36 --> ErrorException: Undefined array key "cm_creditPeriods"
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 125.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(125): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cm_creditPeriods"', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 125)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(129): view('ClientMaster/clientMasterEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 10:21:11 --> ErrorException: Undefined array key "cm_creditPeriods"
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 125.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(125): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cm_creditPeriods"', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 125)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(129): view('ClientMaster/clientMasterEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 10:21:29 --> ErrorException: Undefined array key "cm_creditPeriods"
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Views\ClientMaster\clientMasterEdit.php on line 125.
+ 1 APPPATH\Views\ClientMaster\clientMasterEdit.php(125): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cm_creditPeriods"', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php', 125)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMasterEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterEdit', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(129): view('ClientMaster/clientMasterEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasterEdit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 10:47:43 --> ParseError: syntax error, unexpected identifier "session"
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Controllers\ClientMasters.php on line 190.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 10:47:45 --> ParseError: syntax error, unexpected identifier "session"
+[Method: GET, Route: clientMasterList]
+in APPPATH\Controllers\ClientMasters.php on line 190.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 11:05:09 --> ParseError: syntax error, unexpected single-quoted string "gm_pt_seq", expecting "]"
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 76.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 11:06:26 --> ParseError: syntax error, unexpected single-quoted string "gm_pt_seq", expecting "]"
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 76.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 11:06:28 --> ParseError: syntax error, unexpected single-quoted string "gm_pt_seq", expecting "]"
+[Method: GET, Route: clientMasterList]
+in APPPATH\Controllers\ClientMasters.php on line 76.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 11:06:28 --> ParseError: syntax error, unexpected single-quoted string "gm_pt_seq", expecting "]"
+[Method: GET, Route: clientMasterView/2]
+in APPPATH\Controllers\ClientMasters.php on line 76.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 11:06:33 --> ParseError: syntax error, unexpected single-quoted string "gm_pt_seq", expecting "]"
+[Method: GET, Route: clientMasterEdit/2]
+in APPPATH\Controllers\ClientMasters.php on line 76.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 11:08:55 --> ParseError: syntax error, unexpected single-quoted string "gm_pt_seq", expecting "]"
+[Method: GET, Route: clientMasterList]
+in APPPATH\Controllers\ClientMasters.php on line 75.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 11:08:59 --> ParseError: syntax error, unexpected single-quoted string "gm_pt_seq", expecting "]"
+[Method: GET, Route: clientMasterEdit/1]
+in APPPATH\Controllers\ClientMasters.php on line 75.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 11:09:01 --> ParseError: syntax error, unexpected single-quoted string "gm_pt_seq", expecting "]"
+[Method: GET, Route: clientMasterView/1]
+in APPPATH\Controllers\ClientMasters.php on line 75.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 11:09:44 --> ParseError: syntax error, unexpected single-quoted string "gm_pt_seq", expecting "]"
+[Method: GET, Route: clientMasterList]
+in APPPATH\Controllers\ClientMasters.php on line 69.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 11:10:29 --> ParseError: syntax error, unexpected single-quoted string "gm_pt_seq", expecting "]"
+[Method: GET, Route: clientMasterList]
+in APPPATH\Controllers\ClientMasters.php on line 69.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 11:11:02 --> ParseError: syntax error, unexpected single-quoted string "gm_pt_seq", expecting "]"
+[Method: GET, Route: clientMasterList]
+in APPPATH\Controllers\ClientMasters.php on line 69.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 11:11:06 --> ParseError: syntax error, unexpected single-quoted string "gm_pt_seq", expecting "]"
+[Method: GET, Route: clientMasterList]
+in APPPATH\Controllers\ClientMasters.php on line 69.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-22 11:21:23 --> ErrorException: Undefined array key "  gm_pt_gr_name"
+[Method: GET, Route: clientMaster]
+in APPPATH\Views\ClientMaster\clientMaster.php on line 173.
+ 1 APPPATH\Views\ClientMaster\clientMaster.php(173): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "  gm_pt_gr_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMaster.php', 173)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\ClientMaster\\clientMaster.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMaster', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(29): view('ClientMaster/clientMaster', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')

@@ -1,0 +1,338 @@
+CRITICAL - 2025-05-10 05:34:47 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: complianceCreationEdit/1]
+in APPPATH\Views\ComplianceCreation\complianceEdit.php on line 237.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ComplianceCreation/complianceEdit', [], true)
+ 4 APPPATH\Controllers\ComplianceCreation.php(66): view('ComplianceCreation/complianceEdit', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreationEdit('1')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 05:37:23 --> ErrorException: Undefined variable $value
+[Method: GET, Route: complianceCreationEdit/1]
+in APPPATH\Views\ComplianceCreation\complianceEdit.php on line 110.
+ 1 APPPATH\Views\ComplianceCreation\complianceEdit.php(110): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $value', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php', 110)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ComplianceCreation/complianceEdit', [], true)
+ 5 APPPATH\Controllers\ComplianceCreation.php(66): view('ComplianceCreation/complianceEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreationEdit('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 06:53:20 --> ErrorException: Undefined variable $value
+[Method: GET, Route: complianceCalendar/1]
+in APPPATH\Views\ComplianceCreation\complianceView.php on line 272.
+ 1 APPPATH\Views\ComplianceCreation\complianceView.php(272): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $value', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceView.php', 272)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceView.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ComplianceCreation/complianceView', [], true)
+ 5 APPPATH\Controllers\ComplianceCreation.php(142): view('ComplianceCreation/complianceView')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCalendar('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 06:53:48 --> ErrorException: Undefined variable $value
+[Method: GET, Route: complianceCalendar/1]
+in APPPATH\Views\ComplianceCreation\complianceView.php on line 272.
+ 1 APPPATH\Views\ComplianceCreation\complianceView.php(272): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $value', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceView.php', 272)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceView.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ComplianceCreation/complianceView', [], true)
+ 5 APPPATH\Controllers\ComplianceCreation.php(144): view('ComplianceCreation/complianceView')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCalendar('1')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 06:55:16 --> Error: Call to undefined method App\Controllers\ComplianceCreation::find()
+[Method: GET, Route: complianceCalendar/1]
+in APPPATH\Controllers\ComplianceCreation.php on line 144.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCalendar('1')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 06:56:01 --> Error: Call to undefined method App\Controllers\ComplianceCreation::find()
+[Method: GET, Route: complianceCalendar/1]
+in APPPATH\Controllers\ComplianceCreation.php on line 144.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCalendar('1')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 06:56:54 --> Error: Call to undefined method App\Controllers\ComplianceCreation::find()
+[Method: GET, Route: complianceCalendar/1]
+in APPPATH\Controllers\ComplianceCreation.php on line 144.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCalendar('1')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 06:57:16 --> Error: Call to undefined method App\Controllers\ComplianceCreation::first()
+[Method: GET, Route: complianceCalendar/1]
+in APPPATH\Controllers\ComplianceCreation.php on line 144.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCalendar('1')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 06:57:29 --> Error: Call to undefined method App\Controllers\ComplianceCreation::findAll()
+[Method: GET, Route: complianceCalendar/1]
+in APPPATH\Controllers\ComplianceCreation.php on line 144.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCalendar('1')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 07:09:28 --> ErrorException: Undefined variable $id
+[Method: GET, Route: complianceCalendar]
+in APPPATH\Controllers\ComplianceCreation.php on line 144.
+ 1 APPPATH\Controllers\ComplianceCreation.php(144): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $id', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ComplianceCreation.php', 144)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCalendar()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 07:09:40 --> ErrorException: Undefined variable $id
+[Method: GET, Route: complianceCalendar]
+in APPPATH\Controllers\ComplianceCreation.php on line 144.
+ 1 APPPATH\Controllers\ComplianceCreation.php(144): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $id', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ComplianceCreation.php', 144)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCalendar()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 07:10:22 --> ErrorException: Undefined variable $id
+[Method: GET, Route: complianceCalendar]
+in APPPATH\Controllers\ComplianceCreation.php on line 144.
+ 1 APPPATH\Controllers\ComplianceCreation.php(144): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $id', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ComplianceCreation.php', 144)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCalendar()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 10:06:57 --> ErrorException: Undefined variable $clientData
+[Method: GET, Route: capitalContribution]
+in APPPATH\Views\partials\director_nav.php on line 89.
+ 1 APPPATH\Views\partials\director_nav.php(89): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientData', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\director_nav.php', 89)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\director_nav.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/director_nav', null, true)
+ 5 APPPATH\Views\CapitalContribution\capitalContribution.php(16): CodeIgniter\View\View->include('partials/director_nav')
+ 6 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\CapitalContribution\\capitalContribution.php')
+ 7 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('CapitalContribution/capitalContribution', [], true)
+ 9 APPPATH\Controllers\CapitalContributions.php(18): view('CapitalContribution/capitalContribution')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalContributions->capitalContribution()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalContributions))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 10:28:11 --> ErrorException: session_start(): Failed to decode session object. Session has been destroyed
+[Method: GET, Route: capitalContribution]
+in SYSTEMPATH\Session\Session.php on line 896.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->errorHandler(2, 'session_start(): Failed to decode session object. Session has been destroyed', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\system\\Session\\Session.php', 896)
+ 2 SYSTEMPATH\Session\Session.php(896): session_start()
+ 3 SYSTEMPATH\Session\Session.php(242): CodeIgniter\Session\Session->startSession()
+ 4 SYSTEMPATH\Config\Services.php(710): CodeIgniter\Session\Session->start()
+ 5 SYSTEMPATH\Config\BaseService.php(312): CodeIgniter\Config\Services::session(Object(Config\Session), false)
+ 6 SYSTEMPATH\Config\BaseService.php(251): CodeIgniter\Config\BaseService::__callStatic('session', [...])
+ 7 SYSTEMPATH\Config\Services.php(668): CodeIgniter\Config\BaseService::getSharedInstance('session', null)
+ 8 SYSTEMPATH\Config\BaseService.php(321): CodeIgniter\Config\Services::session()
+ 9 SYSTEMPATH\Config\BaseService.php(202): CodeIgniter\Config\BaseService::__callStatic('session', [])
+10 SYSTEMPATH\Common.php(1000): CodeIgniter\Config\BaseService::get('session')
+11 SYSTEMPATH\Common.php(973): service('session')
+12 APPPATH\Views\partials\header.php(73): session()
+13 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\header.php')
+14 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+15 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/header', null, true)
+16 APPPATH\Views\partials\main.php(1): CodeIgniter\View\View->include('partials/header')
+17 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\main.php')
+18 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+19 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render('partials/main', [], true)
+20 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('CapitalContribution/capitalContribution', [], true)
+21 APPPATH\Controllers\CapitalContributions.php(18): view('CapitalContribution/capitalContribution')
+22 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalContributions->capitalContribution()
+23 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalContributions))
+24 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+25 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+26 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+27 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+28 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 10:55:45 --> ErrorException: Undefined variable $clientData
+[Method: GET, Route: capitalContribution]
+in APPPATH\Views\partials\director_nav.php on line 89.
+ 1 APPPATH\Views\partials\director_nav.php(89): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientData', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\director_nav.php', 89)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\director_nav.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/director_nav', null, true)
+ 5 APPPATH\Views\CapitalContribution\capitalContribution.php(21): CodeIgniter\View\View->include('partials/director_nav')
+ 6 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\CapitalContribution\\capitalContribution.php')
+ 7 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('CapitalContribution/capitalContribution', [], true)
+ 9 APPPATH\Controllers\CapitalContributions.php(18): view('CapitalContribution/capitalContribution')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalContributions->capitalContribution()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalContributions))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 11:01:22 --> Error: Class "App\Controllers\ClientMsater" not found
+[Method: GET, Route: capitalContribution]
+in APPPATH\Controllers\CapitalContributions.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalContributions->capitalContribution()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalContributions))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 11:01:24 --> Error: Class "App\Controllers\ClientMsater" not found
+[Method: GET, Route: capitalContribution]
+in APPPATH\Controllers\CapitalContributions.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalContributions->capitalContribution()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalContributions))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 11:02:50 --> Error: Class "App\Controllers\ClientMsater" not found
+[Method: GET, Route: capitalContribution]
+in APPPATH\Controllers\CapitalContributions.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalContributions->capitalContribution()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalContributions))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 11:18:42 --> ErrorException: Cannot declare class App\Controllers\CapitalContributions because the name is already in use
+[Method: GET, Route: capitalContribution]
+in APPPATH\Controllers\CapitalContributions.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 11:24:26 --> ErrorException: Cannot declare class App\Controllers\CapitalContributions because the name is already in use
+[Method: GET, Route: capitalContribution]
+in APPPATH\Controllers\CapitalContributions.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 11:24:40 --> ErrorException: Cannot declare class App\Controllers\CapitalContributions because the name is already in use
+[Method: GET, Route: capitalContribution]
+in APPPATH\Controllers\CapitalContributions.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 11:25:09 --> ErrorException: Cannot declare class App\Controllers\CapitalContributions because the name is already in use
+[Method: GET, Route: capitalContribution]
+in APPPATH\Controllers\CapitalContributions.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 11:25:12 --> ErrorException: Cannot declare class App\Controllers\CapitalContributions because the name is already in use
+[Method: GET, Route: capitalContribution]
+in APPPATH\Controllers\CapitalContributions.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 11:25:37 --> ErrorException: Cannot declare class App\Controllers\CapitalContributions because the name is already in use
+[Method: GET, Route: capitalContribution]
+in APPPATH\Controllers\CapitalContributions.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 11:25:39 --> ErrorException: Cannot declare class App\Controllers\CapitalContributions because the name is already in use
+[Method: GET, Route: capitalContribution]
+in APPPATH\Controllers\CapitalContributions.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-10 11:26:25 --> Error: Class "App\Controllers\ClientMsater" not found
+[Method: GET, Route: capitalContribution]
+in APPPATH\Controllers\CapitalContributions.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalContributions->capitalContribution()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalContributions))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 11:26:26 --> Error: Class "App\Controllers\ClientMsater" not found
+[Method: GET, Route: capitalContribution]
+in APPPATH\Controllers\CapitalContributions.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalContributions->capitalContribution()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalContributions))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 11:27:01 --> Error: Class "App\Controllers\ClientMsater" not found
+[Method: GET, Route: capitalContribution]
+in APPPATH\Controllers\CapitalContributions.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalContributions->capitalContribution()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalContributions))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 11:27:31 --> Error: Class "App\Controllers\ClientMsater" not found
+[Method: GET, Route: capitalContribution]
+in APPPATH\Controllers\CapitalContributions.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalContributions->capitalContribution()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalContributions))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 11:27:52 --> Error: Class "App\Controllers\ClientMsater" not found
+[Method: GET, Route: capitalContribution]
+in APPPATH\Controllers\CapitalContributions.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalContributions->capitalContribution()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalContributions))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-10 11:28:19 --> ErrorException: Undefined variable $clientData
+[Method: GET, Route: capitalContribution]
+in APPPATH\Views\partials\director_nav.php on line 89.
+ 1 APPPATH\Views\partials\director_nav.php(89): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientData', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\director_nav.php', 89)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\director_nav.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/director_nav', null, true)
+ 5 APPPATH\Views\CapitalContribution\capitalContribution.php(17): CodeIgniter\View\View->include('partials/director_nav')
+ 6 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\CapitalContribution\\capitalContribution.php')
+ 7 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('CapitalContribution/capitalContribution', [], true)
+ 9 APPPATH\Controllers\CapitalContributions.php(18): view('CapitalContribution/capitalContribution')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalContributions->capitalContribution()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalContributions))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')

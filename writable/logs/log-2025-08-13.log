@@ -1,0 +1,15 @@
+CRITICAL - 2025-08-13 19:39:27 --> ErrorException: Undefined array key "dm_Period"
+[Method: GET, Route: directorList]
+in APPPATH\Views\directorMaster\directorList.php on line 368.
+ 1 APPPATH\Views\directorMaster\directorList.php(368): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "dm_Period"', 'C:\\xampp\\htdocs\\ekmicrobook_1\\app\\Views\\directorMaster\\directorList.php', 368)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\ekmicrobook_1\\app\\Views\\directorMaster\\directorList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('directorMaster/directorList', [], true)
+ 5 APPPATH\Controllers\DirectorController.php(336): view('directorMaster/directorList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorsList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1\\public\\index.php')

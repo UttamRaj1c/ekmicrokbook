@@ -1,0 +1,1426 @@
+CRITICAL - 2025-06-26 07:51:24 --> ErrorException: Undefined array key "cp_id"
+[Method: GET, Route: capitalList]
+in APPPATH\Views\capitalMaster\capitalList.php on line 961.
+ 1 APPPATH\Views\capitalMaster\capitalList.php(961): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cp_id"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php', 961)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('capitalMaster/capitalList', [], true)
+ 5 APPPATH\Controllers\CapitalController.php(101): view('capitalMaster/capitalList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 09:19:30 --> ErrorException: Undefined array key "paid_cap_class "
+[Method: GET, Route: capitalList]
+in APPPATH\Views\capitalMaster\capitalList.php on line 1668.
+ 1 APPPATH\Views\capitalMaster\capitalList.php(1668): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "paid_cap_class "', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php', 1668)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('capitalMaster/capitalList', [], true)
+ 5 APPPATH\Controllers\CapitalController.php(101): view('capitalMaster/capitalList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 09:21:39 --> ErrorException: Undefined array key "paid_cap_class "
+[Method: GET, Route: capitalList]
+in APPPATH\Views\capitalMaster\capitalList.php on line 1668.
+ 1 APPPATH\Views\capitalMaster\capitalList.php(1668): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "paid_cap_class "', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php', 1668)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('capitalMaster/capitalList', [], true)
+ 5 APPPATH\Controllers\CapitalController.php(101): view('capitalMaster/capitalList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 09:25:33 --> ErrorException: Undefined array key "paid_cap_class "
+[Method: GET, Route: capitalList]
+in APPPATH\Views\capitalMaster\capitalList.php on line 1668.
+ 1 APPPATH\Views\capitalMaster\capitalList.php(1668): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "paid_cap_class "', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php', 1668)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\capitalMaster\\capitalList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('capitalMaster/capitalList', [], true)
+ 5 APPPATH\Controllers\CapitalController.php(103): view('capitalMaster/capitalList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-26 10:14:52 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_sha...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_sha...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_sha...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_sha...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-26 10:14:52 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+[Method: GET, Route: shareholderList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:14:52 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:14:52 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:22:08 --> ParseError: syntax error, unexpected token "}", expecting ";"
+[Method: GET, Route: shareholderList]
+in APPPATH\Controllers\ShareholderController.php on line 367.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ShareholderController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ShareholderController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ShareholderController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ShareholderController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:22:10 --> ParseError: syntax error, unexpected token "}", expecting ";"
+[Method: GET, Route: shareholderList]
+in APPPATH\Controllers\ShareholderController.php on line 367.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ShareholderController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ShareholderController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ShareholderController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ShareholderController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-26 10:22:54 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_sha...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_sha...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_sha...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_sha...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-26 10:22:54 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+[Method: GET, Route: shareholderList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:22:54 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:22:54 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-26 10:26:46 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_sha...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_sha...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_sha...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_sha...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-26 10:26:46 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+[Method: GET, Route: shareholderList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:26:46 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:26:46 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-26 10:26:48 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_sha...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_sha...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_sha...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_sha...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-26 10:26:48 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+[Method: GET, Route: shareholderList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:26:48 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:26:48 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-26 10:27:33 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_sha...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_sha...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_sha...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_sha...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-26 10:27:33 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+[Method: GET, Route: shareholderList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:27:33 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:27:33 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-26 10:27:35 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_sha...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_sha...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_sha...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_sha...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-26 10:27:35 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+[Method: GET, Route: shareholderList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:27:35 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:27:35 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\ShareholderController.php(331): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-26 10:30:29 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_sha...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_sha...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_sha...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_sha...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ShareholderController.php(337): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-26 10:30:29 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+[Method: GET, Route: shareholderList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\ShareholderController.php(337): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:30:29 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\ShareholderController.php(337): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:30:29 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\ShareholderController.php(337): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-26 10:30:32 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_sha...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_sha...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_sha...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_sha...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ShareholderController.php(337): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-26 10:30:32 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+[Method: GET, Route: shareholderList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\ShareholderController.php(337): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:30:32 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\ShareholderController.php(337): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:30:32 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\ShareholderController.php(337): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-26 10:44:54 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_sha...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_sha...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_sha...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_sha...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ShareholderController.php(342): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-26 10:44:54 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+[Method: GET, Route: shareholderList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\ShareholderController.php(342): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:44:54 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\ShareholderController.php(342): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:44:54 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\ShareholderController.php(342): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-26 10:46:32 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_sha...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_sha...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_sha...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_sha...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ShareholderController.php(342): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-26 10:46:32 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+[Method: GET, Route: shareholderList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\ShareholderController.php(342): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:46:32 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\ShareholderController.php(342): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 10:46:32 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = \'54\'
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\ShareholderController.php(342): App\Models\ShareholderTransactionModel->getShareholderByClientId('54')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 12:30:13 --> Error: Class "App\Controllers\DirectorMaster" not found
+[Method: GET, Route: shareholderImportData/6]
+in APPPATH\Controllers\ShareholderController.php on line 1463.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholderImportData('6')
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 12:34:45 --> ErrorException: Undefined array key "shm_nick_name"
+[Method: GET, Route: shareholderImportData/6]
+in APPPATH\Views\shareholderMaster\shareholderEdit.php on line 54.
+ 1 APPPATH\Views\shareholderMaster\shareholderEdit.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "shm_nick_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\shareholderMaster\\shareholderEdit.php', 54)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\shareholderMaster\\shareholderEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('shareholderMaster/shareholderEdit', [], true)
+ 5 APPPATH\Controllers\ShareholderController.php(1486): view('shareholderMaster/shareholderEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholderImportData('6')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-26 12:35:20 --> ErrorException: Undefined variable $shareholderData
+[Method: GET, Route: shareholderImportData/6]
+in APPPATH\Views\shareholderMaster\shareholderEdit.php on line 54.
+ 1 APPPATH\Views\shareholderMaster\shareholderEdit.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $shareholderData', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\shareholderMaster\\shareholderEdit.php', 54)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\shareholderMaster\\shareholderEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('shareholderMaster/shareholderEdit', [], true)
+ 5 APPPATH\Controllers\ShareholderController.php(1486): view('shareholderMaster/shareholderEdit')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholderImportData('6')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')

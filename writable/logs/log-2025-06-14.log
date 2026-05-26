@@ -1,0 +1,891 @@
+CRITICAL - 2025-06-14 04:43:11 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 05:08:41 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 05:11:43 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 05:13:07 --> ParseError: syntax error, unexpected token "}", expecting ";"
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 320.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DirectorController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\DirectorController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\DirectorController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\DirectorController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 05:13:17 --> ParseError: syntax error, unexpected token "}", expecting ";"
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 320.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DirectorController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\DirectorController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\DirectorController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\DirectorController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 05:20:18 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-14 06:41:48 --> mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_mr_id_foreign` FOREIGN KEY (`mr_id`) REFERENCES `ekm_master_reg` (`mr_id`) ON DELETE CASCADE ON UPDATE CASCADE) in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(839): CodeIgniter\Model->doInsert(Array)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ClientMasters.php(1121): CodeIgniter\Model->insert(Array)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-14 06:41:48 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_mr_id_foreign` FOREIGN KEY (`mr_id`) REFERENCES `ekm_master_reg` (`mr_id`) ON DELETE CASCADE ON UPDATE CASCADE)
+[Method: POST, Route: clientMastersSave]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_pan`, `cm_tan`, `cm_cin`, `cm_mobile_no`, `cm_email`, `cm_credit_period`, `cm_contact_name`, `cm_designation`, `cm_contact_no`, `cm_email_ids`, `csm_id`, `coc_id`, `cc_id`, `scc_id`, `toi_id`, `cm_cate_1`, `cm_cate_2`, `cm_cate_3`, `cm_comp_type_id`, `cm_roc`, `cm_disposal_remark`, `cm_having_share`, `cm_date_of_incorporation`, `created_at`, `updated_at`) VALUES (:mr_id:, :cm_name:, :cm_pan:, :cm_tan:, :cm_cin:, :cm_mobile_no:, :cm_email:, :cm_credit_period:, :cm_contact_name:, :cm_designation:, :cm_contact_no:, :cm_email_ids:, :csm_id:, :coc_id:, :cc_id:, :scc_id:, :toi_id:, :cm_cate_1:, :cm_cate_2:, :cm_cate_3:, :cm_comp_type_id:, :cm_roc:, :cm_disposal_remark:, :cm_having_share:, :cm_date_of_incorporation:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\ClientMasters.php(1121): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 06:41:48 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_mr_id_foreign` FOREIGN KEY (`mr_id`) REFERENCES `ekm_master_reg` (`mr_id`) ON DELETE CASCADE ON UPDATE CASCADE)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_pan`, `cm_tan`, `cm_cin`, `cm_mobile_no`, `cm_email`, `cm_credit_period`, `cm_contact_name`, `cm_designation`, `cm_contact_no`, `cm_email_ids`, `csm_id`, `coc_id`, `cc_id`, `scc_id`, `toi_id`, `cm_cate_1`, `cm_cate_2`, `cm_cate_3`, `cm_comp_type_id`, `cm_roc`, `cm_disposal_remark`, `cm_having_share`, `cm_date_of_incorporation`, `created_at`, `updated_at`) VALUES (\'2\', \'GRAPHISADS LIMITED\', \'\', \'\', \'L35999DL1987PLC029334\', \'\', \'ga@graphisads.com\', \'\', \'\', \'\', \'\', \'\', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, \'1\', \'RoC-Delhi\', \'\', NULL, \'1987-09-25\', \'2025-06-14 06:41:48\', \'2025-06-14 06:41:48\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_pan`, `cm_tan`, `cm_cin`, `cm_mobile_no`, `cm_email`, `cm_credit_period`, `cm_contact_name`, `cm_designation`, `cm_contact_no`, `cm_email_ids`, `csm_id`, `coc_id`, `cc_id`, `scc_id`, `toi_id`, `cm_cate_1`, `cm_cate_2`, `cm_cate_3`, `cm_comp_type_id`, `cm_roc`, `cm_disposal_remark`, `cm_having_share`, `cm_date_of_incorporation`, `created_at`, `updated_at`) VALUES (\'2\', \'GRAPHISADS LIMITED\', \'\', \'\', \'L35999DL1987PLC029334\', \'\', \'ga@graphisads.com\', \'\', \'\', \'\', \'\', \'\', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, \'1\', \'RoC-Delhi\', \'\', NULL, \'1987-09-25\', \'2025-06-14 06:41:48\', \'2025-06-14 06:41:48\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_pan`, `cm_tan`, `cm_cin`, `cm_mobile_no`, `cm_email`, `cm_credit_period`, `cm_contact_name`, `cm_designation`, `cm_contact_no`, `cm_email_ids`, `csm_id`, `coc_id`, `cc_id`, `scc_id`, `toi_id`, `cm_cate_1`, `cm_cate_2`, `cm_cate_3`, `cm_comp_type_id`, `cm_roc`, `cm_disposal_remark`, `cm_having_share`, `cm_date_of_incorporation`, `created_at`, `updated_at`) VALUES (:mr_id:, :cm_name:, :cm_pan:, :cm_tan:, :cm_cin:, :cm_mobile_no:, :cm_email:, :cm_credit_period:, :cm_contact_name:, :cm_designation:, :cm_contact_no:, :cm_email_ids:, :csm_id:, :coc_id:, :cc_id:, :scc_id:, :toi_id:, :cm_cate_1:, :cm_cate_2:, :cm_cate_3:, :cm_comp_type_id:, :cm_roc:, :cm_disposal_remark:, :cm_having_share:, :cm_date_of_incorporation:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\ClientMasters.php(1121): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 06:41:48 --> [Caused by] mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`c0ekmicrobook_db`.`ekm_client_master`, CONSTRAINT `ekm_client_master_mr_id_foreign` FOREIGN KEY (`mr_id`) REFERENCES `ekm_master_reg` (`mr_id`) ON DELETE CASCADE ON UPDATE CASCADE)
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_pan`, `cm_tan`, `cm_cin`, `cm_mobile_no`, `cm_email`, `cm_credit_period`, `cm_contact_name`, `cm_designation`, `cm_contact_no`, `cm_email_ids`, `csm_id`, `coc_id`, `cc_id`, `scc_id`, `toi_id`, `cm_cate_1`, `cm_cate_2`, `cm_cate_3`, `cm_comp_type_id`, `cm_roc`, `cm_disposal_remark`, `cm_having_share`, `cm_date_of_incorporation`, `created_at`, `updated_at`) VALUES (\'2\', \'GRAPHISADS LIMITED\', \'\', \'\', \'L35999DL1987PLC029334\', \'\', \'ga@graphisads.com\', \'\', \'\', \'\', \'\', \'\', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, \'1\', \'RoC-Delhi\', \'\', NULL, \'1987-09-25\', \'2025-06-14 06:41:48\', \'2025-06-14 06:41:48\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_pan`, `cm_tan`, `cm_cin`, `cm_mobile_no`, `cm_email`, `cm_credit_period`, `cm_contact_name`, `cm_designation`, `cm_contact_no`, `cm_email_ids`, `csm_id`, `coc_id`, `cc_id`, `scc_id`, `toi_id`, `cm_cate_1`, `cm_cate_2`, `cm_cate_3`, `cm_comp_type_id`, `cm_roc`, `cm_disposal_remark`, `cm_having_share`, `cm_date_of_incorporation`, `created_at`, `updated_at`) VALUES (\'2\', \'GRAPHISADS LIMITED\', \'\', \'\', \'L35999DL1987PLC029334\', \'\', \'ga@graphisads.com\', \'\', \'\', \'\', \'\', \'\', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, \'1\', \'RoC-Delhi\', \'\', NULL, \'1987-09-25\', \'2025-06-14 06:41:48\', \'2025-06-14 06:41:48\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_pan`, `cm_tan`, `cm_cin`, `cm_mobile_no`, `cm_email`, `cm_credit_period`, `cm_contact_name`, `cm_designation`, `cm_contact_no`, `cm_email_ids`, `csm_id`, `coc_id`, `cc_id`, `scc_id`, `toi_id`, `cm_cate_1`, `cm_cate_2`, `cm_cate_3`, `cm_comp_type_id`, `cm_roc`, `cm_disposal_remark`, `cm_having_share`, `cm_date_of_incorporation`, `created_at`, `updated_at`) VALUES (\'2\', \'GRAPHISADS LIMITED\', \'\', \'\', \'L35999DL1987PLC029334\', \'\', \'ga@graphisads.com\', \'\', \'\', \'\', \'\', \'\', NULL, NULL, NULL, NULL, NULL, NULL, NULL, NULL, \'1\', \'RoC-Delhi\', \'\', NULL, \'1987-09-25\', \'2025-06-14 06:41:48\', \'2025-06-14 06:41:48\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_client_master` (`mr_id`, `cm_name`, `cm_pan`, `cm_tan`, `cm_cin`, `cm_mobile_no`, `cm_email`, `cm_credit_period`, `cm_contact_name`, `cm_designation`, `cm_contact_no`, `cm_email_ids`, `csm_id`, `coc_id`, `cc_id`, `scc_id`, `toi_id`, `cm_cate_1`, `cm_cate_2`, `cm_cate_3`, `cm_comp_type_id`, `cm_roc`, `cm_disposal_remark`, `cm_having_share`, `cm_date_of_incorporation`, `created_at`, `updated_at`) VALUES (:mr_id:, :cm_name:, :cm_pan:, :cm_tan:, :cm_cin:, :cm_mobile_no:, :cm_email:, :cm_credit_period:, :cm_contact_name:, :cm_designation:, :cm_contact_no:, :cm_email_ids:, :csm_id:, :coc_id:, :cc_id:, :scc_id:, :toi_id:, :cm_cate_1:, :cm_cate_2:, :cm_cate_3:, :cm_comp_type_id:, :cm_roc:, :cm_disposal_remark:, :cm_having_share:, :cm_date_of_incorporation:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\ClientMasters.php(1121): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-14 06:54:44 --> Director insert failed: Undefined array key "din_number"
+ERROR - 2025-06-14 06:54:44 --> Director insert failed: Undefined array key "din_number"
+ERROR - 2025-06-14 06:54:44 --> Director insert failed: Undefined array key "din_number"
+ERROR - 2025-06-14 06:54:44 --> Director insert failed: Undefined array key "din_number"
+ERROR - 2025-06-14 06:54:44 --> Director insert failed: Undefined array key "din_number"
+ERROR - 2025-06-14 06:54:44 --> Director insert failed: Undefined array key "din_number"
+ERROR - 2025-06-14 06:54:44 --> Director insert failed: Undefined array key "din_number"
+ERROR - 2025-06-14 06:54:44 --> Director insert failed: Undefined array key "din_number"
+ERROR - 2025-06-14 07:00:14 --> Director insert failed: Undefined array key "din_number"
+ERROR - 2025-06-14 07:00:14 --> Director insert failed: Undefined array key "din_number"
+ERROR - 2025-06-14 07:00:14 --> Director insert failed: Undefined array key "din_number"
+ERROR - 2025-06-14 07:00:14 --> Director insert failed: Undefined array key "din_number"
+ERROR - 2025-06-14 07:00:14 --> Director insert failed: Undefined array key "din_number"
+ERROR - 2025-06-14 07:00:14 --> Director insert failed: Undefined array key "din_number"
+ERROR - 2025-06-14 07:00:14 --> Director insert failed: Undefined array key "din_number"
+ERROR - 2025-06-14 07:00:14 --> Director insert failed: Undefined array key "din_number"
+ERROR - 2025-06-14 07:03:59 --> Director insert failed for DIN: N/A — Undefined array key "din_number"
+ERROR - 2025-06-14 07:03:59 --> Director insert failed for DIN: N/A — Undefined array key "din_number"
+ERROR - 2025-06-14 07:03:59 --> Director insert failed for DIN: N/A — Undefined array key "din_number"
+ERROR - 2025-06-14 07:03:59 --> Director insert failed for DIN: N/A — Undefined array key "din_number"
+ERROR - 2025-06-14 07:03:59 --> Director insert failed for DIN: N/A — Undefined array key "din_number"
+ERROR - 2025-06-14 07:03:59 --> Director insert failed for DIN: N/A — Undefined array key "din_number"
+ERROR - 2025-06-14 07:03:59 --> Director insert failed for DIN: N/A — Undefined array key "din_number"
+ERROR - 2025-06-14 07:03:59 --> Director insert failed for DIN: N/A — Undefined array key "din_number"
+ERROR - 2025-06-14 07:20:10 --> Director insert failed for DIN: N/A — Undefined array key "din_number"
+ERROR - 2025-06-14 07:20:10 --> Director insert failed for DIN: N/A — Undefined array key "din_number"
+ERROR - 2025-06-14 07:20:10 --> Director insert failed for DIN: N/A — Undefined array key "din_number"
+ERROR - 2025-06-14 07:20:10 --> Director insert failed for DIN: N/A — Undefined array key "din_number"
+ERROR - 2025-06-14 07:20:10 --> Director insert failed for DIN: N/A — Undefined array key "din_number"
+ERROR - 2025-06-14 07:20:10 --> Director insert failed for DIN: N/A — Undefined array key "din_number"
+ERROR - 2025-06-14 07:20:10 --> Director insert failed for DIN: N/A — Undefined array key "din_number"
+ERROR - 2025-06-14 07:20:10 --> Director insert failed for DIN: N/A — Undefined array key "din_number"
+CRITICAL - 2025-06-14 07:26:15 --> ErrorException: Array to string conversion
+[Method: POST, Route: clientMastersSave]
+in APPPATH\Controllers\ClientMasters.php on line 1158.
+ 1 APPPATH\Controllers\ClientMasters.php(1158): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 1158)
+ 2 APPPATH\Controllers\ClientMasters.php(1132): App\Controllers\ClientMasters->directorMasterDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '322', '8')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 07:26:35 --> ErrorException: Array to string conversion
+[Method: POST, Route: clientMastersSave]
+in APPPATH\Controllers\ClientMasters.php on line 1158.
+ 1 APPPATH\Controllers\ClientMasters.php(1158): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 1158)
+ 2 APPPATH\Controllers\ClientMasters.php(1132): App\Controllers\ClientMasters->directorMasterDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '322', '8')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 07:29:55 --> ErrorException: Array to string conversion
+[Method: POST, Route: clientMastersSave]
+in APPPATH\Controllers\ClientMasters.php on line 1158.
+ 1 APPPATH\Controllers\ClientMasters.php(1158): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 1158)
+ 2 APPPATH\Controllers\ClientMasters.php(1132): App\Controllers\ClientMasters->directorMasterDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), 323, '8')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 07:31:17 --> ErrorException: Array to string conversion
+[Method: POST, Route: clientMastersSave]
+in APPPATH\Controllers\ClientMasters.php on line 1158.
+ 1 APPPATH\Controllers\ClientMasters.php(1158): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 1158)
+ 2 APPPATH\Controllers\ClientMasters.php(1132): App\Controllers\ClientMasters->directorMasterDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '323', '8')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 07:32:52 --> ErrorException: Array to string conversion
+[Method: POST, Route: clientMastersSave]
+in APPPATH\Controllers\ClientMasters.php on line 1158.
+ 1 APPPATH\Controllers\ClientMasters.php(1158): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 1158)
+ 2 APPPATH\Controllers\ClientMasters.php(1132): App\Controllers\ClientMasters->directorMasterDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '323', '8')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 07:34:29 --> ErrorException: Array to string conversion
+[Method: POST, Route: clientMastersSave]
+in APPPATH\Controllers\ClientMasters.php on line 1158.
+ 1 APPPATH\Controllers\ClientMasters.php(1158): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 1158)
+ 2 APPPATH\Controllers\ClientMasters.php(1132): App\Controllers\ClientMasters->directorMasterDetailsApi('323', '8')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-14 08:28:34 --> mysqli_sql_exception: Unknown column 'ekm_director_qk_txn.dm_din' in 'on clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_dir...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_dir...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_dir...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_dir...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\DirectorTransactionModel.php(72): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(326): App\Models\DirectorTransactionModel->getDirectorTransactionByClientId(324)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorsList()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-14 08:28:34 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ekm_director_qk_txn.dm_din' in 'on clause'
+[Method: GET, Route: directorList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = :ekm_director_qk_txn.cm_id:
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\DirectorTransactionModel.php(72): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\DirectorController.php(326): App\Models\DirectorTransactionModel->getDirectorTransactionByClientId(324)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorsList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 08:28:34 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ekm_director_qk_txn.dm_din' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = 324
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = 324
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = :ekm_director_qk_txn.cm_id:
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\DirectorTransactionModel.php(72): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\DirectorController.php(326): App\Models\DirectorTransactionModel->getDirectorTransactionByClientId(324)
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorsList()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 08:28:34 --> [Caused by] mysqli_sql_exception: Unknown column 'ekm_director_qk_txn.dm_din' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = 324
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = 324
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = 324
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = :ekm_director_qk_txn.cm_id:
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\DirectorTransactionModel.php(72): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\DirectorController.php(326): App\Models\DirectorTransactionModel->getDirectorTransactionByClientId(324)
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorsList()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-14 08:28:49 --> mysqli_sql_exception: Unknown column 'ekm_director_qk_txn.dm_din' in 'on clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_dir...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_dir...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_dir...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_dir...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\DirectorTransactionModel.php(72): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(326): App\Models\DirectorTransactionModel->getDirectorTransactionByClientId(324)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorsList()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-14 08:28:49 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ekm_director_qk_txn.dm_din' in 'on clause'
+[Method: GET, Route: directorList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = :ekm_director_qk_txn.cm_id:
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\DirectorTransactionModel.php(72): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\DirectorController.php(326): App\Models\DirectorTransactionModel->getDirectorTransactionByClientId(324)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorsList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 08:28:49 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ekm_director_qk_txn.dm_din' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = 324
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = 324
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = :ekm_director_qk_txn.cm_id:
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\DirectorTransactionModel.php(72): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\DirectorController.php(326): App\Models\DirectorTransactionModel->getDirectorTransactionByClientId(324)
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorsList()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 08:28:49 --> [Caused by] mysqli_sql_exception: Unknown column 'ekm_director_qk_txn.dm_din' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = 324
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = 324
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = 324
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = :ekm_director_qk_txn.cm_id:
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\DirectorTransactionModel.php(72): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\DirectorController.php(326): App\Models\DirectorTransactionModel->getDirectorTransactionByClientId(324)
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorsList()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-14 08:29:13 --> mysqli_sql_exception: Unknown column 'ekm_director_qk_txn.dm_din' in 'on clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_dir...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_dir...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_dir...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_dir...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\DirectorTransactionModel.php(72): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(326): App\Models\DirectorTransactionModel->getDirectorTransactionByClientId(324)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorsList()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-14 08:29:13 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ekm_director_qk_txn.dm_din' in 'on clause'
+[Method: GET, Route: directorList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = :ekm_director_qk_txn.cm_id:
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\DirectorTransactionModel.php(72): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\DirectorController.php(326): App\Models\DirectorTransactionModel->getDirectorTransactionByClientId(324)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorsList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 08:29:13 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ekm_director_qk_txn.dm_din' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = 324
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = 324
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = :ekm_director_qk_txn.cm_id:
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\DirectorTransactionModel.php(72): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\DirectorController.php(326): App\Models\DirectorTransactionModel->getDirectorTransactionByClientId(324)
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorsList()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 08:29:13 --> [Caused by] mysqli_sql_exception: Unknown column 'ekm_director_qk_txn.dm_din' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = 324
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = 324
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = 324
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_director_qk_txn`.*, `ekm_director_master`.`dm_name`, `ekm_director_master`.`dm_nick_name`, `ekm_director_master`.`dm_din`, `ekm_director_master`.`dm_dob`, `ekm_director_master`.`dm_pan`, `ekm_director_master`.`dm_contact_no`, `ekm_director_master`.`dm_email`
+FROM `ekm_director_qk_txn`
+LEFT JOIN `ekm_director_master` ON `ekm_director_master`.`dm_din` = `ekm_director_qk_txn`.`dm_din`
+WHERE `ekm_director_qk_txn`.`cm_id` = :ekm_director_qk_txn.cm_id:
+ORDER BY `ekm_director_qk_txn`.`ekm_d_txn_id` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\DirectorTransactionModel.php(72): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\DirectorController.php(326): App\Models\DirectorTransactionModel->getDirectorTransactionByClientId(324)
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorsList()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-14 09:08:37 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_sha...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_sha...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_sha...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_sha...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ShareholderController.php(330): App\Models\ShareholderTransactionModel->getShareholderByClientId(324)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-14 09:08:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+[Method: GET, Route: shareholderList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\ShareholderController.php(330): App\Models\ShareholderTransactionModel->getShareholderByClientId(324)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 09:08:37 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = 324
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = 324
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\ShareholderController.php(330): App\Models\ShareholderTransactionModel->getShareholderByClientId(324)
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 09:08:37 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = 324
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = 324
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = 324
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\ShareholderController.php(330): App\Models\ShareholderTransactionModel->getShareholderByClientId(324)
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-14 09:21:01 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_sha...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_sha...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_sha...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_sha...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ShareholderController.php(330): App\Models\ShareholderTransactionModel->getShareholderByClientId(324)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-14 09:21:01 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+[Method: GET, Route: shareholderList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\ShareholderController.php(330): App\Models\ShareholderTransactionModel->getShareholderByClientId(324)
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 09:21:01 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = 324
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = 324
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\ShareholderController.php(330): App\Models\ShareholderTransactionModel->getShareholderByClientId(324)
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 09:21:01 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = 324
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = 324
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = 324
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_shareh_qk_txn`.*, `ekm_shareholder_master`.`shm_name`, `ekm_shareholder_master`.`shm_nick_name`, `ekm_shareholder_master`.`shm_pan`, `ekm_shareholder_master`.`shm_father_name`, `ekm_shareholder_master`.`shm_dob`, `ekm_shareholder_master`.`shm_contact_no`, `ekm_shareholder_master`.`shm_email`, `ekm_shareholder_master`.`shm_passport_no`, `capital_master`.`cp_name`, `capital_class_master`.`cp_cl_name`, SUM(c.no_of_shares) AS total_no_of_shares, GROUP_CONCAT(c.certificate_no ORDER BY c.id ASC SEPARATOR ", ") AS certificate_nos
+FROM `ekm_shareh_qk_txn`
+LEFT JOIN `ekm_shareholder_master` ON `ekm_shareholder_master`.`shm_id` = `ekm_shareh_qk_txn`.`shm_id`
+LEFT JOIN `capital_master` ON `capital_master`.`cp_id` = `ekm_shareh_qk_txn`.`capital_type`
+LEFT JOIN `capital_class_master` ON `capital_class_master`.`cp_cl_id` = `ekm_shareh_qk_txn`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` `c` ON `c`.`ekm_sh_txn_id` = `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+WHERE `ekm_shareh_qk_txn`.`cm_id` = :ekm_shareh_qk_txn.cm_id:
+GROUP BY `ekm_shareh_qk_txn`.`ekm_sh_txn_id`
+ORDER BY `ekm_shareh_qk_txn`.`created_at` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\ShareholderTransactionModel.php(171): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\ShareholderController.php(330): App\Models\ShareholderTransactionModel->getShareholderByClientId(324)
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-14 10:35:02 --> mysqli_sql_exception: Unknown column 'cm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ClientMasters.php(1245): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ClientMasters.php(1131): App\Controllers\ClientMasters->chargesDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '324', '8')
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#13 {main}
+CRITICAL - 2025-06-14 10:35:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cm_id' in 'where clause'
+[Method: POST, Route: clientMastersSave]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_charge`
+WHERE `cm_id` = :cm_id:', [...], false)
+ 2 APPPATH\Controllers\ClientMasters.php(1245): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\ClientMasters.php(1131): App\Controllers\ClientMasters->chargesDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '324', '8')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 10:35:02 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cm_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_charge`
+WHERE `cm_id` = \'324\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_charge`
+WHERE `cm_id` = \'324\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_charge`
+WHERE `cm_id` = :cm_id:', [...], false)
+ 4 APPPATH\Controllers\ClientMasters.php(1245): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\ClientMasters.php(1131): App\Controllers\ClientMasters->chargesDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '324', '8')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-14 10:35:02 --> [Caused by] mysqli_sql_exception: Unknown column 'cm_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_charge`
+WHERE `cm_id` = \'324\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_charge`
+WHERE `cm_id` = \'324\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_charge`
+WHERE `cm_id` = \'324\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_charge`
+WHERE `cm_id` = :cm_id:', [...], false)
+ 5 APPPATH\Controllers\ClientMasters.php(1245): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\ClientMasters.php(1131): App\Controllers\ClientMasters->chargesDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '324', '8')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-14 10:37:24 --> mysqli_sql_exception: Unknown column 'cm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ClientMasters.php(1246): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ClientMasters.php(1131): App\Controllers\ClientMasters->chargesDetailsApi('324', '8')
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#13 {main}
+ERROR - 2025-06-14 10:37:24 --> Charge processing failed (outer): Unknown column 'cm_id' in 'where clause'
+CRITICAL - 2025-06-14 11:49:34 --> Error: Call to a member function paginate() on array
+[Method: GET, Route: directorAdd]
+in APPPATH\Controllers\DirectorController.php on line 357.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorsAdd()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')

@@ -1,0 +1,139 @@
+CRITICAL - 2025-05-09 11:38:53 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:39:27 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:40:21 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:40:37 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:40:40 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:41:38 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:41:40 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:42:40 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:43:55 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:43:58 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:44:09 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:44:56 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:47:05 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:47:07 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:49:10 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:49:12 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:49:54 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:50:18 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:50:19 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:50:20 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:50:36 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:51:48 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:54:01 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:54:23 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:55:07 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:55:09 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:55:22 --> ErrorException: Cannot declare class App\Controllers\ComplianceCreation because the name is already in use
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-05-09 11:59:14 --> Error: Call to undefined method App\Controllers\ComplianceCreation::insert()
+[Method: POST, Route: addComplianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 39.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->addComplianceCreation()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-09 12:24:03 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "deleteCompliance(1)"
+[Method: GET, Route: deleteCompliance%281%29]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('deleteCompliance(1)')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('deleteCompliance(1)')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-09 12:35:00 --> Error: Call to a member function delete() on array
+[Method: POST, Route: complianceCreationDetete]
+in APPPATH\Controllers\ComplianceCreation.php on line 66.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreationDetete()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')

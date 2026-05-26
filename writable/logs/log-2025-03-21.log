@@ -1,0 +1,894 @@
+CRITICAL - 2025-03-21 04:32:04 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 04:38:17 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: printZoneContent/2]
+in APPPATH\Views\partials\header.php on line 384.
+ 1 APPPATH\Views\partials\header.php(384): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\partials\\header.php', 384)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\partials\\header.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/header', null, true)
+ 5 APPPATH\Views\partials\main.php(12): CodeIgniter\View\View->include('partials/header')
+ 6 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\partials\\main.php')
+ 7 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render('partials/main', [], true)
+ 9 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('MeetingTemp/printing_zone_content', [], true)
+10 APPPATH\Controllers\MeetingTemp.php(240): view('MeetingTemp/printing_zone_content', [...])
+11 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\MeetingTemp->printZoneContent('2')
+12 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MeetingTemp))
+13 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 04:43:21 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: printZoneContent/2]
+in APPPATH\Views\partials\header.php on line 384.
+ 1 APPPATH\Views\partials\header.php(384): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\partials\\header.php', 384)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\partials\\header.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/header', null, true)
+ 5 APPPATH\Views\partials\main.php(12): CodeIgniter\View\View->include('partials/header')
+ 6 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\partials\\main.php')
+ 7 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render('partials/main', [], true)
+ 9 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('MeetingTemp/printing_zone_content', [], true)
+10 APPPATH\Controllers\MeetingTemp.php(240): view('MeetingTemp/printing_zone_content', [...])
+11 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\MeetingTemp->printZoneContent('2')
+12 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MeetingTemp))
+13 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 04:44:00 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: printZoneContent/2]
+in APPPATH\Views\partials\header.php on line 384.
+ 1 APPPATH\Views\partials\header.php(384): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\partials\\header.php', 384)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\partials\\header.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/header', null, true)
+ 5 APPPATH\Views\partials\main.php(12): CodeIgniter\View\View->include('partials/header')
+ 6 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\partials\\main.php')
+ 7 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render('partials/main', [], true)
+ 9 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('MeetingTemp/printing_zone_content', [], true)
+10 APPPATH\Controllers\MeetingTemp.php(240): view('MeetingTemp/printing_zone_content', [...])
+11 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\MeetingTemp->printZoneContent('2')
+12 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MeetingTemp))
+13 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 04:48:44 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: printZoneContent/2]
+in APPPATH\Views\partials\header.php on line 384.
+ 1 APPPATH\Views\partials\header.php(384): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\partials\\header.php', 384)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\partials\\header.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/header', null, true)
+ 5 APPPATH\Views\partials\main.php(12): CodeIgniter\View\View->include('partials/header')
+ 6 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\partials\\main.php')
+ 7 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render('partials/main', [], true)
+ 9 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('MeetingTemp/printing_zone_content', [], true)
+10 APPPATH\Controllers\MeetingTemp.php(240): view('MeetingTemp/printing_zone_content', [...])
+11 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\MeetingTemp->printZoneContent('2')
+12 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MeetingTemp))
+13 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 04:49:59 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: editTempZone/2]
+in APPPATH\Views\partials\header.php on line 384.
+ 1 APPPATH\Views\partials\header.php(384): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\partials\\header.php', 384)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\partials\\header.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/header', null, true)
+ 5 APPPATH\Views\partials\main.php(12): CodeIgniter\View\View->include('partials/header')
+ 6 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\partials\\main.php')
+ 7 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render('partials/main', [], true)
+ 9 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('MeetingTemp/meeting_temp_edit', [], true)
+10 APPPATH\Controllers\MeetingTemp.php(115): view('MeetingTemp/meeting_temp_edit', [...])
+11 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\MeetingTemp->editTempZone('2')
+12 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MeetingTemp))
+13 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 04:50:00 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: meeting-tem_list]
+in APPPATH\Views\partials\header.php on line 384.
+ 1 APPPATH\Views\partials\header.php(384): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\partials\\header.php', 384)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\partials\\header.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/header', null, true)
+ 5 APPPATH\Views\partials\main.php(12): CodeIgniter\View\View->include('partials/header')
+ 6 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\partials\\main.php')
+ 7 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\View\View.php(240): CodeIgniter\View\View->render('partials/main', [], true)
+ 9 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('MeetingTemp/meeting_temp_list', [], true)
+10 APPPATH\Controllers\MeetingTemp.php(25): view('MeetingTemp/meeting_temp_list', [...])
+11 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\MeetingTemp->MeetingTempList()
+12 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MeetingTemp))
+13 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+17 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 04:50:17 --> ErrorException: Undefined array key "usr_name"
+[Method: POST, Route: loginUser]
+in APPPATH\Controllers\Authentication.php on line 151.
+ 1 APPPATH\Controllers\Authentication.php(151): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "usr_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\Authentication.php', 151)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Authentication->loginUser()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Authentication))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 04:52:01 --> ErrorException: Undefined array key "usr_name"
+[Method: POST, Route: loginUser]
+in APPPATH\Controllers\Authentication.php on line 148.
+ 1 APPPATH\Controllers\Authentication.php(148): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "usr_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\Authentication.php', 148)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Authentication->loginUser()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Authentication))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 04:52:53 --> ErrorException: Undefined array key "usr_name"
+[Method: POST, Route: loginUser]
+in APPPATH\Controllers\Authentication.php on line 148.
+ 1 APPPATH\Controllers\Authentication.php(148): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "usr_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\Authentication.php', 148)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Authentication->loginUser()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Authentication))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-21 05:15:10 --> mysqli_sql_exception: Can't create table `c0ekmicrobook_db`.`ekm_client_master` (errno: 150 "Foreign key constraint is incorrectly formed") in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('CREATE TABLE `e...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('CREATE TABLE `e...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('CREATE TABLE `e...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\Forge.php(570): CodeIgniter\Database\BaseConnection->query('CREATE TABLE `e...')
+#4 D:\XAAMP\htdocs\ekmicrobook\app\Database\Migrations\2025-03-18-044416_CreateEkmClientMaster.php(109): CodeIgniter\Database\Forge->createTable('ekm_client_mast...')
+#5 D:\XAAMP\htdocs\ekmicrobook\system\Database\MigrationRunner.php(866): App\Database\Migrations\CreateEkmClientMaster->up()
+#6 D:\XAAMP\htdocs\ekmicrobook\system\Database\MigrationRunner.php(182): CodeIgniter\Database\MigrationRunner->migrate('up', Object(stdClass))
+#7 D:\XAAMP\htdocs\ekmicrobook\system\Commands\Database\Migrate.php(85): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CLI\Commands.php(70): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CLI\Console.php(48): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(360): CodeIgniter\CLI\Console->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(104): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+#12 D:\XAAMP\htdocs\ekmicrobook\spark(84): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+#13 {main}
+ERROR - 2025-03-21 05:18:51 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.workshop_minutes_details' doesn't exist in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\MeetingTemp.php(23): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\MeetingTemp->MeetingTempList()
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MeetingTemp))
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-03-21 05:18:51 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.workshop_minutes_details' doesn't exist
+[Method: GET, Route: meeting-tem_list]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `workshop_minutes_details`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\MeetingTemp.php(23): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\MeetingTemp->MeetingTempList()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MeetingTemp))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 05:18:51 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.workshop_minutes_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `workshop_minutes_details`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `workshop_minutes_details`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `workshop_minutes_details`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\MeetingTemp.php(23): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\MeetingTemp->MeetingTempList()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MeetingTemp))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 05:18:51 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.workshop_minutes_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `workshop_minutes_details`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `workshop_minutes_details`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `workshop_minutes_details`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `workshop_minutes_details`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\MeetingTemp.php(23): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\MeetingTemp->MeetingTempList()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MeetingTemp))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-21 05:19:08 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_master_reg' doesn't exist in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\Authentication.php(130): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\Authentication->loginUser()
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Authentication))
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-03-21 05:19:08 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_master_reg' doesn't exist
+[Method: POST, Route: loginUser]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_master_reg`
+WHERE `mr_contact_email` = :mr_contact_email:
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\Authentication.php(130): CodeIgniter\BaseModel->first()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Authentication->loginUser()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Authentication))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 05:19:08 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_master_reg' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_master_reg`
+WHERE `mr_contact_email` = \'aman@gmail.com\'
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_master_reg`
+WHERE `mr_contact_email` = \'aman@gmail.com\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_master_reg`
+WHERE `mr_contact_email` = :mr_contact_email:
+ LIMIT 1', [...], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\Authentication.php(130): CodeIgniter\BaseModel->first()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Authentication->loginUser()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Authentication))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 05:19:08 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_master_reg' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_master_reg`
+WHERE `mr_contact_email` = \'aman@gmail.com\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_master_reg`
+WHERE `mr_contact_email` = \'aman@gmail.com\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_master_reg`
+WHERE `mr_contact_email` = \'aman@gmail.com\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_master_reg`
+WHERE `mr_contact_email` = :mr_contact_email:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\Authentication.php(130): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Authentication->loginUser()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Authentication))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+ERROR - 2025-03-21 05:19:28 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_master_reg' doesn't exist in D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook\app\Controllers\Authentication.php(130): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(933): App\Controllers\Authentication->loginUser()
+#8 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Authentication))
+#9 D:\XAAMP\htdocs\ekmicrobook\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-03-21 05:19:28 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_master_reg' doesn't exist
+[Method: POST, Route: loginUser]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_master_reg`
+WHERE `mr_contact_email` = :mr_contact_email:
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\Authentication.php(130): CodeIgniter\BaseModel->first()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Authentication->loginUser()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Authentication))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 05:19:28 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_master_reg' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_master_reg`
+WHERE `mr_contact_email` = \'aman@gmail.com\'
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_master_reg`
+WHERE `mr_contact_email` = \'aman@gmail.com\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_master_reg`
+WHERE `mr_contact_email` = :mr_contact_email:
+ LIMIT 1', [...], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\Authentication.php(130): CodeIgniter\BaseModel->first()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Authentication->loginUser()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Authentication))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 05:19:28 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_master_reg' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_master_reg`
+WHERE `mr_contact_email` = \'aman@gmail.com\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_master_reg`
+WHERE `mr_contact_email` = \'aman@gmail.com\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_master_reg`
+WHERE `mr_contact_email` = \'aman@gmail.com\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_master_reg`
+WHERE `mr_contact_email` = :mr_contact_email:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\Authentication.php(130): CodeIgniter\BaseModel->first()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Authentication->loginUser()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Authentication))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 05:23:02 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 05:24:58 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 05:26:02 --> ErrorException: foreach() argument must be of type array|object, null given
+[Method: POST, Route: printZoneValue]
+in APPPATH\Controllers\MeetingTemp.php on line 282.
+ 1 APPPATH\Controllers\MeetingTemp.php(282): CodeIgniter\Debug\Exceptions->errorHandler(2, 'foreach() argument must be of type array|object, null given', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\MeetingTemp.php', 282)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\MeetingTemp->printZoneValues()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MeetingTemp))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 05:33:35 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 05:34:40 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 05:35:20 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 05:36:05 --> ErrorException: foreach() argument must be of type array|object, null given
+[Method: POST, Route: printZoneValue]
+in APPPATH\Controllers\MeetingTemp.php on line 276.
+ 1 APPPATH\Controllers\MeetingTemp.php(276): CodeIgniter\Debug\Exceptions->errorHandler(2, 'foreach() argument must be of type array|object, null given', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\MeetingTemp.php', 276)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\MeetingTemp->printZoneValues()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MeetingTemp))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 05:36:49 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 07:01:41 --> ParseError: syntax error, unexpected token "if"
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 51.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\ClientMaster.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMaster')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMaster')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMaster', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 07:02:58 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:03:06 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:04:43 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:04:48 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:04:56 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:05:42 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:07:04 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:07:07 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:11:48 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:12:00 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:12:59 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:24:30 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:26:27 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:29:26 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:29:54 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:30:42 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:31:06 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:32:40 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:32:50 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:35:49 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:58:25 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 07:58:32 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 08:00:34 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 08:00:46 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 08:01:54 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 08:02:02 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 08:02:56 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 08:02:58 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 08:03:13 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 08:04:59 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 08:05:02 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 08:05:48 --> ErrorException: Cannot declare class App\Controllers\ClientMaster because the name is already in use
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMaster.php on line 9.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-03-21 08:14:01 --> CodeIgniter\Database\Exceptions\DataException: Allowed fields must be specified for model: "App\Models\ClientMaster"
+[Method: POST, Route: clientMasterSave]
+in SYSTEMPATH\Model.php on line 822.
+ 1 SYSTEMPATH\Model.php(822): CodeIgniter\Database\Exceptions\DataException::forInvalidAllowedFields('App\\Models\\ClientMaster')
+ 2 SYSTEMPATH\BaseModel.php(820): CodeIgniter\Model->doProtectFieldsForInsert([...])
+ 3 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 4 APPPATH\Controllers\ClientMasters.php(51): CodeIgniter\Model->insert([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 08:19:48 --> CodeIgniter\Database\Exceptions\DataException: Allowed fields must be specified for model: "App\Models\ClientMaster"
+[Method: POST, Route: clientMasterSave]
+in SYSTEMPATH\Model.php on line 822.
+ 1 SYSTEMPATH\Model.php(822): CodeIgniter\Database\Exceptions\DataException::forInvalidAllowedFields('App\\Models\\ClientMaster')
+ 2 SYSTEMPATH\BaseModel.php(820): CodeIgniter\Model->doProtectFieldsForInsert([...])
+ 3 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 4 APPPATH\Controllers\ClientMasters.php(51): CodeIgniter\Model->insert([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 08:24:13 --> CodeIgniter\Database\Exceptions\DataException: Allowed fields must be specified for model: "App\Models\ClientMaster"
+[Method: POST, Route: clientMasterSave]
+in SYSTEMPATH\Model.php on line 822.
+ 1 SYSTEMPATH\Model.php(822): CodeIgniter\Database\Exceptions\DataException::forInvalidAllowedFields('App\\Models\\ClientMaster')
+ 2 SYSTEMPATH\BaseModel.php(820): CodeIgniter\Model->doProtectFieldsForInsert([...])
+ 3 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 4 APPPATH\Controllers\ClientMasters.php(57): CodeIgniter\Model->insert([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersSave()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 08:52:37 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 08:53:31 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 08:56:07 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 08:56:41 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 09:01:07 --> ErrorException: Undefined variable $workshop
+[Method: GET, Route: editTempZone/4]
+in APPPATH\Views\MeetingTemp\meeting_temp_edit.php on line 83.
+ 1 APPPATH\Views\MeetingTemp\meeting_temp_edit.php(83): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $workshop', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\MeetingTemp\\meeting_temp_edit.php', 83)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\MeetingTemp\\meeting_temp_edit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('MeetingTemp/meeting_temp_edit', [], true)
+ 5 APPPATH\Controllers\MeetingTemp.php(115): view('MeetingTemp/meeting_temp_edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\MeetingTemp->editTempZone('4')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MeetingTemp))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 09:02:36 --> ErrorException: Undefined variable $workshop
+[Method: GET, Route: editTempZone/4]
+in APPPATH\Views\MeetingTemp\meeting_temp_edit.php on line 92.
+ 1 APPPATH\Views\MeetingTemp\meeting_temp_edit.php(92): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $workshop', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\MeetingTemp\\meeting_temp_edit.php', 92)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\MeetingTemp\\meeting_temp_edit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('MeetingTemp/meeting_temp_edit', [], true)
+ 5 APPPATH\Controllers\MeetingTemp.php(115): view('MeetingTemp/meeting_temp_edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\MeetingTemp->editTempZone('4')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MeetingTemp))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 09:02:55 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 09:03:12 --> ErrorException: Undefined variable $workshop
+[Method: GET, Route: editTempZone/5]
+in APPPATH\Views\MeetingTemp\meeting_temp_edit.php on line 92.
+ 1 APPPATH\Views\MeetingTemp\meeting_temp_edit.php(92): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $workshop', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\MeetingTemp\\meeting_temp_edit.php', 92)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Views\\MeetingTemp\\meeting_temp_edit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('MeetingTemp/meeting_temp_edit', [], true)
+ 5 APPPATH\Controllers\MeetingTemp.php(115): view('MeetingTemp/meeting_temp_edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\MeetingTemp->editTempZone('5')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MeetingTemp))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 09:03:42 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 09:10:58 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 09:20:28 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 09:24:32 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 09:24:54 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 09:26:01 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 09:27:01 --> ErrorException: foreach() argument must be of type array|object, null given
+[Method: POST, Route: printZoneValue]
+in APPPATH\Controllers\MeetingTemp.php on line 276.
+ 1 APPPATH\Controllers\MeetingTemp.php(276): CodeIgniter\Debug\Exceptions->errorHandler(2, 'foreach() argument must be of type array|object, null given', 'D:\\XAAMP\\htdocs\\ekmicrobook\\app\\Controllers\\MeetingTemp.php', 276)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\MeetingTemp->printZoneValues()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\MeetingTemp))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 09:36:40 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "@ckeditor"
+[Method: GET, Route: printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js]
+in SYSTEMPATH\Router\Router.php on line 739.
+ 1 SYSTEMPATH\Router\Router.php(207): CodeIgniter\Router\Router->checkDisallowedChars('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 2 SYSTEMPATH\CodeIgniter.php(832): CodeIgniter\Router\Router->handle('printZoneContent/assets/libs/@ckeditor/ckeditor5-build-classic/build/ckeditor.js')
+ 3 SYSTEMPATH\CodeIgniter.php(455): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')
+CRITICAL - 2025-03-21 11:52:50 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "ClientMaster/clientMastersList.php"
+[Method: GET, Route: clientMasterList]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(212): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('ClientMaster/clientMastersList.php')
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMastersList', [], true)
+ 3 APPPATH\Controllers\ClientMasters.php(22): view('ClientMaster/clientMastersList')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersList()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook\\public\\index.php')

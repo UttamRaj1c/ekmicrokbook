@@ -1,0 +1,107 @@
+CRITICAL - 2025-06-03 07:58:24 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\ClientAuthCapitalModel::getClientAuthCapitalByCmId
+[Method: GET, Route: capitalList]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\CapitalController.php(71): CodeIgniter\Model->__call('getClientAuthCapitalByCmId', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-03 08:01:23 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: shareholderList]
+in APPPATH\Controllers\ShareholderController.php on line 28.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\ShareholderController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-03 08:02:08 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\ClientAuthCapitalModel::getClientAuthCapitalByCmId
+[Method: GET, Route: capitalList]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\CapitalController.php(71): CodeIgniter\Model->__call('getClientAuthCapitalByCmId', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-03 08:10:17 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorList]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-03 08:12:41 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: shareholderList]
+in APPPATH\Controllers\ShareholderController.php on line 28.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\ShareholderController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-03 08:14:11 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\ClientAuthCapitalModel::getClientAuthCapitalByCmId
+[Method: GET, Route: capitalList]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\CapitalController.php(71): CodeIgniter\Model->__call('getClientAuthCapitalByCmId', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-03 09:06:25 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\ClientAuthCapitalModel::getClientAuthCapitalByCmId
+[Method: GET, Route: capitalList]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\CapitalController.php(71): CodeIgniter\Model->__call('getClientAuthCapitalByCmId', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-03 10:46:47 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\ClientAuthCapitalModel::getClientAuthCapitalByCmId
+[Method: GET, Route: capitalList]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\CapitalController.php(71): CodeIgniter\Model->__call('getClientAuthCapitalByCmId', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-03 11:55:52 --> ErrorException: Undefined array key "eau_auditor_name"
+[Method: POST, Route: auditorAppointmentSave]
+in APPPATH\Controllers\AuditorController.php on line 210.
+ 1 APPPATH\Controllers\AuditorController.php(210): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "eau_auditor_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\AuditorController.php', 210)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-03 19:06:12 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\ClientAuthCapitalModel::getClientAuthCapitalByCmId
+[Method: GET, Route: capitalList]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\CapitalController.php(71): CodeIgniter\Model->__call('getClientAuthCapitalByCmId', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')

@@ -1,0 +1,29 @@
+CRITICAL - 2025-07-10 09:54:01 --> ErrorException: Undefined variable $clientData
+[Method: GET, Route: employeesAdd]
+in APPPATH\Views\partials\director_nav.php on line 87.
+ 1 APPPATH\Views\partials\director_nav.php(87): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientData', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\director_nav.php', 87)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\director_nav.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/director_nav', null, true)
+ 5 APPPATH\Views\Employees\employeeAdd.php(18): CodeIgniter\View\View->include('partials/director_nav')
+ 6 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\Employees\\employeeAdd.php')
+ 7 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('Employees/employeeAdd', [], true)
+ 9 APPPATH\Controllers\EmployeeController.php(20): view('Employees/employeeAdd')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EmployeeController->employeesAdd()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EmployeeController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-10 09:55:35 --> Error: Class "App\Controllers\ClientMaster" not found
+[Method: GET, Route: employeesAdd]
+in APPPATH\Controllers\EmployeeController.php on line 22.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\EmployeeController->employeesAdd()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EmployeeController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')

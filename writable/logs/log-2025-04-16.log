@@ -1,0 +1,907 @@
+CRITICAL - 2025-04-16 04:28:41 --> ParseError: syntax error, unexpected token ";"
+[Method: GET, Route: clientMaster]
+in APPPATH\Views\partials\director_nav.php on line 143.
+ 1 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/director_nav', null, true)
+ 3 APPPATH\Views\ClientMaster\clientMaster.php(18): CodeIgniter\View\View->include('partials/director_nav')
+ 4 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php')
+ 5 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMaster', [], true)
+ 7 APPPATH\Controllers\ClientMasters.php(61): view('ClientMaster/clientMaster', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 04:28:58 --> ParseError: syntax error, unexpected token ";"
+[Method: GET, Route: home]
+in APPPATH\Views\partials\director_nav.php on line 143.
+ 1 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/director_nav', null, true)
+ 3 APPPATH\Views\ClientMaster\clientMaster.php(18): CodeIgniter\View\View->include('partials/director_nav')
+ 4 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php')
+ 5 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMaster', [], true)
+ 7 APPPATH\Controllers\Home.php(48): view('ClientMaster/clientMaster', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 04:30:54 --> ErrorException: Undefined variable $selectedClientId
+[Method: GET, Route: home]
+in APPPATH\Views\partials\director_nav.php on line 143.
+ 1 APPPATH\Views\partials\director_nav.php(143): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $selectedClientId', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\director_nav.php', 143)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\director_nav.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/director_nav', null, true)
+ 5 APPPATH\Views\ClientMaster\clientMaster.php(18): CodeIgniter\View\View->include('partials/director_nav')
+ 6 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php')
+ 7 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMaster', [], true)
+ 9 APPPATH\Controllers\Home.php(48): view('ClientMaster/clientMaster', [...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 04:38:27 --> ErrorException: Undefined variable $selectedClientId
+[Method: GET, Route: clientMaster]
+in APPPATH\Views\partials\director_nav.php on line 143.
+ 1 APPPATH\Views\partials\director_nav.php(143): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $selectedClientId', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\director_nav.php', 143)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\director_nav.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/director_nav', null, true)
+ 5 APPPATH\Views\ClientMaster\clientMaster.php(18): CodeIgniter\View\View->include('partials/director_nav')
+ 6 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php')
+ 7 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMaster', [], true)
+ 9 APPPATH\Controllers\ClientMasters.php(61): view('ClientMaster/clientMaster', [...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 05:16:16 --> ErrorException: Undefined variable $clientId
+[Method: GET, Route: clientMaster]
+in APPPATH\Views\partials\director_nav.php on line 147.
+ 1 APPPATH\Views\partials\director_nav.php(147): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientId', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\director_nav.php', 147)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\partials\\director_nav.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/director_nav', null, true)
+ 5 APPPATH\Views\ClientMaster\clientMaster.php(18): CodeIgniter\View\View->include('partials/director_nav')
+ 6 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php')
+ 7 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMaster', [], true)
+ 9 APPPATH\Controllers\ClientMasters.php(61): view('ClientMaster/clientMaster', [...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 05:34:03 --> ErrorException: Undefined variable $partyGroupId
+[Method: GET, Route: clientMaster]
+in APPPATH\Views\ClientMaster\clientMaster.php on line 263.
+ 1 APPPATH\Views\ClientMaster\clientMaster.php(263): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $partyGroupId', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php', 263)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMaster', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(61): view('ClientMaster/clientMaster', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 06:06:17 --> ErrorException: Undefined variable $partyGroupId
+[Method: GET, Route: home]
+in APPPATH\Views\ClientMaster\clientMaster.php on line 263.
+ 1 APPPATH\Views\ClientMaster\clientMaster.php(263): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $partyGroupId', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php', 263)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMaster', [], true)
+ 5 APPPATH\Controllers\Home.php(48): view('ClientMaster/clientMaster', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 06:06:18 --> ErrorException: Undefined variable $partyGroupId
+[Method: GET, Route: home]
+in APPPATH\Views\ClientMaster\clientMaster.php on line 263.
+ 1 APPPATH\Views\ClientMaster\clientMaster.php(263): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $partyGroupId', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php', 263)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMaster.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMaster', [], true)
+ 5 APPPATH\Controllers\Home.php(48): view('ClientMaster/clientMaster', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 06:09:54 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: home]
+in APPPATH\Controllers\Home.php on line 44.
+ 1 APPPATH\Controllers\Home.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\Home.php', 44)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-04-16 06:41:38 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.leads_master' doesn't exist in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `leads_m...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `leads_m...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `leads_m...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `leads_m...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\LeadsManagementController.php(29): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-04-16 06:41:38 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.leads_master' doesn't exist
+[Method: GET, Route: leadsManagementList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `leads_master`.*, `leads_status`.`led_st_name` AS `lead_status_name`
+FROM `leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`led_st_id` = `leads_master`.`lead_status`
+WHERE `leads_master`.`mr_id` = :leads_master.mr_id:', [...], false)
+ 2 APPPATH\Controllers\LeadsManagementController.php(29): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 06:41:38 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.leads_master' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `leads_master`.*, `leads_status`.`led_st_name` AS `lead_status_name`
+FROM `leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`led_st_id` = `leads_master`.`lead_status`
+WHERE `leads_master`.`mr_id` = \'6\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `leads_master`.*, `leads_status`.`led_st_name` AS `lead_status_name`
+FROM `leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`led_st_id` = `leads_master`.`lead_status`
+WHERE `leads_master`.`mr_id` = \'6\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `leads_master`.*, `leads_status`.`led_st_name` AS `lead_status_name`
+FROM `leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`led_st_id` = `leads_master`.`lead_status`
+WHERE `leads_master`.`mr_id` = :leads_master.mr_id:', [...], false)
+ 4 APPPATH\Controllers\LeadsManagementController.php(29): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 06:41:38 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.leads_master' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `leads_master`.*, `leads_status`.`led_st_name` AS `lead_status_name`
+FROM `leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`led_st_id` = `leads_master`.`lead_status`
+WHERE `leads_master`.`mr_id` = \'6\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `leads_master`.*, `leads_status`.`led_st_name` AS `lead_status_name`
+FROM `leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`led_st_id` = `leads_master`.`lead_status`
+WHERE `leads_master`.`mr_id` = \'6\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `leads_master`.*, `leads_status`.`led_st_name` AS `lead_status_name`
+FROM `leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`led_st_id` = `leads_master`.`lead_status`
+WHERE `leads_master`.`mr_id` = \'6\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `leads_master`.*, `leads_status`.`led_st_name` AS `lead_status_name`
+FROM `leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`led_st_id` = `leads_master`.`lead_status`
+WHERE `leads_master`.`mr_id` = :leads_master.mr_id:', [...], false)
+ 5 APPPATH\Controllers\LeadsManagementController.php(29): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 06:55:49 --> ErrorException: Undefined array key "lead_status_name"
+[Method: GET, Route: leadsManagementList]
+in APPPATH\Views\LeadsManagement\leadsManagementList.php on line 218.
+ 1 APPPATH\Views\LeadsManagement\leadsManagementList.php(218): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "lead_status_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\LeadsManagement\\leadsManagementList.php', 218)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\LeadsManagement\\leadsManagementList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('LeadsManagement/leadsManagementList', [], true)
+ 5 APPPATH\Controllers\LeadsManagementController.php(34): view('LeadsManagement/leadsManagementList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 06:55:52 --> ErrorException: Undefined array key "lead_status_name"
+[Method: GET, Route: leadsManagementList]
+in APPPATH\Views\LeadsManagement\leadsManagementList.php on line 218.
+ 1 APPPATH\Views\LeadsManagement\leadsManagementList.php(218): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "lead_status_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\LeadsManagement\\leadsManagementList.php', 218)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\LeadsManagement\\leadsManagementList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('LeadsManagement/leadsManagementList', [], true)
+ 5 APPPATH\Controllers\LeadsManagementController.php(34): view('LeadsManagement/leadsManagementList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 06:56:19 --> ErrorException: Undefined array key "lead_status_name"
+[Method: GET, Route: leadsManagementList]
+in APPPATH\Views\LeadsManagement\leadsManagementList.php on line 218.
+ 1 APPPATH\Views\LeadsManagement\leadsManagementList.php(218): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "lead_status_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\LeadsManagement\\leadsManagementList.php', 218)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\LeadsManagement\\leadsManagementList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('LeadsManagement/leadsManagementList', [], true)
+ 5 APPPATH\Controllers\LeadsManagementController.php(34): view('LeadsManagement/leadsManagementList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 06:57:51 --> ErrorException: Undefined array key "lead_status_name"
+[Method: GET, Route: leadsManagementList]
+in APPPATH\Views\LeadsManagement\leadsManagementList.php on line 218.
+ 1 APPPATH\Views\LeadsManagement\leadsManagementList.php(218): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "lead_status_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\LeadsManagement\\leadsManagementList.php', 218)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\LeadsManagement\\leadsManagementList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('LeadsManagement/leadsManagementList', [], true)
+ 5 APPPATH\Controllers\LeadsManagementController.php(34): view('LeadsManagement/leadsManagementList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 06:59:17 --> ErrorException: Undefined array key "lead_status_name"
+[Method: GET, Route: leadsManagementList]
+in APPPATH\Views\LeadsManagement\leadsManagementList.php on line 218.
+ 1 APPPATH\Views\LeadsManagement\leadsManagementList.php(218): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "lead_status_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\LeadsManagement\\leadsManagementList.php', 218)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\LeadsManagement\\leadsManagementList.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('LeadsManagement/leadsManagementList', [], true)
+ 5 APPPATH\Controllers\LeadsManagementController.php(30): view('LeadsManagement/leadsManagementList', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 07:10:23 --> ParseError: syntax error, unexpected token "echo"
+[Method: GET, Route: leadsManagementList]
+in APPPATH\Views\LeadsManagement\leadsManagementList.php on line 219.
+ 1 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('LeadsManagement/leadsManagementList', [], true)
+ 3 APPPATH\Controllers\LeadsManagementController.php(30): view('LeadsManagement/leadsManagementList', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-04-16 08:55:18 --> mysqli_sql_exception: Unknown column 'ekm_leads_master.contact_name' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_lea...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_lea...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_lea...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_lea...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-04-16 08:55:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ekm_leads_master.contact_name' in 'where clause'
+[Method: POST, Route: filterLeads]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = :ekm_leads_master.mr_id:
+AND  `ekm_leads_master`.`contact_name` LIKE :ekm_leads_master.contact_name: ESCAPE \'!\'
+AND `ekm_leads_master`.`led_st_id` = :ekm_leads_master.led_st_id:', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 08:55:18 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ekm_leads_master.contact_name' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'
+AND `ekm_leads_master`.`led_st_id` = \'2\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'
+AND `ekm_leads_master`.`led_st_id` = \'2\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = :ekm_leads_master.mr_id:
+AND  `ekm_leads_master`.`contact_name` LIKE :ekm_leads_master.contact_name: ESCAPE \'!\'
+AND `ekm_leads_master`.`led_st_id` = :ekm_leads_master.led_st_id:', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 08:55:18 --> [Caused by] mysqli_sql_exception: Unknown column 'ekm_leads_master.contact_name' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'
+AND `ekm_leads_master`.`led_st_id` = \'2\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'
+AND `ekm_leads_master`.`led_st_id` = \'2\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'
+AND `ekm_leads_master`.`led_st_id` = \'2\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = :ekm_leads_master.mr_id:
+AND  `ekm_leads_master`.`contact_name` LIKE :ekm_leads_master.contact_name: ESCAPE \'!\'
+AND `ekm_leads_master`.`led_st_id` = :ekm_leads_master.led_st_id:', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-04-16 09:01:54 --> mysqli_sql_exception: Unknown column 'ekm_leads_master.email' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_lea...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_lea...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_lea...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_lea...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-04-16 09:01:54 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ekm_leads_master.email' in 'where clause'
+[Method: POST, Route: filterLeads]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = :ekm_leads_master.mr_id:
+AND  `ekm_leads_master`.`email` LIKE :ekm_leads_master.email: ESCAPE \'!\'', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 09:01:54 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ekm_leads_master.email' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`email` LIKE \'%abhi@gmail.com%\' ESCAPE \'!\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`email` LIKE \'%abhi@gmail.com%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = :ekm_leads_master.mr_id:
+AND  `ekm_leads_master`.`email` LIKE :ekm_leads_master.email: ESCAPE \'!\'', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 09:01:54 --> [Caused by] mysqli_sql_exception: Unknown column 'ekm_leads_master.email' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`email` LIKE \'%abhi@gmail.com%\' ESCAPE \'!\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`email` LIKE \'%abhi@gmail.com%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`email` LIKE \'%abhi@gmail.com%\' ESCAPE \'!\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = :ekm_leads_master.mr_id:
+AND  `ekm_leads_master`.`email` LIKE :ekm_leads_master.email: ESCAPE \'!\'', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-04-16 09:02:05 --> mysqli_sql_exception: Unknown column 'ekm_leads_master.email' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_lea...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_lea...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_lea...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_lea...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-04-16 09:02:05 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ekm_leads_master.email' in 'where clause'
+[Method: POST, Route: filterLeads]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = :ekm_leads_master.mr_id:
+AND  `ekm_leads_master`.`email` LIKE :ekm_leads_master.email: ESCAPE \'!\'', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 09:02:05 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ekm_leads_master.email' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`email` LIKE \'%abhi@gmail.com%\' ESCAPE \'!\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`email` LIKE \'%abhi@gmail.com%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = :ekm_leads_master.mr_id:
+AND  `ekm_leads_master`.`email` LIKE :ekm_leads_master.email: ESCAPE \'!\'', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 09:02:05 --> [Caused by] mysqli_sql_exception: Unknown column 'ekm_leads_master.email' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`email` LIKE \'%abhi@gmail.com%\' ESCAPE \'!\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`email` LIKE \'%abhi@gmail.com%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`email` LIKE \'%abhi@gmail.com%\' ESCAPE \'!\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = :ekm_leads_master.mr_id:
+AND  `ekm_leads_master`.`email` LIKE :ekm_leads_master.email: ESCAPE \'!\'', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-04-16 09:05:35 --> mysqli_sql_exception: Unknown column 'ekm_leads_master.contact_name' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_lea...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_lea...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_lea...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_lea...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-04-16 09:05:35 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ekm_leads_master.contact_name' in 'where clause'
+[Method: POST, Route: filterLeads]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = :ekm_leads_master.mr_id:
+AND  `ekm_leads_master`.`contact_name` LIKE :ekm_leads_master.contact_name: ESCAPE \'!\'', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 09:05:35 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ekm_leads_master.contact_name' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = :ekm_leads_master.mr_id:
+AND  `ekm_leads_master`.`contact_name` LIKE :ekm_leads_master.contact_name: ESCAPE \'!\'', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 09:05:35 --> [Caused by] mysqli_sql_exception: Unknown column 'ekm_leads_master.contact_name' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = :ekm_leads_master.mr_id:
+AND  `ekm_leads_master`.`contact_name` LIKE :ekm_leads_master.contact_name: ESCAPE \'!\'', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-04-16 09:06:04 --> mysqli_sql_exception: Unknown column 'ekm_leads_master.contact_name' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_lea...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_lea...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_lea...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_lea...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-04-16 09:06:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ekm_leads_master.contact_name' in 'where clause'
+[Method: POST, Route: filterLeads]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = :ekm_leads_master.mr_id:
+AND  `ekm_leads_master`.`contact_name` LIKE :ekm_leads_master.contact_name: ESCAPE \'!\'', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 09:06:04 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ekm_leads_master.contact_name' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = :ekm_leads_master.mr_id:
+AND  `ekm_leads_master`.`contact_name` LIKE :ekm_leads_master.contact_name: ESCAPE \'!\'', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 09:06:04 --> [Caused by] mysqli_sql_exception: Unknown column 'ekm_leads_master.contact_name' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = :ekm_leads_master.mr_id:
+AND  `ekm_leads_master`.`contact_name` LIKE :ekm_leads_master.contact_name: ESCAPE \'!\'', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-04-16 09:06:11 --> mysqli_sql_exception: Unknown column 'ekm_leads_master.contact_name' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_lea...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_lea...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_lea...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_lea...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-04-16 09:06:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ekm_leads_master.contact_name' in 'where clause'
+[Method: POST, Route: filterLeads]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = :ekm_leads_master.mr_id:
+AND  `ekm_leads_master`.`contact_name` LIKE :ekm_leads_master.contact_name: ESCAPE \'!\'
+AND `ekm_leads_master`.`led_st_id` = :ekm_leads_master.led_st_id:', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 09:06:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'ekm_leads_master.contact_name' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'
+AND `ekm_leads_master`.`led_st_id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'
+AND `ekm_leads_master`.`led_st_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = :ekm_leads_master.mr_id:
+AND  `ekm_leads_master`.`contact_name` LIKE :ekm_leads_master.contact_name: ESCAPE \'!\'
+AND `ekm_leads_master`.`led_st_id` = :ekm_leads_master.led_st_id:', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 09:06:11 --> [Caused by] mysqli_sql_exception: Unknown column 'ekm_leads_master.contact_name' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'
+AND `ekm_leads_master`.`led_st_id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'
+AND `ekm_leads_master`.`led_st_id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = \'6\'
+AND  `ekm_leads_master`.`contact_name` LIKE \'%Abhish%\' ESCAPE \'!\'
+AND `ekm_leads_master`.`led_st_id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `ekm_leads_master`.*, `leads_status`.`st_name` AS `lead_status_name`, `leads_status`.`st_label_color` AS `color_name`
+FROM `ekm_leads_master`
+LEFT JOIN `leads_status` ON `leads_status`.`st_id` = `ekm_leads_master`.`led_st_id`
+WHERE `ekm_leads_master`.`mr_id` = :ekm_leads_master.mr_id:
+AND  `ekm_leads_master`.`contact_name` LIKE :ekm_leads_master.contact_name: ESCAPE \'!\'
+AND `ekm_leads_master`.`led_st_id` = :ekm_leads_master.led_st_id:', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\LeadsManagementController.php(79): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsManagementLists()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-04-16 09:42:03 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: leadsEdit/3]
+in APPPATH\Views\LeadsManagement\leadsManagementList.php on line 220.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('LeadsManagement/leadsManagementList', [], true)
+ 4 APPPATH\Controllers\LeadsManagementController.php(159): view('LeadsManagement/leadsManagementList', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LeadsManagementController->leadsEdit('3')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LeadsManagementController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')

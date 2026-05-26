@@ -1,0 +1,919 @@
+CRITICAL - 2025-05-26 05:08:45 --> Error: Class "App\Controllers\PartyGroupSubMaster" not found
+[Method: POST, Route: getSubCategories]
+in APPPATH\Controllers\ClientMasters.php on line 206.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->getSubCategories()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-05-26 06:32:38 --> mysqli_sql_exception: Unknown column 's.pt_sub_cate_name' in 'field list' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `pg`.`pt...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pg`.`pt...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pg`.`pt...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\PartyGroup.php(56): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ClientMasters.php(276): App\Models\PartyGroup->getPartyGroupData('54')
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#13 {main}
+CRITICAL - 2025-05-26 06:32:38 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 's.pt_sub_cate_name' in 'field list'
+[Method: GET, Route: clientMaster]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = :pg.cm_id:', [...], false)
+ 2 APPPATH\Models\PartyGroup.php(56): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\ClientMasters.php(276): App\Models\PartyGroup->getPartyGroupData('54')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 06:32:38 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 's.pt_sub_cate_name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = :pg.cm_id:', [...], false)
+ 4 APPPATH\Models\PartyGroup.php(56): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\ClientMasters.php(276): App\Models\PartyGroup->getPartyGroupData('54')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 06:32:38 --> [Caused by] mysqli_sql_exception: Unknown column 's.pt_sub_cate_name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = :pg.cm_id:', [...], false)
+ 5 APPPATH\Models\PartyGroup.php(56): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\ClientMasters.php(276): App\Models\PartyGroup->getPartyGroupData('54')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 06:36:51 --> ErrorException: Undefined variable $db
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 276.
+ 1 APPPATH\Controllers\ClientMasters.php(276): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $db', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 276)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 06:37:57 --> ErrorException: Undefined variable $db
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 276.
+ 1 APPPATH\Controllers\ClientMasters.php(276): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $db', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 276)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-05-26 06:39:26 --> mysqli_sql_exception: Unknown column 's.pt_sub_cate_name' in 'field list' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `pg`.`pt...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pg`.`pt...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pg`.`pt...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ClientMasters.php(269): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-05-26 06:39:26 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 's.pt_sub_cate_name' in 'field list'
+[Method: GET, Route: clientMaster]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = :pg.cm_id:', [...], false)
+ 2 APPPATH\Controllers\ClientMasters.php(269): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 06:39:26 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 's.pt_sub_cate_name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = :pg.cm_id:', [...], false)
+ 4 APPPATH\Controllers\ClientMasters.php(269): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 06:39:26 --> [Caused by] mysqli_sql_exception: Unknown column 's.pt_sub_cate_name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = :pg.cm_id:', [...], false)
+ 5 APPPATH\Controllers\ClientMasters.php(269): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-05-26 06:39:29 --> mysqli_sql_exception: Unknown column 's.pt_sub_cate_name' in 'field list' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `pg`.`pt...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pg`.`pt...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pg`.`pt...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ClientMasters.php(269): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-05-26 06:39:29 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 's.pt_sub_cate_name' in 'field list'
+[Method: GET, Route: clientMaster]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = :pg.cm_id:', [...], false)
+ 2 APPPATH\Controllers\ClientMasters.php(269): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 06:39:29 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 's.pt_sub_cate_name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = :pg.cm_id:', [...], false)
+ 4 APPPATH\Controllers\ClientMasters.php(269): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 06:39:29 --> [Caused by] mysqli_sql_exception: Unknown column 's.pt_sub_cate_name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = :pg.cm_id:', [...], false)
+ 5 APPPATH\Controllers\ClientMasters.php(269): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-05-26 06:42:22 --> mysqli_sql_exception: Unknown column 's.pt_sub_cate_name' in 'field list' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `pg`.`pt...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pg`.`pt...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pg`.`pt...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ClientMasters.php(270): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-05-26 06:42:22 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 's.pt_sub_cate_name' in 'field list'
+[Method: GET, Route: clientMaster]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = :pg.cm_id:', [...], false)
+ 2 APPPATH\Controllers\ClientMasters.php(270): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 06:42:22 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 's.pt_sub_cate_name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = :pg.cm_id:', [...], false)
+ 4 APPPATH\Controllers\ClientMasters.php(270): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 06:42:22 --> [Caused by] mysqli_sql_exception: Unknown column 's.pt_sub_cate_name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = :pg.cm_id:', [...], false)
+ 5 APPPATH\Controllers\ClientMasters.php(270): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-05-26 06:45:43 --> mysqli_sql_exception: Unknown column 's.pt_sub_cate_name' in 'field list' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `pg`.`pt...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pg`.`pt...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pg`.`pt...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\PartyGroup.php(56): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ClientMasters.php(276): App\Models\PartyGroup->getPartyGroupData('54')
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#13 {main}
+CRITICAL - 2025-05-26 06:45:43 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 's.pt_sub_cate_name' in 'field list'
+[Method: GET, Route: clientMaster]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = :pg.cm_id:', [...], false)
+ 2 APPPATH\Models\PartyGroup.php(56): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\ClientMasters.php(276): App\Models\PartyGroup->getPartyGroupData('54')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 06:45:43 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 's.pt_sub_cate_name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = :pg.cm_id:', [...], false)
+ 4 APPPATH\Models\PartyGroup.php(56): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\ClientMasters.php(276): App\Models\PartyGroup->getPartyGroupData('54')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 06:45:43 --> [Caused by] mysqli_sql_exception: Unknown column 's.pt_sub_cate_name' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = \'54\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `pg`.`pt_gr_id`, `pg`.`pt_gr_sub_id`, `g`.`pt_gr_cate_name`, `s`.`pt_sub_cate_name`
+FROM `ekm_party_group` `pg`
+LEFT JOIN `ekm_party_group_master` `g` ON `g`.`pt_gr_id` = `pg`.`pt_gr_id`
+LEFT JOIN `ekm_party_group_sub_master` `s` ON `s`.`pt_gr_sub_id` = `pg`.`pt_gr_sub_id`
+WHERE `pg`.`cm_id` = :pg.cm_id:', [...], false)
+ 5 APPPATH\Models\PartyGroup.php(56): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\ClientMasters.php(276): App\Models\PartyGroup->getPartyGroupData('54')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMasters()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 07:12:17 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: home]
+in APPPATH\Views\ClientMaster\clientMaster.php on line 352.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMaster', [], true)
+ 4 APPPATH\Controllers\Home.php(89): view('ClientMaster/clientMaster', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 07:12:18 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: home]
+in APPPATH\Views\ClientMaster\clientMaster.php on line 352.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMaster', [], true)
+ 4 APPPATH\Controllers\Home.php(89): view('ClientMaster/clientMaster', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 07:12:48 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: home]
+in APPPATH\Views\ClientMaster\clientMaster.php on line 352.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMaster', [], true)
+ 4 APPPATH\Controllers\Home.php(101): view('ClientMaster/clientMaster', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 07:12:50 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: home]
+in APPPATH\Views\ClientMaster\clientMaster.php on line 352.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMaster', [], true)
+ 4 APPPATH\Controllers\Home.php(101): view('ClientMaster/clientMaster', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 07:14:27 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: home]
+in APPPATH\Views\ClientMaster\clientMaster.php on line 352.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMaster', [], true)
+ 4 APPPATH\Controllers\Home.php(101): view('ClientMaster/clientMaster', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 07:21:59 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: clientMasterLLP]
+in APPPATH\Views\ClientMaster\clientMasterLLP.php on line 289.
+ 1 SYSTEMPATH\View\View.php(224): include()
+ 2 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterLLP', [], true)
+ 4 APPPATH\Controllers\ClientMasters.php(395): view('ClientMaster/clientMasterLLP', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersLLP()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 08:46:32 --> ErrorException: Undefined array key "gp_cate_name"
+[Method: GET, Route: clientMastersTrust]
+in APPPATH\Views\ClientMaster\clientMasterTrust.php on line 305.
+ 1 APPPATH\Views\ClientMaster\clientMasterTrust.php(305): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "gp_cate_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMasterTrust.php', 305)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMasterTrust.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterTrust', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(660): view('ClientMaster/clientMasterTrust', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersTrust()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 08:47:54 --> ErrorException: Undefined array key "gp_cate_name"
+[Method: GET, Route: clientMastersTrust]
+in APPPATH\Views\ClientMaster\clientMasterTrust.php on line 305.
+ 1 APPPATH\Views\ClientMaster\clientMasterTrust.php(305): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "gp_cate_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMasterTrust.php', 305)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMasterTrust.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterTrust', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(660): view('ClientMaster/clientMasterTrust', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersTrust()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 08:48:13 --> ErrorException: Undefined array key "gp_cate_name"
+[Method: GET, Route: clientMastersProperitorship]
+in APPPATH\Views\ClientMaster\clientMasterProperitorship.php on line 291.
+ 1 APPPATH\Views\ClientMaster\clientMasterProperitorship.php(291): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "gp_cate_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMasterProperitorship.php', 291)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMasterProperitorship.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterProperitorship', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(574): view('ClientMaster/clientMasterProperitorship', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersProperitorship()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 08:48:16 --> ErrorException: Undefined array key "gp_cate_name"
+[Method: GET, Route: clientMastersPartnership]
+in APPPATH\Views\ClientMaster\clientMasterPartnership.php on line 303.
+ 1 APPPATH\Views\ClientMaster\clientMasterPartnership.php(303): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "gp_cate_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMasterPartnership.php', 303)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMasterPartnership.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterPartnership', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(485): view('ClientMaster/clientMasterPartnership', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersPartnership()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 08:48:18 --> ErrorException: Undefined array key "gp_cate_name"
+[Method: GET, Route: clientMastersPartnership]
+in APPPATH\Views\ClientMaster\clientMasterPartnership.php on line 303.
+ 1 APPPATH\Views\ClientMaster\clientMasterPartnership.php(303): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "gp_cate_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMasterPartnership.php', 303)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMasterPartnership.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterPartnership', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(485): view('ClientMaster/clientMasterPartnership', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersPartnership()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 08:48:53 --> ErrorException: Undefined array key "gp_cate_name"
+[Method: GET, Route: clientMastersTrust]
+in APPPATH\Views\ClientMaster\clientMasterTrust.php on line 305.
+ 1 APPPATH\Views\ClientMaster\clientMasterTrust.php(305): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "gp_cate_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMasterTrust.php', 305)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMasterTrust.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterTrust', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(660): view('ClientMaster/clientMasterTrust', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersTrust()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 08:49:19 --> ErrorException: Undefined array key "gp_cate_name"
+[Method: GET, Route: clientMastersTrust]
+in APPPATH\Views\ClientMaster\clientMasterTrust.php on line 305.
+ 1 APPPATH\Views\ClientMaster\clientMasterTrust.php(305): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "gp_cate_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMasterTrust.php', 305)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ClientMaster\\clientMasterTrust.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ClientMaster/clientMasterTrust', [], true)
+ 5 APPPATH\Controllers\ClientMasters.php(660): view('ClientMaster/clientMasterTrust', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->clientMastersTrust()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 10:30:54 --> Error: Class "App\Controllers\ComplianceMaster" not found
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 20.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreation()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 10:31:15 --> Error: Class "App\Controllers\ComplianceMaster" not found
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 20.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreation()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 10:31:22 --> Error: Class "App\Controllers\ComplianceMaster" not found
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 20.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreation()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 10:32:29 --> Error: Class "App\Controllers\ComplianceMaster" not found
+[Method: GET, Route: complianceCreation]
+in APPPATH\Controllers\ComplianceCreation.php on line 20.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreation()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 10:44:14 --> ErrorException: Undefined array key "cc_category"
+[Method: GET, Route: complianceCreation]
+in APPPATH\Views\ComplianceCreation\complianceCreate.php on line 261.
+ 1 APPPATH\Views\ComplianceCreation\complianceCreate.php(261): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cc_category"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceCreate.php', 261)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceCreate.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ComplianceCreation/complianceCreate', [], true)
+ 5 APPPATH\Controllers\ComplianceCreation.php(27): view('ComplianceCreation/complianceCreate', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreation()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-05-26 10:51:04 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.compliance_creation' doesn't exist in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `cc`.*, ...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `cc`.*, ...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `cc`.*, ...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `cc`.*, ...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ComplianceCreation.php(25): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreation()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-05-26 10:51:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.compliance_creation' doesn't exist
+[Method: GET, Route: complianceCreation]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `cc`.*, `cm`.`cl_comp_name`
+FROM `compliance_creation` `cc`
+LEFT JOIN `cl_compliance_master` `cm` ON `cm`.`cl_comp_m_id` = `cc`.`cl_comp_m_id`', [], false)
+ 2 APPPATH\Controllers\ComplianceCreation.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreation()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 10:51:04 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.compliance_creation' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `cc`.*, `cm`.`cl_comp_name`
+FROM `compliance_creation` `cc`
+LEFT JOIN `cl_compliance_master` `cm` ON `cm`.`cl_comp_m_id` = `cc`.`cl_comp_m_id`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `cc`.*, `cm`.`cl_comp_name`
+FROM `compliance_creation` `cc`
+LEFT JOIN `cl_compliance_master` `cm` ON `cm`.`cl_comp_m_id` = `cc`.`cl_comp_m_id`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `cc`.*, `cm`.`cl_comp_name`
+FROM `compliance_creation` `cc`
+LEFT JOIN `cl_compliance_master` `cm` ON `cm`.`cl_comp_m_id` = `cc`.`cl_comp_m_id`', [], false)
+ 4 APPPATH\Controllers\ComplianceCreation.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreation()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 10:51:04 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.compliance_creation' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `cc`.*, `cm`.`cl_comp_name`
+FROM `compliance_creation` `cc`
+LEFT JOIN `cl_compliance_master` `cm` ON `cm`.`cl_comp_m_id` = `cc`.`cl_comp_m_id`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `cc`.*, `cm`.`cl_comp_name`
+FROM `compliance_creation` `cc`
+LEFT JOIN `cl_compliance_master` `cm` ON `cm`.`cl_comp_m_id` = `cc`.`cl_comp_m_id`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `cc`.*, `cm`.`cl_comp_name`
+FROM `compliance_creation` `cc`
+LEFT JOIN `cl_compliance_master` `cm` ON `cm`.`cl_comp_m_id` = `cc`.`cl_comp_m_id`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `cc`.*, `cm`.`cl_comp_name`
+FROM `compliance_creation` `cc`
+LEFT JOIN `cl_compliance_master` `cm` ON `cm`.`cl_comp_m_id` = `cc`.`cl_comp_m_id`', [], false)
+ 5 APPPATH\Controllers\ComplianceCreation.php(25): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreation()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 10:59:39 --> ErrorException: Undefined array key "cc_comp_id"
+[Method: GET, Route: complianceCreationEdit/3]
+in APPPATH\Views\ComplianceCreation\complianceEdit.php on line 110.
+ 1 APPPATH\Views\ComplianceCreation\complianceEdit.php(110): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cc_comp_id"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php', 110)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ComplianceCreation/complianceEdit', [], true)
+ 5 APPPATH\Controllers\ComplianceCreation.php(87): view('ComplianceCreation/complianceEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreationEdit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 11:04:21 --> ErrorException: Undefined array key "cc_comp_id"
+[Method: GET, Route: complianceCreationEdit/3]
+in APPPATH\Views\ComplianceCreation\complianceEdit.php on line 110.
+ 1 APPPATH\Views\ComplianceCreation\complianceEdit.php(110): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cc_comp_id"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php', 110)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ComplianceCreation/complianceEdit', [], true)
+ 5 APPPATH\Controllers\ComplianceCreation.php(87): view('ComplianceCreation/complianceEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreationEdit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 11:05:35 --> ErrorException: Undefined array key "cc_comp_id"
+[Method: GET, Route: complianceCreationEdit/3]
+in APPPATH\Views\ComplianceCreation\complianceEdit.php on line 110.
+ 1 APPPATH\Views\ComplianceCreation\complianceEdit.php(110): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cc_comp_id"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php', 110)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ComplianceCreation/complianceEdit', [], true)
+ 5 APPPATH\Controllers\ComplianceCreation.php(88): view('ComplianceCreation/complianceEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreationEdit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 11:06:33 --> ErrorException: Undefined array key "cc_comp_id"
+[Method: GET, Route: complianceCreationEdit/3]
+in APPPATH\Views\ComplianceCreation\complianceEdit.php on line 110.
+ 1 APPPATH\Views\ComplianceCreation\complianceEdit.php(110): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cc_comp_id"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php', 110)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ComplianceCreation/complianceEdit', [], true)
+ 5 APPPATH\Controllers\ComplianceCreation.php(88): view('ComplianceCreation/complianceEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreationEdit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 11:08:11 --> ErrorException: Undefined array key "cc_comp_id"
+[Method: GET, Route: complianceCreationEdit/3]
+in APPPATH\Views\ComplianceCreation\complianceEdit.php on line 110.
+ 1 APPPATH\Views\ComplianceCreation\complianceEdit.php(110): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cc_comp_id"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php', 110)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ComplianceCreation/complianceEdit', [], true)
+ 5 APPPATH\Controllers\ComplianceCreation.php(88): view('ComplianceCreation/complianceEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreationEdit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 11:11:52 --> ErrorException: Undefined array key "cc_comp_id"
+[Method: GET, Route: complianceCreationEdit/3]
+in APPPATH\Views\ComplianceCreation\complianceEdit.php on line 110.
+ 1 APPPATH\Views\ComplianceCreation\complianceEdit.php(110): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cc_comp_id"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php', 110)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ComplianceCreation/complianceEdit', [], true)
+ 5 APPPATH\Controllers\ComplianceCreation.php(88): view('ComplianceCreation/complianceEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreationEdit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 11:18:03 --> ErrorException: Undefined variable $value
+[Method: GET, Route: complianceCreationEdit/3]
+in APPPATH\Views\ComplianceCreation\complianceEdit.php on line 111.
+ 1 APPPATH\Views\ComplianceCreation\complianceEdit.php(111): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $value', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php', 111)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ComplianceCreation/complianceEdit', [], true)
+ 5 APPPATH\Controllers\ComplianceCreation.php(89): view('ComplianceCreation/complianceEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreationEdit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 11:18:31 --> ErrorException: Undefined array key "cc_comp_name"
+[Method: GET, Route: complianceCreationEdit/3]
+in APPPATH\Views\ComplianceCreation\complianceEdit.php on line 111.
+ 1 APPPATH\Views\ComplianceCreation\complianceEdit.php(111): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cc_comp_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php', 111)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ComplianceCreation/complianceEdit', [], true)
+ 5 APPPATH\Controllers\ComplianceCreation.php(89): view('ComplianceCreation/complianceEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreationEdit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-26 11:18:32 --> ErrorException: Undefined array key "cc_comp_name"
+[Method: GET, Route: complianceCreationEdit/3]
+in APPPATH\Views\ComplianceCreation\complianceEdit.php on line 111.
+ 1 APPPATH\Views\ComplianceCreation\complianceEdit.php(111): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cc_comp_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php', 111)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\ComplianceCreation\\complianceEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('ComplianceCreation/complianceEdit', [], true)
+ 5 APPPATH\Controllers\ComplianceCreation.php(89): view('ComplianceCreation/complianceEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ComplianceCreation->complianceCreationEdit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ComplianceCreation))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')

@@ -1,0 +1,1202 @@
+ERROR - 2025-07-25 05:49:29 --> mysqli_sql_exception: Unknown column 'am_px_id' in 'INSERT INTO' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\AuditorController.php(273): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-25 05:49:29 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'am_px_id' in 'INSERT INTO'
+[Method: POST, Route: auditorAppointmentSave]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`eau_qk_id`, `cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (:eau_qk_id:, :cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :eau_firm_name:, :eau_auth:, :eau_app_type:, :eau_app_for:, :eau_from:, :eau_to:, :created_at:, :updated_at:)', [...], false)
+ 2 APPPATH\Controllers\AuditorController.php(273): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 05:49:29 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'am_px_id' in 'INSERT INTO'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_auditor_qk_bm` (`eau_qk_id`, `cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'1\', \'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 05:49:27\', \'2025-07-25 05:49:27\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_auditor_qk_bm` (`eau_qk_id`, `cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'1\', \'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 05:49:27\', \'2025-07-25 05:49:27\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`eau_qk_id`, `cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (:eau_qk_id:, :cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :eau_firm_name:, :eau_auth:, :eau_app_type:, :eau_app_for:, :eau_from:, :eau_to:, :created_at:, :updated_at:)', [...], false)
+ 4 APPPATH\Controllers\AuditorController.php(273): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 05:49:29 --> [Caused by] mysqli_sql_exception: Unknown column 'am_px_id' in 'INSERT INTO'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ekm_auditor_qk_bm` (`eau_qk_id`, `cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'1\', \'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 05:49:27\', \'2025-07-25 05:49:27\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_auditor_qk_bm` (`eau_qk_id`, `cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'1\', \'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 05:49:27\', \'2025-07-25 05:49:27\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_auditor_qk_bm` (`eau_qk_id`, `cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'1\', \'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 05:49:27\', \'2025-07-25 05:49:27\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`eau_qk_id`, `cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (:eau_qk_id:, :cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :eau_firm_name:, :eau_auth:, :eau_app_type:, :eau_app_for:, :eau_from:, :eau_to:, :created_at:, :updated_at:)', [...], false)
+ 5 APPPATH\Controllers\AuditorController.php(273): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-07-25 05:50:29 --> mysqli_sql_exception: Unknown column 'am_px_id' in 'INSERT INTO' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\AuditorController.php(273): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-25 05:50:29 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'am_px_id' in 'INSERT INTO'
+[Method: POST, Route: auditorAppointmentSave]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`eau_qk_id`, `cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (:eau_qk_id:, :cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :eau_firm_name:, :eau_auth:, :eau_app_type:, :eau_app_for:, :eau_from:, :eau_to:, :created_at:, :updated_at:)', [...], false)
+ 2 APPPATH\Controllers\AuditorController.php(273): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 05:50:29 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'am_px_id' in 'INSERT INTO'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_auditor_qk_bm` (`eau_qk_id`, `cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'1\', \'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'23\', \'1\', \'2\', \'2025-07-25 05:50:28\', \'2025-07-25 05:50:28\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_auditor_qk_bm` (`eau_qk_id`, `cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'1\', \'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'23\', \'1\', \'2\', \'2025-07-25 05:50:28\', \'2025-07-25 05:50:28\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`eau_qk_id`, `cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (:eau_qk_id:, :cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :eau_firm_name:, :eau_auth:, :eau_app_type:, :eau_app_for:, :eau_from:, :eau_to:, :created_at:, :updated_at:)', [...], false)
+ 4 APPPATH\Controllers\AuditorController.php(273): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 05:50:29 --> [Caused by] mysqli_sql_exception: Unknown column 'am_px_id' in 'INSERT INTO'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ekm_auditor_qk_bm` (`eau_qk_id`, `cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'1\', \'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'23\', \'1\', \'2\', \'2025-07-25 05:50:28\', \'2025-07-25 05:50:28\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_auditor_qk_bm` (`eau_qk_id`, `cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'1\', \'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'23\', \'1\', \'2\', \'2025-07-25 05:50:28\', \'2025-07-25 05:50:28\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_auditor_qk_bm` (`eau_qk_id`, `cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'1\', \'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'23\', \'1\', \'2\', \'2025-07-25 05:50:28\', \'2025-07-25 05:50:28\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`eau_qk_id`, `cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (:eau_qk_id:, :cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :eau_firm_name:, :eau_auth:, :eau_app_type:, :eau_app_for:, :eau_from:, :eau_to:, :created_at:, :updated_at:)', [...], false)
+ 5 APPPATH\Controllers\AuditorController.php(273): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-07-25 06:00:06 --> mysqli_sql_exception: Unknown column 'dm_id' in 'WHERE' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1743): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1668): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '74', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1580): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '74')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+ERROR - 2025-07-25 06:00:06 --> Director update exception: Unknown column 'dm_id' in 'WHERE'
+ERROR - 2025-07-25 06:02:44 --> mysqli_sql_exception: Unknown column 'am_px_id' in 'INSERT INTO' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-25 06:02:44 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'am_px_id' in 'INSERT INTO'
+[Method: POST, Route: auditorAppointmentSave]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (:cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :eau_firm_name:, :eau_auth:, :eau_app_type:, :eau_app_for:, :eau_from:, :eau_to:, :created_at:, :updated_at:)', [...], false)
+ 2 APPPATH\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:02:44 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'am_px_id' in 'INSERT INTO'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'1\', \'2025-07-25 06:02:43\', \'2025-07-25 06:02:43\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'1\', \'2025-07-25 06:02:43\', \'2025-07-25 06:02:43\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (:cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :eau_firm_name:, :eau_auth:, :eau_app_type:, :eau_app_for:, :eau_from:, :eau_to:, :created_at:, :updated_at:)', [...], false)
+ 4 APPPATH\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:02:44 --> [Caused by] mysqli_sql_exception: Unknown column 'am_px_id' in 'INSERT INTO'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'1\', \'2025-07-25 06:02:43\', \'2025-07-25 06:02:43\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'1\', \'2025-07-25 06:02:43\', \'2025-07-25 06:02:43\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'1\', \'2025-07-25 06:02:43\', \'2025-07-25 06:02:43\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (:cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :eau_firm_name:, :eau_auth:, :eau_app_type:, :eau_app_for:, :eau_from:, :eau_to:, :created_at:, :updated_at:)', [...], false)
+ 5 APPPATH\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-07-25 06:03:06 --> mysqli_sql_exception: Unknown column 'am_px_id' in 'INSERT INTO' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-25 06:03:06 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'am_px_id' in 'INSERT INTO'
+[Method: POST, Route: auditorAppointmentSave]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (:cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :eau_firm_name:, :eau_auth:, :eau_app_type:, :eau_app_for:, :eau_from:, :eau_to:, :created_at:, :updated_at:)', [...], false)
+ 2 APPPATH\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:03:06 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'am_px_id' in 'INSERT INTO'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 06:03:05\', \'2025-07-25 06:03:05\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 06:03:05\', \'2025-07-25 06:03:05\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (:cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :eau_firm_name:, :eau_auth:, :eau_app_type:, :eau_app_for:, :eau_from:, :eau_to:, :created_at:, :updated_at:)', [...], false)
+ 4 APPPATH\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:03:06 --> [Caused by] mysqli_sql_exception: Unknown column 'am_px_id' in 'INSERT INTO'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 06:03:05\', \'2025-07-25 06:03:05\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 06:03:05\', \'2025-07-25 06:03:05\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 06:03:05\', \'2025-07-25 06:03:05\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (:cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :eau_firm_name:, :eau_auth:, :eau_app_type:, :eau_app_for:, :eau_from:, :eau_to:, :created_at:, :updated_at:)', [...], false)
+ 5 APPPATH\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-07-25 06:06:13 --> mysqli_sql_exception: Unknown column 'am_px_id' in 'INSERT INTO' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-25 06:06:13 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'am_px_id' in 'INSERT INTO'
+[Method: POST, Route: auditorAppointmentSave]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (:cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :eau_firm_name:, :eau_auth:, :eau_app_type:, :eau_app_for:, :eau_from:, :eau_to:, :created_at:, :updated_at:)', [...], false)
+ 2 APPPATH\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:06:13 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'am_px_id' in 'INSERT INTO'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 06:06:11\', \'2025-07-25 06:06:11\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 06:06:11\', \'2025-07-25 06:06:11\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (:cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :eau_firm_name:, :eau_auth:, :eau_app_type:, :eau_app_for:, :eau_from:, :eau_to:, :created_at:, :updated_at:)', [...], false)
+ 4 APPPATH\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:06:13 --> [Caused by] mysqli_sql_exception: Unknown column 'am_px_id' in 'INSERT INTO'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 06:06:11\', \'2025-07-25 06:06:11\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 06:06:11\', \'2025-07-25 06:06:11\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 06:06:11\', \'2025-07-25 06:06:11\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (:cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :eau_firm_name:, :eau_auth:, :eau_app_type:, :eau_app_for:, :eau_from:, :eau_to:, :created_at:, :updated_at:)', [...], false)
+ 5 APPPATH\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-07-25 06:07:01 --> mysqli_sql_exception: Unknown column 'am_px_id' in 'INSERT INTO' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-25 06:07:01 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'am_px_id' in 'INSERT INTO'
+[Method: POST, Route: auditorAppointmentSave]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (:cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :eau_firm_name:, :eau_auth:, :eau_app_type:, :eau_app_for:, :eau_from:, :eau_to:, :created_at:, :updated_at:)', [...], false)
+ 2 APPPATH\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:07:01 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'am_px_id' in 'INSERT INTO'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 06:06:59\', \'2025-07-25 06:06:59\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 06:06:59\', \'2025-07-25 06:06:59\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (:cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :eau_firm_name:, :eau_auth:, :eau_app_type:, :eau_app_for:, :eau_from:, :eau_to:, :created_at:, :updated_at:)', [...], false)
+ 4 APPPATH\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:07:01 --> [Caused by] mysqli_sql_exception: Unknown column 'am_px_id' in 'INSERT INTO'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 06:06:59\', \'2025-07-25 06:06:59\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 06:06:59\', \'2025-07-25 06:06:59\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'fm\', \'Board\', \'First Auditor\', \'22\', \'1\', \'2\', \'2025-07-25 06:06:59\', \'2025-07-25 06:06:59\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `eau_firm_name`, `eau_auth`, `eau_app_type`, `eau_app_for`, `eau_from`, `eau_to`, `created_at`, `updated_at`) VALUES (:cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :eau_firm_name:, :eau_auth:, :eau_app_type:, :eau_app_for:, :eau_from:, :eau_to:, :created_at:, :updated_at:)', [...], false)
+ 5 APPPATH\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-07-25 06:08:00 --> mysqli_sql_exception: Unknown column 'am_px_id' in 'INSERT INTO' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-25 06:08:00 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'am_px_id' in 'INSERT INTO'
+[Method: POST, Route: auditorAppointmentSave]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `created_at`, `updated_at`) VALUES (:cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :created_at:, :updated_at:)', [...], false)
+ 2 APPPATH\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:08:00 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'am_px_id' in 'INSERT INTO'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'2025-07-25\', \'2025-07-25\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'2025-07-25\', \'2025-07-25\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `created_at`, `updated_at`) VALUES (:cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :created_at:, :updated_at:)', [...], false)
+ 4 APPPATH\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:08:00 --> [Caused by] mysqli_sql_exception: Unknown column 'am_px_id' in 'INSERT INTO'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'2025-07-25\', \'2025-07-25\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'2025-07-25\', \'2025-07-25\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `created_at`, `updated_at`) VALUES (\'155\', \'14\', \'14\', \'2025-07-25\', \'2\', \'2025-07-25\', \'2025-07-25\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_auditor_qk_bm` (`cm_id`, `am_id`, `am_px_id`, `adj_date_of_app`, `mr_id`, `created_at`, `updated_at`) VALUES (:cm_id:, :am_id:, :am_px_id:, :adj_date_of_app:, :mr_id:, :created_at:, :updated_at:)', [...], false)
+ 5 APPPATH\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:08:27 --> CodeIgniter\Database\Exceptions\DatabaseException: You must use the "set" method to insert an entry.
+[Method: POST, Route: auditorAppointmentSave]
+in SYSTEMPATH\Database\BaseBuilder.php on line 2387.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2327): CodeIgniter\Database\BaseBuilder->validateInsert()
+ 2 APPPATH\Controllers\AuditorController.php(272): CodeIgniter\Database\BaseBuilder->insert([])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-07-25 06:11:23 --> mysqli_sql_exception: Unknown column 'am_px_id' in 'INSERT INTO' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\AuditorController.php(234): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAppointmentSave()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+ERROR - 2025-07-25 06:21:42 --> mysqli_sql_exception: Unknown column 'fy_from.fy_label' in 'SELECT' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `a`.*, `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.*, `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.*, `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*, `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\AuditorController.php(47): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-25 06:21:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'fy_from.fy_label' in 'SELECT'
+[Method: GET, Route: auditorList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*, `fy_from`.`fy_label` as `from_year_label`, `fy_to`.`fy_label` as `to_year_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = :a.mr_id:
+AND `a`.`cm_id` = :a.cm_id:', [...], false)
+ 2 APPPATH\Controllers\AuditorController.php(47): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:21:42 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'fy_from.fy_label' in 'SELECT'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.*, `fy_from`.`fy_label` as `from_year_label`, `fy_to`.`fy_label` as `to_year_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.*, `fy_from`.`fy_label` as `from_year_label`, `fy_to`.`fy_label` as `to_year_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*, `fy_from`.`fy_label` as `from_year_label`, `fy_to`.`fy_label` as `to_year_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = :a.mr_id:
+AND `a`.`cm_id` = :a.cm_id:', [...], false)
+ 4 APPPATH\Controllers\AuditorController.php(47): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:21:42 --> [Caused by] mysqli_sql_exception: Unknown column 'fy_from.fy_label' in 'SELECT'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `a`.*, `fy_from`.`fy_label` as `from_year_label`, `fy_to`.`fy_label` as `to_year_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.*, `fy_from`.`fy_label` as `from_year_label`, `fy_to`.`fy_label` as `to_year_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.*, `fy_from`.`fy_label` as `from_year_label`, `fy_to`.`fy_label` as `to_year_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*, `fy_from`.`fy_label` as `from_year_label`, `fy_to`.`fy_label` as `to_year_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = :a.mr_id:
+AND `a`.`cm_id` = :a.cm_id:', [...], false)
+ 5 APPPATH\Controllers\AuditorController.php(47): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-07-25 06:24:54 --> mysqli_sql_exception: Unknown column 'a.mr_id' in 'WHERE' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `a`.*\nFR...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.*\nFR...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.*\nFR...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*\nFR...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\AuditorController.php(46): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-25 06:24:54 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'a.mr_id' in 'WHERE'
+[Method: GET, Route: auditorList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*
+FROM `ekm_financial_year_master` `a`
+LEFT JOIN `ekm_auditor_qk_bm` `b` ON `b`.`eau_from` = `a`.`fy_serial_no`
+WHERE `a`.`mr_id` = :a.mr_id:
+AND `a`.`cm_id` = :a.cm_id:', [...], false)
+ 2 APPPATH\Controllers\AuditorController.php(46): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:24:54 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'a.mr_id' in 'WHERE'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.*
+FROM `ekm_financial_year_master` `a`
+LEFT JOIN `ekm_auditor_qk_bm` `b` ON `b`.`eau_from` = `a`.`fy_serial_no`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.*
+FROM `ekm_financial_year_master` `a`
+LEFT JOIN `ekm_auditor_qk_bm` `b` ON `b`.`eau_from` = `a`.`fy_serial_no`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*
+FROM `ekm_financial_year_master` `a`
+LEFT JOIN `ekm_auditor_qk_bm` `b` ON `b`.`eau_from` = `a`.`fy_serial_no`
+WHERE `a`.`mr_id` = :a.mr_id:
+AND `a`.`cm_id` = :a.cm_id:', [...], false)
+ 4 APPPATH\Controllers\AuditorController.php(46): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:24:54 --> [Caused by] mysqli_sql_exception: Unknown column 'a.mr_id' in 'WHERE'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `a`.*
+FROM `ekm_financial_year_master` `a`
+LEFT JOIN `ekm_auditor_qk_bm` `b` ON `b`.`eau_from` = `a`.`fy_serial_no`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.*
+FROM `ekm_financial_year_master` `a`
+LEFT JOIN `ekm_auditor_qk_bm` `b` ON `b`.`eau_from` = `a`.`fy_serial_no`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.*
+FROM `ekm_financial_year_master` `a`
+LEFT JOIN `ekm_auditor_qk_bm` `b` ON `b`.`eau_from` = `a`.`fy_serial_no`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*
+FROM `ekm_financial_year_master` `a`
+LEFT JOIN `ekm_auditor_qk_bm` `b` ON `b`.`eau_from` = `a`.`fy_serial_no`
+WHERE `a`.`mr_id` = :a.mr_id:
+AND `a`.`cm_id` = :a.cm_id:', [...], false)
+ 5 APPPATH\Controllers\AuditorController.php(46): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-07-25 06:26:06 --> mysqli_sql_exception: Unknown column 'fy_from.fy_label' in 'SELECT' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `a`.*, `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.*, `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.*, `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*, `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\AuditorController.php(49): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-25 06:26:06 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'fy_from.fy_label' in 'SELECT'
+[Method: GET, Route: auditorList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = :a.mr_id:
+AND `a`.`cm_id` = :a.cm_id:', [...], false)
+ 2 APPPATH\Controllers\AuditorController.php(49): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:26:06 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'fy_from.fy_label' in 'SELECT'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = :a.mr_id:
+AND `a`.`cm_id` = :a.cm_id:', [...], false)
+ 4 APPPATH\Controllers\AuditorController.php(49): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:26:06 --> [Caused by] mysqli_sql_exception: Unknown column 'fy_from.fy_label' in 'SELECT'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = :a.mr_id:
+AND `a`.`cm_id` = :a.cm_id:', [...], false)
+ 5 APPPATH\Controllers\AuditorController.php(49): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-07-25 06:26:24 --> mysqli_sql_exception: Unknown column 'fy_from.fy_label' in 'SELECT' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `a`.*, `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.*, `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.*, `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*, `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\AuditorController.php(48): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-25 06:26:24 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'fy_from.fy_label' in 'SELECT'
+[Method: GET, Route: auditorList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = :a.mr_id:
+AND `a`.`cm_id` = :a.cm_id:', [...], false)
+ 2 APPPATH\Controllers\AuditorController.php(48): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:26:24 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'fy_from.fy_label' in 'SELECT'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = :a.mr_id:
+AND `a`.`cm_id` = :a.cm_id:', [...], false)
+ 4 APPPATH\Controllers\AuditorController.php(48): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:26:24 --> [Caused by] mysqli_sql_exception: Unknown column 'fy_from.fy_label' in 'SELECT'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = :a.mr_id:
+AND `a`.`cm_id` = :a.cm_id:', [...], false)
+ 5 APPPATH\Controllers\AuditorController.php(48): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-07-25 06:27:22 --> mysqli_sql_exception: Unknown column 'fy_from.fy_label' in 'SELECT' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `a`.*, `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.*, `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.*, `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*, `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\AuditorController.php(48): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-25 06:27:22 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'fy_from.fy_label' in 'SELECT'
+[Method: GET, Route: auditorList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = :a.mr_id:
+AND `a`.`cm_id` = :a.cm_id:', [...], false)
+ 2 APPPATH\Controllers\AuditorController.php(48): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:27:22 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'fy_from.fy_label' in 'SELECT'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = :a.mr_id:
+AND `a`.`cm_id` = :a.cm_id:', [...], false)
+ 4 APPPATH\Controllers\AuditorController.php(48): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 06:27:22 --> [Caused by] mysqli_sql_exception: Unknown column 'fy_from.fy_label' in 'SELECT'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = \'2\'
+AND `a`.`cm_id` = \'155\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `a`.*, `fy_from`.`fy_label` as `from_fy_label`, `fy_to`.`fy_label` as `to_fy_label`
+FROM `ekm_auditor_qk_bm` `a`
+LEFT JOIN `ekm_financial_year_master` `fy_from` ON `fy_from`.`fy_serial_no` = `a`.`eau_from`
+LEFT JOIN `ekm_financial_year_master` `fy_to` ON `fy_to`.`fy_serial_no` = `a`.`eau_to`
+WHERE `a`.`mr_id` = :a.mr_id:
+AND `a`.`cm_id` = :a.cm_id:', [...], false)
+ 5 APPPATH\Controllers\AuditorController.php(48): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-07-25 07:13:42 --> Error connecting to the database: mysqli_sql_exception: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('93.127.131.116', 'c0crm2_usr', Object(SensitiveParameterValue), 'c0ekmicrobook_d...', 3306, '', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\ClientMaster.php(50): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\AuditorController.php(35): App\Models\ClientMaster->getClientsByMrId('2')
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#5 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\ClientMaster.php(50): CodeIgniter\BaseModel->findAll()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\AuditorController.php(35): App\Models\ClientMaster->getClientsByMrId('2')
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-07-25 07:13:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+[Method: GET, Route: auditorList]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_master`
+WHERE `mr_id` = :mr_id:', [...], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Models\ClientMaster.php(50): CodeIgniter\BaseModel->findAll()
+ 6 APPPATH\Controllers\AuditorController.php(35): App\Models\ClientMaster->getClientsByMrId('2')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-07-25 07:14:26 --> Error connecting to the database: mysqli_sql_exception: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('93.127.131.116', 'c0crm2_usr', Object(SensitiveParameterValue), 'c0ekmicrobook_d...', 3306, '', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\ClientMaster.php(50): CodeIgniter\BaseModel->findAll()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\AuditorController.php(35): App\Models\ClientMaster->getClientsByMrId('2')
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+#5 D:\XAAMP\htdocs\ekmicrobook_1\app\Models\ClientMaster.php(50): CodeIgniter\BaseModel->findAll()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\AuditorController.php(35): App\Models\ClientMaster->getClientsByMrId('2')
+#7 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#14 {main}
+CRITICAL - 2025-07-25 07:14:26 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+[Method: GET, Route: auditorList]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(620): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_client_master`
+WHERE `mr_id` = :mr_id:', [...], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(675): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Models\ClientMaster.php(50): CodeIgniter\BaseModel->findAll()
+ 6 APPPATH\Controllers\AuditorController.php(35): App\Models\ClientMaster->getClientsByMrId('2')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 07:17:04 --> ErrorException: Undefined array key "cm_csm_id"
+[Method: POST, Route: loadClientData]
+in APPPATH\Controllers\ClientMasters.php on line 185.
+ 1 APPPATH\Controllers\ClientMasters.php(185): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cm_csm_id"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 185)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->loadClientData()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 07:17:05 --> ErrorException: Undefined array key "cm_csm_id"
+[Method: POST, Route: loadClientData]
+in APPPATH\Controllers\ClientMasters.php on line 185.
+ 1 APPPATH\Controllers\ClientMasters.php(185): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cm_csm_id"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 185)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->loadClientData()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 07:46:24 --> ErrorException: "continue" targeting switch is equivalent to "break". Did you mean to use "continue 2"?
+[Method: POST, Route: auditorAppointmentSave]
+in APPPATH\Controllers\AuditorController.php on line 1083.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(316): CodeIgniter\Debug\Exceptions->errorHandler(2, '"continue" targeting switch is equivalent to "break". Did you mean to use "continue 2"?', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\AuditorController.php', 1083)
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(316): include_once()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\AuditorController.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\AuditorController')
+ 5 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\AuditorController')
+ 6 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\AuditorController', true)
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 07:48:12 --> ErrorException: "continue" targeting switch is equivalent to "break". Did you mean to use "continue 2"?
+[Method: POST, Route: fetchUploadedFilesAuditor]
+in APPPATH\Controllers\AuditorController.php on line 1083.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(316): CodeIgniter\Debug\Exceptions->errorHandler(2, '"continue" targeting switch is equivalent to "break". Did you mean to use "continue 2"?', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\AuditorController.php', 1083)
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(316): include_once()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\AuditorController.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\AuditorController')
+ 5 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\AuditorController')
+ 6 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\AuditorController', true)
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 07:48:57 --> ErrorException: "continue" targeting switch is equivalent to "break". Did you mean to use "continue 2"?
+[Method: POST, Route: uploadDocFileNewAuditor]
+in APPPATH\Controllers\AuditorController.php on line 1083.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(316): CodeIgniter\Debug\Exceptions->errorHandler(2, '"continue" targeting switch is equivalent to "break". Did you mean to use "continue 2"?', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\AuditorController.php', 1083)
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(316): include_once()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\AuditorController.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\AuditorController')
+ 5 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\AuditorController')
+ 6 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\AuditorController', true)
+ 7 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 07:49:54 --> ErrorException: Undefined array key "cm_csm_id"
+[Method: POST, Route: loadClientData]
+in APPPATH\Controllers\ClientMasters.php on line 185.
+ 1 APPPATH\Controllers\ClientMasters.php(185): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cm_csm_id"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 185)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->loadClientData()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 07:49:54 --> ErrorException: Undefined array key "cm_csm_id"
+[Method: POST, Route: loadClientData]
+in APPPATH\Controllers\ClientMasters.php on line 185.
+ 1 APPPATH\Controllers\ClientMasters.php(185): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cm_csm_id"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 185)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->loadClientData()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 09:13:29 --> ErrorException: Undefined array key "am_px_id"
+[Method: GET, Route: auditorTxnEdit/14]
+in APPPATH\Views\auditorMaster\auditorTxnEdit.php on line 92.
+ 1 APPPATH\Views\auditorMaster\auditorTxnEdit.php(92): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "am_px_id"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorTxnEdit.php', 92)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorTxnEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('auditorMaster/auditorTxnEdit', [], true)
+ 5 APPPATH\Controllers\AuditorController.php(102): view('auditorMaster/auditorTxnEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorTxnEdit('14')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 09:58:54 --> ErrorException: Undefined variable $auditorAppoinmentsData
+[Method: GET, Route: auditorList]
+in APPPATH\Controllers\AuditorController.php on line 61.
+ 1 APPPATH\Controllers\AuditorController.php(61): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $auditorAppoinmentsData', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\AuditorController.php', 61)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 10:14:53 --> ErrorException: Undefined array key "aud_name"
+[Method: GET, Route: auditorEdit/14]
+in APPPATH\Views\auditorMaster\auditorEdit.php on line 62.
+ 1 APPPATH\Views\auditorMaster\auditorEdit.php(62): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "aud_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorEdit.php', 62)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('auditorMaster/auditorEdit', [], true)
+ 5 APPPATH\Controllers\AuditorController.php(127): view('auditorMaster/auditorEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorEdit('14')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 10:20:30 --> ErrorException: Undefined array key "aud_name"
+[Method: GET, Route: auditorEdit/14]
+in APPPATH\Views\auditorMaster\auditorEdit.php on line 62.
+ 1 APPPATH\Views\auditorMaster\auditorEdit.php(62): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "aud_name"', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorEdit.php', 62)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('auditorMaster/auditorEdit', [], true)
+ 5 APPPATH\Controllers\AuditorController.php(127): view('auditorMaster/auditorEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorEdit('14')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 10:27:15 --> ErrorException: Undefined variable $auditorData
+[Method: GET, Route: auditorEdit/14]
+in APPPATH\Views\auditorMaster\auditorEdit.php on line 62.
+ 1 APPPATH\Views\auditorMaster\auditorEdit.php(62): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $auditorData', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorEdit.php', 62)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('auditorMaster/auditorEdit', [], true)
+ 5 APPPATH\Controllers\AuditorController.php(130): view('auditorMaster/auditorEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorEdit('14')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 10:29:56 --> ErrorException: Undefined variable $auditorDataDetails
+[Method: GET, Route: auditorEdit/14]
+in APPPATH\Views\auditorMaster\auditorEdit.php on line 395.
+ 1 APPPATH\Views\auditorMaster\auditorEdit.php(395): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $auditorDataDetails', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorEdit.php', 395)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorEdit.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('auditorMaster/auditorEdit', [], true)
+ 5 APPPATH\Controllers\AuditorController.php(130): view('auditorMaster/auditorEdit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorEdit('14')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 10:57:08 --> ErrorException: Undefined variable $selectData
+[Method: GET, Route: auditorAdd]
+in APPPATH\Views\auditorMaster\auditorAdd.php on line 333.
+ 1 APPPATH\Views\auditorMaster\auditorAdd.php(333): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $selectData', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorAdd.php', 333)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorAdd.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('auditorMaster/auditorAdd', [], true)
+ 5 APPPATH\Controllers\AuditorController.php(112): view('auditorMaster/auditorAdd', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAdd()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-07-25 11:00:57 --> ErrorException: Undefined variable $auditorDataDetails
+[Method: GET, Route: auditorAdd]
+in APPPATH\Views\auditorMaster\auditorAdd.php on line 520.
+ 1 APPPATH\Views\auditorMaster\auditorAdd.php(520): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $auditorDataDetails', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorAdd.php', 520)
+ 2 SYSTEMPATH\View\View.php(224): include('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Views\\auditorMaster\\auditorAdd.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('auditorMaster/auditorAdd', [], true)
+ 5 APPPATH\Controllers\AuditorController.php(116): view('auditorMaster/auditorAdd', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AuditorController->auditorAdd()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AuditorController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')

@@ -1,0 +1,816 @@
+CRITICAL - 2025-06-20 06:47:01 --> ParseError: syntax error, unexpected single-quoted string "dm_id", expecting "]"
+[Method: GET, Route: editDirector/9]
+in APPPATH\Controllers\DirectorController.php on line 700.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DirectorController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\DirectorController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\DirectorController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\DirectorController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-20 06:47:27 --> ParseError: syntax error, unexpected single-quoted string "dm_id", expecting "]"
+[Method: GET, Route: editDirector/9]
+in APPPATH\Controllers\DirectorController.php on line 700.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DirectorController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\DirectorController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\DirectorController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\DirectorController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-20 06:47:42 --> ParseError: syntax error, unexpected single-quoted string "dm_id", expecting "]"
+[Method: GET, Route: editDirector/9]
+in APPPATH\Controllers\DirectorController.php on line 700.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DirectorController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\DirectorController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\DirectorController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\DirectorController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-20 06:47:57 --> ParseError: syntax error, unexpected single-quoted string "dm_id", expecting "]"
+[Method: GET, Route: editDirector/9]
+in APPPATH\Controllers\DirectorController.php on line 700.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DirectorController.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\DirectorController')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\DirectorController')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\DirectorController', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-20 09:46:06 --> DIN API failed for 02962833
+ERROR - 2025-06-20 09:47:46 --> DIN API failed for 02962833
+ERROR - 2025-06-20 09:49:05 --> DIN API failed for 02962833
+CRITICAL - 2025-06-20 11:28:08 --> ErrorException: Undefined variable $request
+[Method: POST, Route: directorUpdate]
+in APPPATH\Controllers\DirectorController.php on line 1339.
+ 1 APPPATH\Controllers\DirectorController.php(1339): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $request', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DirectorController.php', 1339)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-20 11:28:58 --> ErrorException: Undefined variable $request
+[Method: POST, Route: directorUpdate]
+in APPPATH\Controllers\DirectorController.php on line 1339.
+ 1 APPPATH\Controllers\DirectorController.php(1339): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $request', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\DirectorController.php', 1339)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-20 11:30:42 --> mysqli_sql_exception: Unknown column 'dm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1434): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1359): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1341): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+CRITICAL - 2025-06-20 11:30:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'dm_id' in 'where clause'
+[Method: POST, Route: directorUpdate]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = :dm_id:
+AND `da_set_add_type` = :da_set_add_type:
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\DirectorController.php(1434): CodeIgniter\BaseModel->first()
+ 5 APPPATH\Controllers\DirectorController.php(1359): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+ 6 APPPATH\Controllers\DirectorController.php(1341): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-20 11:30:42 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'dm_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = :dm_id:
+AND `da_set_add_type` = :da_set_add_type:
+ LIMIT 1', [...], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\DirectorController.php(1434): CodeIgniter\BaseModel->first()
+ 7 APPPATH\Controllers\DirectorController.php(1359): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+ 8 APPPATH\Controllers\DirectorController.php(1341): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-20 11:30:42 --> [Caused by] mysqli_sql_exception: Unknown column 'dm_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = :dm_id:
+AND `da_set_add_type` = :da_set_add_type:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\DirectorController.php(1434): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Controllers\DirectorController.php(1359): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+ 9 APPPATH\Controllers\DirectorController.php(1341): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-20 11:31:36 --> mysqli_sql_exception: Unknown column 'dm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1434): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1359): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1341): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+CRITICAL - 2025-06-20 11:31:36 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'dm_id' in 'where clause'
+[Method: POST, Route: directorUpdate]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = :dm_id:
+AND `da_set_add_type` = :da_set_add_type:
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\DirectorController.php(1434): CodeIgniter\BaseModel->first()
+ 5 APPPATH\Controllers\DirectorController.php(1359): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+ 6 APPPATH\Controllers\DirectorController.php(1341): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-20 11:31:36 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'dm_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = :dm_id:
+AND `da_set_add_type` = :da_set_add_type:
+ LIMIT 1', [...], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\DirectorController.php(1434): CodeIgniter\BaseModel->first()
+ 7 APPPATH\Controllers\DirectorController.php(1359): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+ 8 APPPATH\Controllers\DirectorController.php(1341): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-20 11:31:36 --> [Caused by] mysqli_sql_exception: Unknown column 'dm_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = :dm_id:
+AND `da_set_add_type` = :da_set_add_type:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\DirectorController.php(1434): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Controllers\DirectorController.php(1359): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+ 9 APPPATH\Controllers\DirectorController.php(1341): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-20 11:33:40 --> mysqli_sql_exception: Unknown column 'dm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1434): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1359): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1341): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+CRITICAL - 2025-06-20 11:33:40 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'dm_id' in 'where clause'
+[Method: POST, Route: directorUpdate]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = :dm_id:
+AND `da_set_add_type` = :da_set_add_type:
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\DirectorController.php(1434): CodeIgniter\BaseModel->first()
+ 5 APPPATH\Controllers\DirectorController.php(1359): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+ 6 APPPATH\Controllers\DirectorController.php(1341): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-20 11:33:40 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'dm_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = :dm_id:
+AND `da_set_add_type` = :da_set_add_type:
+ LIMIT 1', [...], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\DirectorController.php(1434): CodeIgniter\BaseModel->first()
+ 7 APPPATH\Controllers\DirectorController.php(1359): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+ 8 APPPATH\Controllers\DirectorController.php(1341): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-20 11:33:40 --> [Caused by] mysqli_sql_exception: Unknown column 'dm_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = :dm_id:
+AND `da_set_add_type` = :da_set_add_type:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\DirectorController.php(1434): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Controllers\DirectorController.php(1359): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+ 9 APPPATH\Controllers\DirectorController.php(1341): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-20 11:44:18 --> mysqli_sql_exception: Unknown column 'dm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1434): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1359): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1341): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+CRITICAL - 2025-06-20 11:44:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'dm_id' in 'where clause'
+[Method: POST, Route: directorUpdate]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = :dm_id:
+AND `da_set_add_type` = :da_set_add_type:
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Controllers\DirectorController.php(1434): CodeIgniter\BaseModel->first()
+ 5 APPPATH\Controllers\DirectorController.php(1359): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+ 6 APPPATH\Controllers\DirectorController.php(1341): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-20 11:44:18 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'dm_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = :dm_id:
+AND `da_set_add_type` = :da_set_add_type:
+ LIMIT 1', [...], false)
+ 4 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 6 APPPATH\Controllers\DirectorController.php(1434): CodeIgniter\BaseModel->first()
+ 7 APPPATH\Controllers\DirectorController.php(1359): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+ 8 APPPATH\Controllers\DirectorController.php(1341): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-20 11:44:18 --> [Caused by] mysqli_sql_exception: Unknown column 'dm_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = \'10\'
+AND `da_set_add_type` = \'present\'
+ LIMIT 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `ekm_cl_add`
+WHERE `dm_id` = :dm_id:
+AND `da_set_add_type` = :da_set_add_type:
+ LIMIT 1', [...], false)
+ 5 SYSTEMPATH\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(713): CodeIgniter\Model->doFirst()
+ 7 APPPATH\Controllers\DirectorController.php(1434): CodeIgniter\BaseModel->first()
+ 8 APPPATH\Controllers\DirectorController.php(1359): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+ 9 APPPATH\Controllers\DirectorController.php(1341): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-20 11:46:26 --> mysqli_sql_exception: Unknown column 'dm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1446): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1371): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1348): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+ERROR - 2025-06-20 11:46:26 --> Director update exception: Unknown column 'dm_id' in 'where clause'
+ERROR - 2025-06-20 11:47:16 --> mysqli_sql_exception: Unknown column 'dm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1446): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1371): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1348): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+ERROR - 2025-06-20 11:47:16 --> Director update exception: Unknown column 'dm_id' in 'where clause'
+ERROR - 2025-06-20 12:05:14 --> mysqli_sql_exception: Unknown column 'dm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1446): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1371): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1348): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+ERROR - 2025-06-20 12:05:14 --> Director update exception: Unknown column 'dm_id' in 'where clause'
+ERROR - 2025-06-20 12:07:24 --> mysqli_sql_exception: Unknown column 'dm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1446): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1371): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1348): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+ERROR - 2025-06-20 12:07:24 --> Director update exception: Unknown column 'dm_id' in 'where clause'
+ERROR - 2025-06-20 12:08:46 --> mysqli_sql_exception: Unknown column 'dm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1446): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1371): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1348): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+ERROR - 2025-06-20 12:08:46 --> Director update exception: Unknown column 'dm_id' in 'where clause'
+ERROR - 2025-06-20 12:09:47 --> mysqli_sql_exception: Unknown column 'dm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1446): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1371): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1348): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+ERROR - 2025-06-20 12:09:47 --> Director update exception: Unknown column 'dm_id' in 'where clause'
+ERROR - 2025-06-20 12:10:05 --> mysqli_sql_exception: Unknown column 'dm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1446): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1371): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1348): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+ERROR - 2025-06-20 12:10:05 --> Director update exception: Unknown column 'dm_id' in 'where clause'
+ERROR - 2025-06-20 12:10:53 --> mysqli_sql_exception: Unknown column 'dm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1446): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1371): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1348): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+ERROR - 2025-06-20 12:10:53 --> Director update exception: Unknown column 'dm_id' in 'where clause'
+ERROR - 2025-06-20 12:11:14 --> mysqli_sql_exception: Unknown column 'dm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1446): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1371): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1348): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+ERROR - 2025-06-20 12:11:14 --> Director update exception: Unknown column 'dm_id' in 'where clause'
+ERROR - 2025-06-20 12:11:52 --> mysqli_sql_exception: Unknown column 'dm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1446): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1371): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1348): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+ERROR - 2025-06-20 12:11:52 --> Director update exception: Unknown column 'dm_id' in 'where clause'
+ERROR - 2025-06-20 12:12:57 --> mysqli_sql_exception: Unknown column 'dm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1446): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1371): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1348): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+ERROR - 2025-06-20 12:12:57 --> Director update exception: Unknown column 'dm_id' in 'where clause'
+ERROR - 2025-06-20 12:17:13 --> mysqli_sql_exception: Unknown column 'dm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1449): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1374): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1348): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+ERROR - 2025-06-20 12:17:13 --> Director update exception: Unknown column 'dm_id' in 'where clause'
+ERROR - 2025-06-20 12:17:54 --> mysqli_sql_exception: Unknown column 'dm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1449): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1374): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1348): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+ERROR - 2025-06-20 12:17:54 --> Director update exception: Unknown column 'dm_id' in 'where clause'
+ERROR - 2025-06-20 12:21:15 --> mysqli_sql_exception: Unknown column 'dm_id' in 'where clause' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(330): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(713): CodeIgniter\Model->doFirst()
+#6 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1449): CodeIgniter\BaseModel->first()
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1374): App\Controllers\DirectorController->processAndSaveAddress('', 'present', '10', Object(CodeIgniter\Database\MySQLi\Builder), Object(CodeIgniter\Database\MySQLi\Builder))
+#8 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\DirectorController.php(1348): App\Controllers\DirectorController->saveAddDetailsApi(Object(CodeIgniter\HTTP\IncomingRequest), '10')
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\DirectorController->directorUpdate()
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#13 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#16 {main}
+ERROR - 2025-06-20 12:21:15 --> Director update exception: Unknown column 'dm_id' in 'where clause'
+CRITICAL - 2025-06-20 20:21:38 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::findAll()
+[Method: POST, Route: fetchUploadedFilesDirector]
+in APPPATH\Controllers\DirectorController.php on line 1774.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->fetchUploadedFiles()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-20 20:25:29 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::findAll()
+[Method: POST, Route: fetchUploadedFilesDirector]
+in APPPATH\Controllers\DirectorController.php on line 1777.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->fetchUploadedFiles()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-20 20:29:32 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::findAll()
+[Method: POST, Route: fetchUploadedFilesDirector]
+in APPPATH\Controllers\DirectorController.php on line 1748.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->fetchUploadedFiles()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-20 20:34:08 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::getResultArray()
+[Method: POST, Route: fetchUploadedFilesDirector]
+in APPPATH\Controllers\DirectorController.php on line 1775.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->fetchUploadedFiles()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-20 20:35:00 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::findAll()
+[Method: POST, Route: fetchUploadedFilesDirector]
+in APPPATH\Controllers\DirectorController.php on line 1775.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->fetchUploadedFiles()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-20 20:38:17 --> Error fetching director files: Call to undefined method CodeIgniter\Database\MySQLi\Builder::findAll()

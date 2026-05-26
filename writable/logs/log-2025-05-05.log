@@ -1,0 +1,33 @@
+CRITICAL - 2025-05-05 09:34:29 --> ErrorException: Undefined variable $gstId
+[Method: POST, Route: updateGstDetails]
+in APPPATH\Controllers\ClientMasters.php on line 670.
+ 1 APPPATH\Controllers\ClientMasters.php(670): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $gstId', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 670)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->updateGstDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-05 09:34:44 --> ErrorException: Undefined variable $gstId
+[Method: POST, Route: updateGstDetails]
+in APPPATH\Controllers\ClientMasters.php on line 670.
+ 1 APPPATH\Controllers\ClientMasters.php(670): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $gstId', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 670)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->updateGstDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-05-05 09:36:14 --> ErrorException: Undefined variable $gstId
+[Method: POST, Route: updateGstDetails]
+in APPPATH\Controllers\ClientMasters.php on line 666.
+ 1 APPPATH\Controllers\ClientMasters.php(666): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $gstId', 'D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php', 666)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ClientMasters->updateGstDetails()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ClientMasters))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')

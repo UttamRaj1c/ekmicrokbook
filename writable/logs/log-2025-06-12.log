@@ -1,0 +1,318 @@
+CRITICAL - 2025-06-12 04:47:00 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in APPPATH\Controllers\ClientMasters.php on line 3054.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2025-06-12 05:02:05 --> DIN API failed for 00039309
+CRITICAL - 2025-06-12 05:02:31 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in APPPATH\Controllers\ClientMasters.php on line 3036.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-12 05:09:53 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in APPPATH\Controllers\ClientMasters.php on line 3039.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-12 05:17:42 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in SYSTEMPATH\Debug\Exceptions.php on line 208.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-12 05:59:31 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in APPPATH\Controllers\ClientMasters.php on line 3039.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2025-06-12 06:21:27 --> DIN API failed for 
+ERROR - 2025-06-12 06:24:23 --> DIN API failed for 
+CRITICAL - 2025-06-12 06:25:06 --> ParseError: Invalid numeric literal
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 3025.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-12 06:25:27 --> ParseError: Invalid numeric literal
+[Method: GET, Route: clientMaster]
+in APPPATH\Controllers\ClientMasters.php on line 3038.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\XAAMP\\htdocs\\ekmicrobook_1\\app\\Controllers\\ClientMasters.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\ClientMasters')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\ClientMasters')
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists('\\App\\Controllers\\ClientMasters', true)
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-12 06:39:27 --> DIN API failed for 0000000
+ERROR - 2025-06-12 07:18:36 --> DIN API failed for 00039309
+CRITICAL - 2025-06-12 07:18:57 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in SYSTEMPATH\Debug\Exceptions.php on line 208.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-12 07:24:09 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in SYSTEMPATH\Debug\Exceptions.php on line 208.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-12 07:47:12 --> ErrorException: Maximum execution time of 60 seconds exceeded
+[Method: POST, Route: save-company-by-cin]
+in APPPATH\Controllers\ClientMasters.php on line 3049.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-12 09:55:08 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\ClientAuthCapitalModel::getClientAuthCapitalByCmId
+[Method: GET, Route: capitalList]
+in SYSTEMPATH\Model.php on line 930.
+ 1 APPPATH\Controllers\CapitalController.php(71): CodeIgniter\Model->__call('getClientAuthCapitalByCmId', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\CapitalController->capitalList()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\CapitalController))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-12 10:16:57 --> Error: Class "App\Models\CountryMasterModel" not found
+[Method: GET, Route: directorAdd]
+in APPPATH\Controllers\DirectorController.php on line 43.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\DirectorController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-12 10:28:43 --> mysqli_sql_exception: Unknown column 'llp_dt_of_satisfaction' in 'field list' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(839): CodeIgniter\Model->doInsert(Array)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ChargesLLPController.php(69): CodeIgniter\Model->insert(Array)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ChargesLLPController->saveCharges()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ChargesLLPController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-12 10:28:43 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'llp_dt_of_satisfaction' in 'field list'
+[Method: POST, Route: saveCharge]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (:llp_charge_id:, :llp_last_action:, :llp_amount:, :llp_bank_name:, :llp_dt_of_creation:, :llp_dt_of_satisfaction:, :llp_security:, :llp_comments:, :cm_id:, :mr_id:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\ChargesLLPController.php(69): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ChargesLLPController->saveCharges()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ChargesLLPController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-12 10:28:43 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'llp_dt_of_satisfaction' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (\'4555\', \'cash\', \'2540\', \'Allahabad Bank\', \'\', \'\', \'fffffff\', \'hjvgubl\', \'55\', \'8\', \'2025-06-12 10:28:43\', \'2025-06-12 10:28:43\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (\'4555\', \'cash\', \'2540\', \'Allahabad Bank\', \'\', \'\', \'fffffff\', \'hjvgubl\', \'55\', \'8\', \'2025-06-12 10:28:43\', \'2025-06-12 10:28:43\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (:llp_charge_id:, :llp_last_action:, :llp_amount:, :llp_bank_name:, :llp_dt_of_creation:, :llp_dt_of_satisfaction:, :llp_security:, :llp_comments:, :cm_id:, :mr_id:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\ChargesLLPController.php(69): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ChargesLLPController->saveCharges()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ChargesLLPController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-12 10:28:43 --> [Caused by] mysqli_sql_exception: Unknown column 'llp_dt_of_satisfaction' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (\'4555\', \'cash\', \'2540\', \'Allahabad Bank\', \'\', \'\', \'fffffff\', \'hjvgubl\', \'55\', \'8\', \'2025-06-12 10:28:43\', \'2025-06-12 10:28:43\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (\'4555\', \'cash\', \'2540\', \'Allahabad Bank\', \'\', \'\', \'fffffff\', \'hjvgubl\', \'55\', \'8\', \'2025-06-12 10:28:43\', \'2025-06-12 10:28:43\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (\'4555\', \'cash\', \'2540\', \'Allahabad Bank\', \'\', \'\', \'fffffff\', \'hjvgubl\', \'55\', \'8\', \'2025-06-12 10:28:43\', \'2025-06-12 10:28:43\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (:llp_charge_id:, :llp_last_action:, :llp_amount:, :llp_bank_name:, :llp_dt_of_creation:, :llp_dt_of_satisfaction:, :llp_security:, :llp_comments:, :cm_id:, :mr_id:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\ChargesLLPController.php(69): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ChargesLLPController->saveCharges()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ChargesLLPController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-12 10:28:56 --> mysqli_sql_exception: Unknown column 'llp_dt_of_satisfaction' in 'field list' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(839): CodeIgniter\Model->doInsert(Array)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ChargesLLPController.php(69): CodeIgniter\Model->insert(Array)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ChargesLLPController->saveCharges()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ChargesLLPController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-12 10:28:56 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'llp_dt_of_satisfaction' in 'field list'
+[Method: POST, Route: saveCharge]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (:llp_charge_id:, :llp_last_action:, :llp_amount:, :llp_bank_name:, :llp_dt_of_creation:, :llp_dt_of_satisfaction:, :llp_security:, :llp_comments:, :cm_id:, :mr_id:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\ChargesLLPController.php(69): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ChargesLLPController->saveCharges()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ChargesLLPController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-12 10:28:56 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'llp_dt_of_satisfaction' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (\'4555\', \'cash\', \'2540\', \'Allahabad Bank\', \'\', \'\', \'fffffff\', \'hjvgubl\', \'55\', \'8\', \'2025-06-12 10:28:56\', \'2025-06-12 10:28:56\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (\'4555\', \'cash\', \'2540\', \'Allahabad Bank\', \'\', \'\', \'fffffff\', \'hjvgubl\', \'55\', \'8\', \'2025-06-12 10:28:56\', \'2025-06-12 10:28:56\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (:llp_charge_id:, :llp_last_action:, :llp_amount:, :llp_bank_name:, :llp_dt_of_creation:, :llp_dt_of_satisfaction:, :llp_security:, :llp_comments:, :cm_id:, :mr_id:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\ChargesLLPController.php(69): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ChargesLLPController->saveCharges()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ChargesLLPController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-12 10:28:56 --> [Caused by] mysqli_sql_exception: Unknown column 'llp_dt_of_satisfaction' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (\'4555\', \'cash\', \'2540\', \'Allahabad Bank\', \'\', \'\', \'fffffff\', \'hjvgubl\', \'55\', \'8\', \'2025-06-12 10:28:56\', \'2025-06-12 10:28:56\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (\'4555\', \'cash\', \'2540\', \'Allahabad Bank\', \'\', \'\', \'fffffff\', \'hjvgubl\', \'55\', \'8\', \'2025-06-12 10:28:56\', \'2025-06-12 10:28:56\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (\'4555\', \'cash\', \'2540\', \'Allahabad Bank\', \'\', \'\', \'fffffff\', \'hjvgubl\', \'55\', \'8\', \'2025-06-12 10:28:56\', \'2025-06-12 10:28:56\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (:llp_charge_id:, :llp_last_action:, :llp_amount:, :llp_bank_name:, :llp_dt_of_creation:, :llp_dt_of_satisfaction:, :llp_security:, :llp_comments:, :cm_id:, :mr_id:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\ChargesLLPController.php(69): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ChargesLLPController->saveCharges()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ChargesLLPController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-12 10:40:05 --> mysqli_sql_exception: Unknown column 'llp_dt_of_satisfaction' in 'field list' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(839): CodeIgniter\Model->doInsert(Array)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ChargesLLPController.php(66): CodeIgniter\Model->insert(Array)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ChargesLLPController->saveCharges()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ChargesLLPController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+CRITICAL - 2025-06-12 10:40:05 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'llp_dt_of_satisfaction' in 'field list'
+[Method: POST, Route: saveCharge]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (:llp_charge_id:, :llp_last_action:, :llp_amount:, :llp_bank_name:, :llp_dt_of_creation:, :llp_dt_of_satisfaction:, :llp_security:, :llp_comments:, :cm_id:, :mr_id:, :created_at:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\ChargesLLPController.php(66): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ChargesLLPController->saveCharges()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ChargesLLPController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-12 10:40:05 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'llp_dt_of_satisfaction' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (\'345\', \'344\', \'3456\', \'Axis Bank\', \'2025-06-22\', \'2025-06-05\', \'demo\', \'demo\', \'55\', \'8\', \'2025-06-12 10:40:05\', \'2025-06-12 10:40:05\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (\'345\', \'344\', \'3456\', \'Axis Bank\', \'2025-06-22\', \'2025-06-05\', \'demo\', \'demo\', \'55\', \'8\', \'2025-06-12 10:40:05\', \'2025-06-12 10:40:05\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (:llp_charge_id:, :llp_last_action:, :llp_amount:, :llp_bank_name:, :llp_dt_of_creation:, :llp_dt_of_satisfaction:, :llp_security:, :llp_comments:, :cm_id:, :mr_id:, :created_at:, :updated_at:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\ChargesLLPController.php(66): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ChargesLLPController->saveCharges()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ChargesLLPController))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+CRITICAL - 2025-06-12 10:40:05 --> [Caused by] mysqli_sql_exception: Unknown column 'llp_dt_of_satisfaction' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (\'345\', \'344\', \'3456\', \'Axis Bank\', \'2025-06-22\', \'2025-06-05\', \'demo\', \'demo\', \'55\', \'8\', \'2025-06-12 10:40:05\', \'2025-06-12 10:40:05\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (\'345\', \'344\', \'3456\', \'Axis Bank\', \'2025-06-22\', \'2025-06-05\', \'demo\', \'demo\', \'55\', \'8\', \'2025-06-12 10:40:05\', \'2025-06-12 10:40:05\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (\'345\', \'344\', \'3456\', \'Axis Bank\', \'2025-06-22\', \'2025-06-05\', \'demo\', \'demo\', \'55\', \'8\', \'2025-06-12 10:40:05\', \'2025-06-12 10:40:05\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ekm_charges_llp` (`llp_charge_id`, `llp_last_action`, `llp_amount`, `llp_bank_name`, `llp_dt_of_creation`, `llp_dt_of_satisfaction`, `llp_security`, `llp_comments`, `cm_id`, `mr_id`, `created_at`, `updated_at`) VALUES (:llp_charge_id:, :llp_last_action:, :llp_amount:, :llp_bank_name:, :llp_dt_of_creation:, :llp_dt_of_satisfaction:, :llp_security:, :llp_comments:, :cm_id:, :mr_id:, :created_at:, :updated_at:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(839): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(800): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\ChargesLLPController.php(66): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ChargesLLPController->saveCharges()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ChargesLLPController))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('D:\\XAAMP\\htdocs\\ekmicrobook_1\\public\\index.php')
+ERROR - 2025-06-12 10:45:18 --> mysqli_sql_exception: Unknown column 'llp_dt_of_satisfaction' in 'field list' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(839): CodeIgniter\Model->doInsert(Array)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ChargesLLPController.php(71): CodeIgniter\Model->insert(Array)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ChargesLLPController->saveCharges()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ChargesLLPController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}
+ERROR - 2025-06-12 10:46:45 --> mysqli_sql_exception: Unknown column 'llp_dt_of_satisfaction' in 'field list' in D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ek...', 0)
+#1 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ek...')
+#2 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ek...')
+#3 D:\XAAMP\htdocs\ekmicrobook_1\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ek...', Array, false)
+#4 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\XAAMP\htdocs\ekmicrobook_1\system\BaseModel.php(839): CodeIgniter\Model->doInsert(Array)
+#6 D:\XAAMP\htdocs\ekmicrobook_1\system\Model.php(800): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\XAAMP\htdocs\ekmicrobook_1\app\Controllers\ChargesLLPController.php(71): CodeIgniter\Model->insert(Array)
+#8 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(933): App\Controllers\ChargesLLPController->saveCharges()
+#9 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ChargesLLPController))
+#10 D:\XAAMP\htdocs\ekmicrobook_1\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#12 D:\XAAMP\htdocs\ekmicrobook_1\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\XAAMP\htdocs\ekmicrobook_1\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\XAAMP\htdocs\ekmicrobook_1\system\rewrite.php(44): require_once('D:\\XAAMP\\htdocs...')
+#15 {main}

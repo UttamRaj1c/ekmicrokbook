@@ -1,0 +1,599 @@
+ERROR - 2025-07-03 05:29:40 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist in C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `am`.*, ...', 0)
+#1 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `am`.*, ...')
+#2 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `am`.*, ...')
+#3 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, ...', Array, false)
+#4 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\app\Controllers\ShareholderController.php(358): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+#6 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+#7 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-03 05:29:41 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+[Method: GET, Route: shareholderList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = :am.mr_id:
+AND `am`.`cm_id` = :am.cm_id:', [...], false)
+ 2 APPPATH\Controllers\ShareholderController.php(358): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\public\\index.php')
+CRITICAL - 2025-07-03 05:29:41 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `am`.*, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `am`.*, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = :am.mr_id:
+AND `am`.`cm_id` = :am.cm_id:', [...], false)
+ 4 APPPATH\Controllers\ShareholderController.php(358): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\public\\index.php')
+CRITICAL - 2025-07-03 05:29:41 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `am`.*, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `am`.*, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `am`.*, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = :am.mr_id:
+AND `am`.`cm_id` = :am.cm_id:', [...], false)
+ 5 APPPATH\Controllers\ShareholderController.php(358): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\public\\index.php')
+CRITICAL - 2025-07-03 07:32:15 --> ErrorException: Undefined variable $brokerData
+[Method: GET, Route: shareholderAdd]
+in APPPATH\Views\shareholderMaster\shareholderAdd.php on line 495.
+ 1 APPPATH\Views\shareholderMaster\shareholderAdd.php(495): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $brokerData', 'C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\app\\Views\\shareholderMaster\\shareholderAdd.php', 495)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\app\\Views\\shareholderMaster\\shareholderAdd.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('shareholderMaster/shareholderAdd', [], true)
+ 5 APPPATH\Controllers\ShareholderController.php(62): view('shareholderMaster/shareholderAdd', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersAdd()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\public\\index.php')
+CRITICAL - 2025-07-03 07:32:21 --> ErrorException: Undefined variable $brokerData
+[Method: GET, Route: shareholderAdd]
+in APPPATH\Views\shareholderMaster\shareholderAdd.php on line 495.
+ 1 APPPATH\Views\shareholderMaster\shareholderAdd.php(495): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $brokerData', 'C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\app\\Views\\shareholderMaster\\shareholderAdd.php', 495)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\app\\Views\\shareholderMaster\\shareholderAdd.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('shareholderMaster/shareholderAdd', [], true)
+ 5 APPPATH\Controllers\ShareholderController.php(62): view('shareholderMaster/shareholderAdd', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersAdd()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\public\\index.php')
+ERROR - 2025-07-03 11:27:56 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist in C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `am`.*, ...', 0)
+#1 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `am`.*, ...')
+#2 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `am`.*, ...')
+#3 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, ...', Array, false)
+#4 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\app\Controllers\ShareholderController.php(374): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+#6 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+#7 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-03 11:27:56 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+[Method: GET, Route: shareholderList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = :am.mr_id:
+AND `am`.`cm_id` = :am.cm_id:', [...], false)
+ 2 APPPATH\Controllers\ShareholderController.php(374): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\public\\index.php')
+CRITICAL - 2025-07-03 11:27:56 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'54\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'54\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = :am.mr_id:
+AND `am`.`cm_id` = :am.cm_id:', [...], false)
+ 4 APPPATH\Controllers\ShareholderController.php(374): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\public\\index.php')
+CRITICAL - 2025-07-03 11:27:56 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'54\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'54\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'54\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = :am.mr_id:
+AND `am`.`cm_id` = :am.cm_id:', [...], false)
+ 5 APPPATH\Controllers\ShareholderController.php(374): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\public\\index.php')
+CRITICAL - 2025-07-03 11:41:39 --> ErrorException: Undefined variable $clientData
+[Method: GET, Route: editDirector/1]
+in APPPATH\Views\partials\director_nav.php on line 87.
+ 1 APPPATH\Views\partials\director_nav.php(87): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $clientData', 'C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\app\\Views\\partials\\director_nav.php', 87)
+ 2 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\app\\Views\\partials\\director_nav.php')
+ 3 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(475): CodeIgniter\View\View->render('partials/director_nav', null, true)
+ 5 APPPATH\Views\directorMaster\directorEdit.php(26): CodeIgniter\View\View->include('partials/director_nav')
+ 6 SYSTEMPATH\View\View.php(224): include('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\app\\Views\\directorMaster\\directorEdit.php')
+ 7 SYSTEMPATH\View\View.php(227): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1173): CodeIgniter\View\View->render('directorMaster/directorEdit', [], true)
+ 9 APPPATH\Controllers\DirectorController.php(1390): view('directorMaster/directorEdit', [...])
+10 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\DirectorController->edit('1')
+11 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\DirectorController))
+12 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+13 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+14 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+15 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+16 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\public\\index.php')
+ERROR - 2025-07-03 12:03:55 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist in C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `am`.*, ...', 0)
+#1 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `am`.*, ...')
+#2 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `am`.*, ...')
+#3 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, ...', Array, false)
+#4 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\app\Controllers\ShareholderController.php(374): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+#6 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+#7 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-03 12:03:55 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+[Method: GET, Route: shareholderList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = :am.mr_id:
+AND `am`.`cm_id` = :am.cm_id:', [...], false)
+ 2 APPPATH\Controllers\ShareholderController.php(374): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\public\\index.php')
+CRITICAL - 2025-07-03 12:03:55 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = :am.mr_id:
+AND `am`.`cm_id` = :am.cm_id:', [...], false)
+ 4 APPPATH\Controllers\ShareholderController.php(374): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\public\\index.php')
+CRITICAL - 2025-07-03 12:03:55 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = :am.mr_id:
+AND `am`.`cm_id` = :am.cm_id:', [...], false)
+ 5 APPPATH\Controllers\ShareholderController.php(374): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\public\\index.php')
+ERROR - 2025-07-03 12:05:17 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist in C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `am`.*, ...', 0)
+#1 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `am`.*, ...')
+#2 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `am`.*, ...')
+#3 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, ...', Array, false)
+#4 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\app\Controllers\ShareholderController.php(374): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+#6 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+#7 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-03 12:05:17 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+[Method: GET, Route: shareholderList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = :am.mr_id:
+AND `am`.`cm_id` = :am.cm_id:', [...], false)
+ 2 APPPATH\Controllers\ShareholderController.php(374): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\public\\index.php')
+CRITICAL - 2025-07-03 12:05:17 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = :am.mr_id:
+AND `am`.`cm_id` = :am.cm_id:', [...], false)
+ 4 APPPATH\Controllers\ShareholderController.php(374): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\public\\index.php')
+CRITICAL - 2025-07-03 12:05:17 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = :am.mr_id:
+AND `am`.`cm_id` = :am.cm_id:', [...], false)
+ 5 APPPATH\Controllers\ShareholderController.php(374): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\public\\index.php')
+ERROR - 2025-07-03 12:05:19 --> mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist in C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `am`.*, ...', 0)
+#1 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `am`.*, ...')
+#2 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `am`.*, ...')
+#3 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, ...', Array, false)
+#4 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\app\Controllers\ShareholderController.php(374): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+#6 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+#7 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Boot.php(334): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\public\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 C:\xampp\htdocs\ekmicrobook_1 (13)\updated\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#12 {main}
+CRITICAL - 2025-07-03 12:05:19 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+[Method: GET, Route: shareholderList]
+in SYSTEMPATH\Database\BaseConnection.php on line 692.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = :am.mr_id:
+AND `am`.`cm_id` = :am.cm_id:', [...], false)
+ 2 APPPATH\Controllers\ShareholderController.php(374): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\public\\index.php')
+CRITICAL - 2025-07-03 12:05:19 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = :am.mr_id:
+AND `am`.`cm_id` = :am.cm_id:', [...], false)
+ 4 APPPATH\Controllers\ShareholderController.php(374): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\public\\index.php')
+CRITICAL - 2025-07-03 12:05:19 --> [Caused by] mysqli_sql_exception: Table 'c0ekmicrobook_db.ekm_shareh_qk_txn_certificate_wise_details' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(738): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(652): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = \'8\'
+AND `am`.`cm_id` = \'276\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `am`.*, `am`.`ekm_sh_txn_id` as `txn_id_main`, `gm`.*, `pm`.*, `cm`.*, `sh`.*
+FROM `ekm_shareh_qk_txn` as `am`
+LEFT JOIN `ekm_shareholder_master` as `gm` ON `gm`.`shm_id` = `am`.`shm_id`
+LEFT JOIN `capital_master` as `pm` ON `pm`.`cp_id` = `am`.`capital_type`
+LEFT JOIN `capital_class_master` as `cm` ON `cm`.`cp_cl_id` = `am`.`capital_class`
+LEFT JOIN `ekm_shareh_qk_txn_certificate_wise_details` as `sh` ON `sh`.`ekm_sh_txn_id` = `am`.`ekm_sh_txn_id`
+WHERE `am`.`mr_id` = :am.mr_id:
+AND `am`.`cm_id` = :am.cm_id:', [...], false)
+ 5 APPPATH\Controllers\ShareholderController.php(374): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\ShareholderController->shareholdersList()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\ShareholderController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(334): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(48): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\ekmicrobook_1 (13)\\updated\\public\\index.php')
